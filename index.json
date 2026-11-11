@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-11T09:40:18.059Z",
+  "updated_at": "2026-11-11T09:39:52.439Z",
   "extensions": [
     {
       "id": "archive-zip",
@@ -584,27 +584,6 @@
           "sha256": "de3212bbbccec4db888d3a1452354ce057e89ba88f8e18bb6444467ba2ebbf59",
           "size": 3410,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "1.6.0",
-          "url": "u/1.6.0",
-          "sha256": "x",
-          "size": 1,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "1.5.0",
-          "url": "u/1.5.0",
-          "sha256": "x",
-          "size": 1,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "1.3.0",
-          "url": "u/1.3.0",
-          "sha256": "x",
-          "size": 1,
-          "minAppVersion": "0.0.9"
         }
       ]
     },
