@@ -1,6 +1,6 @@
 # WhiteCanvas-registry
 
-WhiteCanvas の公式 Extension と Skin の一覧です。中身は [`index.json`](index.json) の 1 ファイルだけです。
+WhiteCanvas の Extension と Skin の一覧です。アプリが読むのは [`index.json`](index.json) の 1 ファイルだけです。
 
 WhiteCanvas はこのファイルを読んで、入れられる Extension と、更新の有無を調べます。人が読むための一覧は [WhiteCanvas-extensions](https://github.com/dolphinNa-lab/WhiteCanvas-extensions) の README にあります。
 
@@ -10,6 +10,16 @@ WhiteCanvas はこのファイルを読んで、入れられる Extension と、
 | `.wce` をダウンロードしたい | [WhiteCanvas-extensions の Releases](https://github.com/dolphinNa-lab/WhiteCanvas-extensions/releases) |
 | ソースを読みたい | [WhiteCanvas-extensions](https://github.com/dolphinNa-lab/WhiteCanvas-extensions) の各フォルダ |
 | 一覧の形式を知りたい | このページ |
+
+## ファイル
+
+| ファイル | 中身 | 書く人 |
+|---|---|---|
+| [`index.json`](index.json) | アプリが読む一覧。下の 2 つを合わせたもの | このリポジトリの Actions（[`scripts/build-index.mjs`](scripts/build-index.mjs)） |
+| [`official.json`](official.json) | 公式の Extension と Skin | WhiteCanvas 本体のリポジトリからの自動反映 |
+| `community/<id>.json` | 公式以外の Extension。1 つにつき 1 ファイル | （受付はまだ始めていません） |
+
+`official.json` と `community/` の 1 件の形は、`index.json` の 1 件と同じです（`source` だけは合成のときに付きます）。
 
 ## 取得する URL
 
@@ -49,6 +59,7 @@ https://raw.githubusercontent.com/dolphinNa-lab/WhiteCanvas-registry/main/index.
   "homepage": "https://github.com/dolphinNa-lab/WhiteCanvas-extensions/tree/main/bundled/wd.tagger",
   "type": "extension",
   "category": "bundled",
+  "source": "official",
   "sha256": "30723a82f7ad66c620338a7cc986f894d968a7783cf54cdbd229dbe7d04688df",
   "size": 1790588,
   "contentSha256": "0575e5ce73246f23367c034e6cdb5dde4fbee284c4c99c7f1dd3c2cf843f6f70",
@@ -87,6 +98,7 @@ https://raw.githubusercontent.com/dolphinNa-lab/WhiteCanvas-registry/main/index.
 | `size` | 数値 | 最新版の `.wce` のバイト数 |
 | `contentSha256` | 文字列 | 中身だけから計算した指紋。同じ中身を ZIP に詰め直しても変わりません。この一覧を作るスクリプトが、中身が変わったかどうかの判定に使います |
 | `versions` | 配列 | 入手できる版。新しい順 |
+| `source` | 文字列 | `official`（公式）か `community`（公式以外）。どのファイルから来たかで決まり、書き換えられません |
 
 ### あるときだけ入るフィールド
 
@@ -129,13 +141,19 @@ Extension ごとに、次の版を `versions` と Releases に残しています
 
 ## 更新のしくみ
 
-`index.json` は WhiteCanvas 本体のリポジトリから自動で書き換えています。Extension のバージョンが上がると、次の順で反映されます。
+公式の分は WhiteCanvas 本体のリポジトリから自動で書き換えています。Extension のバージョンが上がると、次の順で反映されます。
 
 1. ソースを WhiteCanvas-extensions に反映する
 2. 新しい版の `.wce` を Releases に足す
-3. この `index.json` を書き換える
+3. `official.json` を書き換え、同じコミットで `index.json` を作り直す
 4. 残さない古い版の `.wce` を Releases から消す
 
 この順番なので、`index.json` に載っている URL は、いつでもダウンロードできます。
 
-このリポジトリを直接書き換えても、次の反映で食い違いが出ます。直接の編集はしないでください。
+`official.json` と `index.json` を直接書き換えても、次の反映で上書きされます。直接の編集はしないでください。
+
+`index.json` を作り直すときの決まり:
+
+- 公式と同じ `id` は `community/` に置けません（合成がエラーになります）
+- `community/` のファイル名は `<id>.json` にします
+- `id`・`name`・`author`・`description`・`version`・`url`・`sha256` が無いものは載りません

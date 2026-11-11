@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-11T09:39:52.439Z",
+  "updated_at": "2026-11-11T11:38:31.043Z",
   "extensions": [
     {
       "id": "archive-zip",
@@ -28,7 +28,8 @@
           "size": 194828,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "folder-tree",
@@ -53,7 +54,8 @@
           "size": 4556,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "meta-image",
@@ -77,7 +79,8 @@
           "size": 1855,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "meta-video",
@@ -101,7 +104,8 @@
           "size": 3102,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "sprite-video",
@@ -125,7 +129,8 @@
           "size": 7262,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "thumb-image",
@@ -150,7 +155,8 @@
           "size": 1154,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "video-contact-sheet",
@@ -174,7 +180,8 @@
           "size": 6597,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "web-bookmark",
@@ -198,7 +205,8 @@
           "size": 1421,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "ai-chat",
@@ -222,7 +230,8 @@
           "size": 12375,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "ai-meta-a1111",
@@ -246,7 +255,8 @@
           "size": 14495,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "ai-meta-comfyui",
@@ -270,7 +280,8 @@
           "size": 14771,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "ai-tagger",
@@ -294,7 +305,8 @@
           "size": 14144,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "claude.provider",
@@ -321,7 +333,8 @@
           "size": 5349,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "openai.provider",
@@ -348,7 +361,8 @@
           "size": 5453,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "sd-launcher",
@@ -372,7 +386,8 @@
           "size": 1406,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "wd.tagger",
@@ -403,7 +418,8 @@
           "size": 1790588,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "web-image.adapter",
@@ -427,7 +443,8 @@
           "size": 903,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "youtube.adapter",
@@ -454,7 +471,8 @@
           "size": 3210,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "archive-7z",
@@ -482,7 +500,8 @@
           "size": 290741,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "archive-rar",
@@ -510,7 +529,8 @@
           "size": 452263,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "dup-finder",
@@ -534,7 +554,8 @@
           "size": 14555,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "niconico.adapter",
@@ -561,7 +582,8 @@
           "size": 1303,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "quick-flag",
@@ -585,7 +607,8 @@
           "size": 3410,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "vimeo.adapter",
@@ -612,7 +635,8 @@
           "size": 1404,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "skin-archive",
@@ -636,7 +660,8 @@
           "size": 512660,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "skin-cinema",
@@ -660,7 +685,8 @@
           "size": 44160,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     },
     {
       "id": "skin-coverflow",
@@ -684,7 +710,8 @@
           "size": 30520,
           "minAppVersion": "0.1.0"
         }
-      ]
+      ],
+      "source": "official"
     }
   ]
 }

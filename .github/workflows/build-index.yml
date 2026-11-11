@@ -1,0 +1,55 @@
+# official.json・community/ から index.json を作り直す。
+# 本体からの反映は official.json と index.json を同じコミットで書くので、そのときは差分なしで終わる。
+# community/ が変わったとき（外部の作者の分を足したとき）に、ここが index.json をそろえる。
+name: build-index
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'official.json'
+      - 'community/**'
+      - 'scripts/build-index.mjs'
+      - '.github/workflows/build-index.yml'
+  pull_request:
+    paths:
+      - 'official.json'
+      - 'community/**'
+      - 'scripts/build-index.mjs'
+  workflow_dispatch:
+
+concurrency:
+  group: build-index
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # PR では合成できるか（id の重複・必須フィールド）だけ確かめる。作った index.json は捨てる
+      # （index.json はマージ後にここが書くので、PR に含めなくてよい）
+      - name: 合成できるか確かめる（PR）
+        if: github.event_name == 'pull_request'
+        run: node scripts/build-index.mjs
+
+      - name: index.json を作り直す
+        if: github.event_name != 'pull_request'
+        run: |
+          node scripts/build-index.mjs
+          if [ -n "$(git status --porcelain index.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add index.json
+            git commit -m "build: index.json"
+            git push
+          fi
