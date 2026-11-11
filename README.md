@@ -28,5 +28,8 @@ WhiteCanvas の Extension・Skin の一覧です。アプリはこの `index.jso
 | `runtime` | manifest の `runtime` |
 | `platforms` | Native を含むものだけ。対応 OS |
 | `dependsOn` | 先に必要な Extension |
+| `versions` | 入手できる版（新しい順）。各要素は `version` / `url` / `sha256` / `size` / `minAppVersion` / `maxAppVersion` |
 
-一番外側の `version` は形式の版です。知らないフィールドは無視してください。
+一番外側のフィールド（`version`・`url` など）は最新版です。アプリは `versions` の中から、自分のバージョンが `minAppVersion`〜`maxAppVersion` に入る一番新しい版を選びます。
+
+ファイルの先頭の `version` は形式の版です。知らないフィールドは無視してください。
