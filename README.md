@@ -110,6 +110,8 @@ https://raw.githubusercontent.com/dolphinNa-lab/WhiteCanvas-registry/main/index.
 | `platforms` | 配列 | 実行ファイルを含む Extension だけ。対応する OS。今は `["windows"]` |
 | `dependsOn` | 配列 | 先に入っている必要がある Extension の ID |
 | `icon` | 文字列 | アイコン。SVG の文字列（96 KB まで）。画面に出す前に無害化してください |
+| `readmeLocales` | 配列 | `README.<言語>.md` がある言語（例: `["ja"]`）。`readme` と同じフォルダにあります。表示言語に合うものがあればそれを、無ければ `readme` を出します |
+| `readme` | 文字列 | 標準の README（`README.md`。何語で書くかは作者が決めます）の URL。中の画像は、この URL と同じフォルダからの相対パスで読みます。画面に出す前に無害化してください |
 
 ### `versions` の 1 件
 
