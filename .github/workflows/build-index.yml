@@ -10,13 +10,13 @@ on:
     branches: [main]
     paths:
       - 'official.json'
-      - 'community/**'
+      - 'resolved/**'
       - 'scripts/build-index.mjs'
       - '.github/workflows/build-index.yml'
   pull_request:
     paths:
       - 'official.json'
-      - 'community/**'
+      - 'resolved/**'
       - 'scripts/build-index.mjs'
   workflow_dispatch:
 

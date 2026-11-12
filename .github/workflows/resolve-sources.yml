@@ -1,0 +1,62 @@
+# 登録されたリポジトリ（sources/）の Release を見に行き、resolved/ と index.json をそろえる。
+#
+#   - 6 時間ごと、手動、sources/ が変わったとき: 取り込んでコミットする
+#   - PR: 登録の内容が正しいか（リポジトリがある・.wce を添付した Release がある・id が合っている）だけ確かめる
+#
+# Action はタグではなくコミットで固定する（タグは後から付け替えられるため）。上げるときは、公式のリリースのコミットと、
+# 実行環境（action.yml の using）を確かめてから、コミットと右のコメントの版を一緒に書き換える
+name: resolve-sources
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'sources/**'
+      - 'scripts/resolve-sources.mjs'
+      - '.github/workflows/resolve-sources.yml'
+  pull_request:
+    paths:
+      - 'sources/**'
+      - 'scripts/resolve-sources.mjs'
+  workflow_dispatch:
+
+# index.json を書く build-index と同時に push しないよう、同じ組で順番に流す
+concurrency:
+  group: build-index
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  resolve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      # 非公開のリポジトリを読むときだけ SOURCES_READ_TOKEN が要る（公開のものは既定のトークンで読める）
+      GH_TOKEN: ${{ secrets.SOURCES_READ_TOKEN || github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+
+      - name: 登録の内容を確かめる（PR）
+        if: github.event_name == 'pull_request'
+        run: node scripts/resolve-sources.mjs --check
+
+      - name: 取り込んで index.json を作り直す
+        if: github.event_name != 'pull_request'
+        run: |
+          node scripts/resolve-sources.mjs
+          node scripts/build-index.mjs
+          if [ -n "$(git status --porcelain resolved index.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add resolved index.json
+            git commit -m "resolve: 登録されたリポジトリの Release を取り込む"
+            git push
+          fi

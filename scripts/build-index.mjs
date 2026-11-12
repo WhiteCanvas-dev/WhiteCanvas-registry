@@ -1,14 +1,15 @@
 /**
- * official.json（公式の分）と community/*.json（外部の作者の分）を合わせて index.json を作る。
+ * official.json（本体が直接載せる分。コア Extension）と resolved/*.json（登録されたリポジトリから取り込んだ分）を
+ * 合わせて index.json を作る。
  *
  *   node scripts/build-index.mjs            # index.json を書き換える（変わらなければ触らない）
  *   node scripts/build-index.mjs --check    # 書き換えずに、合成できるか・index.json が最新かだけ確かめる
  *
  * 呼ぶのは 2 か所:
  *   - WhiteCanvas 本体の反映スクリプト（official.json を書いたのと同じコミットで index.json もそろえる）
- *   - このリポジトリの Actions（community/ が変わったとき。official.json だけが変わったときは差分なしで終わる）
+ *   - このリポジトリの Actions（resolve-sources.mjs が resolved/ を書き換えたあと。official.json だけが変わったときは差分なしで終わる）
  *
- * アプリが読むのは index.json だけ。official.json と community/ は置き場所で、形式は同じ。
+ * アプリが読むのは index.json だけ。official.json と resolved/ は置き場所で、形式は同じ。
  */
 
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
@@ -29,33 +30,38 @@ function build() {
   const entries = official.map((e) => ({ ...e, source: 'official' }))
   const ids = new Set(official.map((e) => e.id))
 
-  const communityDir = join(root, 'community')
-  const files = existsSync(communityDir) ? readdirSync(communityDir).filter((f) => f.endsWith('.json')).sort() : []
+  // 登録されたリポジトリから取り込んだもの（resolve-sources.mjs が作る。1 つにつき 1 ファイル）。
+  // source（official / community）は取り込みのときに、sources/ のどちらに置かれていたかで決まっている
+  const resolvedDir = join(root, 'resolved')
+  const files = existsSync(resolvedDir) ? readdirSync(resolvedDir).filter((f) => f.endsWith('.json')).sort() : []
   for (const file of files) {
     let entry
     try {
-      entry = readJson(join(communityDir, file))
+      entry = readJson(join(resolvedDir, file))
     } catch (e) {
-      errors.push(`community/${file}: JSON として読めません（${e.message}）`)
+      errors.push(`resolved/${file}: JSON として読めません（${e.message}）`)
       continue
     }
     const missing = REQUIRED.filter((k) => typeof entry[k] !== 'string' || entry[k] === '')
     if (missing.length > 0) {
-      errors.push(`community/${file}: 必須のフィールドがありません: ${missing.join(', ')}`)
+      errors.push(`resolved/${file}: 必須のフィールドがありません: ${missing.join(', ')}`)
       continue
     }
-    // ファイル名と id をそろえる（1 つの Extension が 2 つのファイルに分かれないように）
     if (file !== `${entry.id}.json`) {
-      errors.push(`community/${file}: ファイル名は ${entry.id}.json にしてください`)
+      errors.push(`resolved/${file}: ファイル名は ${entry.id}.json にしてください`)
       continue
     }
-    // 公式と同じ id は載せない（公式の Extension を別のファイルで置き換えられないように）
+    // 本体が直接載せているもの（official.json）と同じ id は載せない
     if (ids.has(entry.id)) {
-      errors.push(`community/${file}: id "${entry.id}" はすでに使われています`)
+      errors.push(`resolved/${file}: id "${entry.id}" はすでに使われています`)
+      continue
+    }
+    if (entry.source !== 'official' && entry.source !== 'community') {
+      errors.push(`resolved/${file}: source が official / community のどちらでもありません`)
       continue
     }
     ids.add(entry.id)
-    entries.push({ ...entry, source: 'community' })
+    entries.push(entry)
   }
   return { entries, errors }
 }
@@ -71,13 +77,13 @@ function main() {
   const indexPath = join(root, 'index.json')
   const old = existsSync(indexPath) ? readJson(indexPath) : null
   const unchanged = old && old.version === INDEX_FORMAT_VERSION && JSON.stringify(old.extensions) === JSON.stringify(entries)
-  const count = `公式 ${entries.filter((e) => e.source === 'official').length} 件 / 外部 ${entries.filter((e) => e.source === 'community').length} 件`
+  const count = `公式 ${entries.filter((e) => e.source === 'official').length} 件 / 公式以外 ${entries.filter((e) => e.source === 'community').length} 件`
   if (unchanged) {
     console.log(`index.json は最新です（${count}）`)
     return
   }
   if (check) {
-    console.error(`error: index.json が official.json・community/ と合っていません（${count}）`)
+    console.error(`error: index.json が official.json・resolved/ と合っていません（${count}）`)
     process.exit(1)
   }
   // 中身が変わったときだけ日時を進める（何度流しても同じ結果になるように）

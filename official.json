@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-12T04:55:07.236Z",
+  "updated_at": "2026-11-12T05:26:08.743Z",
   "extensions": [
     {
       "id": "archive-zip",
@@ -686,42 +686,6 @@
         }
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"3\" fill=\"#0a0a0a\"/><polygon points=\"9,7 19,12 9,17\" fill=\"#e53935\"/></svg>"
-    },
-    {
-      "id": "skin-coverflow",
-      "name": "CoverFlow",
-      "author": "WhiteCanvas",
-      "description": "選んだアイテムを中央に大きく、左右を 3D で奥へ傾けて並べ、横に流して選ぶスキン",
-      "version": "0.1.2",
-      "url": "https://github.com/dolphinNa-lab/WhiteCanvas-extensions/releases/download/skin-coverflow/skin-coverflow-0.1.2.wce",
-      "homepage": "https://github.com/dolphinNa-lab/WhiteCanvas-extensions/tree/main/skins/skin-coverflow#readme",
-      "type": "skin",
-      "category": "skins",
-      "sha256": "87af77d0c472d4570a9cf469de6e3c5ddd8c96a6412f66c85240b9ab09494eba",
-      "size": 309297,
-      "contentSha256": "01e1bf26a77113b1c69fc1e986fddaf496eaf76e56791ea86299c732a866a2fb",
-      "minAppVersion": "0.1.0",
-      "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"3\" fill=\"#05060a\"/><path d=\"M2.5 8 7 9.5v5L2.5 16z\" fill=\"#3b4a7a\"/><path d=\"M21.5 8 17 9.5v5l4.5 1.5z\" fill=\"#3b4a7a\"/><rect x=\"8\" y=\"6\" width=\"8\" height=\"10\" rx=\"1\" fill=\"#7aa2ff\"/><rect x=\"8\" y=\"17\" width=\"8\" height=\"2\" rx=\"1\" fill=\"#7aa2ff\" opacity=\".3\"/></svg>",
-      "readme": "https://raw.githubusercontent.com/dolphinNa-lab/WhiteCanvas-extensions/main/skins/skin-coverflow/README.md",
-      "readmeLocales": [
-        "ja"
-      ],
-      "versions": [
-        {
-          "version": "0.1.2",
-          "url": "https://github.com/dolphinNa-lab/WhiteCanvas-extensions/releases/download/skin-coverflow/skin-coverflow-0.1.2.wce",
-          "sha256": "87af77d0c472d4570a9cf469de6e3c5ddd8c96a6412f66c85240b9ab09494eba",
-          "size": 309297,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.1.1",
-          "url": "https://github.com/dolphinNa-lab/WhiteCanvas-extensions/releases/download/skin-coverflow/skin-coverflow-0.1.1.wce",
-          "sha256": "7c662eac2b0e8db1c80d6fac78c5494177c33669828a3cb4d5ec8f982b9016ce",
-          "size": 30520,
-          "minAppVersion": "0.1.0"
-        }
-      ]
     }
   ]
 }
