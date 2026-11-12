@@ -118,7 +118,8 @@ async function main() {
     writeFileSync(
       join(out, 'pr.md'),
       [
-        `Registers \`${r.id}\` from [${r.repo}](https://github.com/${r.repo}) (requested in #${issue} by @${author}).`,
+        // 出した人は @ を付けずに書く（メンションすると、Issue へのコメントと合わせて 2 通のメールが届くため）
+        `Registers \`${r.id}\` from [${r.repo}](https://github.com/${r.repo}) (requested in #${issue} by \`${author}\`).`,
         '',
         `- Latest release: ${r.version}`,
         `- Owner check: ${r.verifiedOwner ? 'the requester owns the repository' : '**needs a look** — the requester is not the owner or a public member of the owning organization'}`,
