@@ -19,7 +19,7 @@ WhiteCanvas reads this file to find out which extensions can be installed and wh
 |---|---|---|
 | [`index.json`](index.json) | The index the app reads. The two below, merged | This repository's Actions ([`scripts/build-index.mjs`](scripts/build-index.mjs)) |
 | [`official.json`](official.json) | Core extensions (the ones built into WhiteCanvas) | Automatically, from the WhiteCanvas repository |
-| `sources/official/<id>.json`<br>`sources/community/<id>.json` | Where each registered repository is. Contains only `{ "repo": "owner/name" }` | A pull request the bot opens from a registration issue (or one the author opens) |
+| `sources/official/<id>.json`<br>`sources/community/<id>.json` | Where each registered repository is. Contains only `{ "repo": "owner/name" }` | A pull request the bot opens from a registration issue |
 | `resolved/<id>.json` | What was picked up from a registered repository's Releases | This repository's Actions ([`scripts/resolve-sources.mjs`](scripts/resolve-sources.mjs)) |
 
 Entries in `official.json` and `resolved/` have the same shape as entries in `index.json`.
@@ -71,7 +71,7 @@ Within a few minutes, a bot checks that:
 
 You don't need to enter the `id`; it is read from `manifest.json` in your Release's `.wce`. If the checks pass, the bot opens a pull request that adds `sources/community/<id>.json`, and your extension is listed once a maintainer merges it. If not, the bot comments on the issue with what to fix. Fix your repository, then edit the issue to run the check again.
 
-You can also open a pull request that adds `sources/community/<id>.json` yourself (containing `{ "repo": "alice/photo-tagger" }`). The same checks run on it.
+Registrations are accepted only through this issue form. Pull requests from outside contributors are closed automatically with a pointer to the form (registration pull requests are opened by the bot and add only the registration file).
 
 ### 4. From then on, just create Releases
 
