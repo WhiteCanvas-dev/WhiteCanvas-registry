@@ -7,8 +7,8 @@ WhiteCanvas はこのファイルを読んで、入れられる Extension と、
 | 知りたいこと | 見る場所 |
 |---|---|
 | どんな Extension・Skin があるか | [WhiteCanvas-extensions の README](https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions#readme) |
-| `.wce` をダウンロードしたい | [WhiteCanvas-extensions の Releases](https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases) |
-| ソースを読みたい | [WhiteCanvas-extensions](https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions) の各フォルダ |
+| `.wce` をダウンロードしたい | [WhiteCanvas-extensions の README](https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions#readme) の「入手」のリンク（コア Extension はそのリポジトリの Releases、それ以外は Extension ごとのリポジトリの Releases） |
+| ソースを読みたい | コア Extension は [WhiteCanvas-extensions](https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions) の `core/`、それ以外は Extension ごとのリポジトリ |
 | 一覧の形式を知りたい | このページ |
 
 ## ファイル
@@ -111,13 +111,14 @@ https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-registry/main/inde
   "author": "WhiteCanvas Dev",
   "description": "…",
   "version": "0.1.1",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/wd.tagger/wd.tagger-0.1.1.wce",
-  "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/tree/main/bundled/wd.tagger",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.1/wd.tagger-0.1.1.wce",
+  "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger",
+  "repo": "WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger",
   "type": "extension",
   "category": "bundled",
   "source": "official",
-  "sha256": "30723a82f7ad66c620338a7cc986f894d968a7783cf54cdbd229dbe7d04688df",
-  "size": 1790588,
+  "sha256": "68a3e8dbce01f1598d9588d07c2cd2dfb6e2327a75621e52fcef923ebe5878d8",
+  "size": 1833934,
   "contentSha256": "0575e5ce73246f23367c034e6cdb5dde4fbee284c4c99c7f1dd3c2cf843f6f70",
   "minAppVersion": "0.1.0",
   "runtime": "hybrid",
@@ -126,9 +127,9 @@ https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-registry/main/inde
   "versions": [
     {
       "version": "0.1.1",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/wd.tagger/wd.tagger-0.1.1.wce",
-      "sha256": "30723a82f7ad66c620338a7cc986f894d968a7783cf54cdbd229dbe7d04688df",
-      "size": 1790588,
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.1/wd.tagger-0.1.1.wce",
+      "sha256": "68a3e8dbce01f1598d9588d07c2cd2dfb6e2327a75621e52fcef923ebe5878d8",
+      "size": 1833934,
       "minAppVersion": "0.1.0"
     }
   ]
@@ -192,7 +193,7 @@ https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-registry/main/inde
 
 ## 残している版
 
-Extension ごとに、次の版を `versions` と Releases に残しています。それより古い版は消えます。
+Extension ごとに、次の版を `versions` に残しています（コア Extension は Releases からも、それより古い版を消します。Extension ごとのリポジトリの Releases は作者が管理し、一覧に載せないだけで消しません）。
 
 - 新しい順に 3 版
 - 対応する WhiteCanvas のバージョン（`minAppVersion`）ごとに、最後の版
