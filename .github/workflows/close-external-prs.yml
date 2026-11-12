@@ -1,11 +1,15 @@
-# 外部の人（組織のメンバー・共同作業者以外）からの PR を、登録の Issue のフォームへの案内を付けて閉じる。
+# 外部の人（このリポジトリに書き込めない人）からの PR を、登録の Issue のフォームへの案内を付けて閉じる。
 #
 # 登録は Issue のフォーム（register.yml）だけで受け付ける。ボットが作る登録の PR は登録ファイル 1 つだけなので、
 # 管理者が見るものが決まっている。作者が自分で出す PR は中身が自由（スクリプトなども書き換えられる）なので受け付けない。
 # 公開リポジトリはフォークを禁止できないので、フォークからの PR をここで止める。
 #
+# 外部の人かどうかは、PR を出した人のこのリポジトリへの権限（admin / maintain / write なら閉じない）で決める。
+# イベントの author_association は、組織のメンバーシップを非公開にしているメンバーを MEMBER と表さないため使わない
+# （持ち主の PR が閉じられたことがある）。
+#
 # pull_request_target は、フォークからの PR でも書き込みのできるトークンで動く。PR のコードは一切取り出さず、
-# 閉じてコメントするだけにする（PR の中身を実行すると、外部の人のコードがこのトークンで動いてしまうため）。
+# 権限を調べて、閉じてコメントするだけにする（PR の中身を実行すると、外部の人のコードがこのトークンで動いてしまうため）。
 name: close-external-prs
 
 on:
@@ -13,23 +17,28 @@ on:
     types: [opened, reopened]
 
 permissions:
+  contents: read
   pull-requests: write
 
 jobs:
   close:
-    # OWNER / MEMBER / COLLABORATOR とボット（登録の PR を作る github-actions など）は閉じない
-    if: >-
-      !contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.pull_request.author_association)
-      && github.event.pull_request.user.type != 'Bot'
+    # ボット（登録の PR を作る github-actions など）は調べるまでもなく閉じない
+    if: github.event.pull_request.user.type != 'Bot'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Close with a pointer to the issue form
+      - name: Close unless the author can write to this repository
         env:
           GH_TOKEN: ${{ github.token }}
           PR: ${{ github.event.pull_request.number }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
           REPO: ${{ github.repository }}
         run: |
+          PERM=$(gh api "repos/$REPO/collaborators/$AUTHOR/permission" --jq .permission 2>/dev/null || echo none)
+          echo "$AUTHOR: $PERM"
+          case "$PERM" in
+            admin|maintain|write) echo "Keeping the pull request open."; exit 0 ;;
+          esac
           FORM="https://github.com/$REPO/issues/new?template=register.yml"
           gh pr close "$PR" --repo "$REPO" --comment "Thanks for your interest! Registrations are accepted only through the [registration issue form]($FORM): a bot checks your repository and opens the registration pull request for you. Other changes to this repository are made by the maintainers, so this pull request has been closed.
 
