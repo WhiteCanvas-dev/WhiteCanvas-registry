@@ -1,0 +1,40 @@
+name: Register an extension / Extension を登録する
+description: List your extension or skin in the WhiteCanvas index. / 作った Extension・Skin を WhiteCanvas の一覧に載せます。
+title: 'Register: '
+labels: ['registration']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill in your repository and submit. A bot checks it within a few minutes and either opens a pull request that registers it, or comments here with what to fix. You only need to register once; after that, every Release you create is picked up automatically.
+
+        Before you submit, your repository needs:
+        - `manifest.json` at the top level, with an `id` that starts with the repository owner's name and a dot (for example `alice.photo-tagger` for `alice/photo-tagger`)
+        - At least one Release with a `.wce` attached (not a draft or pre-release)
+
+        See [Build & Distribute → List it in the index](https://whitecanvas-dev.github.io/WhiteCanvas-site/en/develop/build-and-distribute.html#publish) for the full guide.
+
+        ---
+
+        リポジトリを書いて送ってください。数分でボットが確かめ、登録の PR を作るか、直すところをこの Issue にコメントします。登録は 1 回だけで、以後は Release を作るだけで取り込まれます。
+
+        送る前に、リポジトリに次のものが要ります。
+        - 直下の `manifest.json`。`id` はリポジトリの持ち主の名前 + `.` で始める（例: `alice/photo-tagger` なら `alice.photo-tagger`）
+        - `.wce` を添付した Release が 1 つ以上（下書き・プレリリースは数えません）
+
+        詳しい手順は [ビルドと配布 → 一覧に載せる](https://whitecanvas-dev.github.io/WhiteCanvas-site/develop/build-and-distribute.html#publish) にあります。
+  - type: input
+    id: repository
+    attributes:
+      label: Repository / リポジトリ
+      description: 'owner/name, or the GitHub URL of the repository / owner/name か、リポジトリの GitHub の URL'
+      placeholder: alice/photo-tagger
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirm / 確認
+      options:
+        - label: I own this repository, or I am a member of the organization that owns it. / このリポジトリの持ち主か、持ち主の組織のメンバーです。
+          required: true

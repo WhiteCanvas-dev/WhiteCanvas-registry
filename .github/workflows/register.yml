@@ -1,0 +1,70 @@
+# 登録の Issue（.github/ISSUE_TEMPLATE/register.yml。ラベル registration）を受けて、
+#   - チェックが通れば sources/community/<id>.json を足す PR を作り（ブランチ register/<id>）、Issue にコメントする
+#   - 通らなければ、直すところを Issue にコメントする（作者が Issue を編集すると、もう一度動く）
+# マージは管理者が行う（自動では一覧に載せない）。PR がマージされると Issue は閉じ、resolve-sources が取り込む。
+#
+# Issue の本文は外部の人が書くので、${{ }} でシェルに埋め込まず、環境変数で scripts/register-from-issue.mjs に渡す。
+# GITHUB_TOKEN で PR を作るので、リポジトリの設定「Allow GitHub Actions to create and approve pull requests」が要る。
+# Action はタグではなくコミットで固定する（上げるときは、公式のリリースのコミットと右のコメントの版を一緒に書き換える）
+name: register
+
+on:
+  issues:
+    types: [opened, edited, reopened, labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+# 同じ Issue を続けて編集したときは、最後の 1 回だけ流す
+concurrency:
+  group: register-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  register:
+    if: github.event.issue.state == 'open' && contains(github.event.issue.labels.*.name, 'registration')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+
+      - name: Check the registration
+        env:
+          # 非公開のリポジトリを読むときだけ SOURCES_READ_TOKEN が要る（公開のものは既定のトークンで読める）
+          GH_TOKEN: ${{ secrets.SOURCES_READ_TOKEN || github.token }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: node scripts/register-from-issue.mjs --out "$RUNNER_TEMP/register"
+
+      - name: Open the pull request and comment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          OUT="$RUNNER_TEMP/register"
+          if [ "$(node -p "require('$OUT/result.json').ok")" = "true" ]; then
+            # id は manifest.json から読んだもので、使える文字は検査済み（英数字と . _ -）
+            ID=$(node -p "require('$OUT/result.json').id")
+            REPO=$(node -p "require('$OUT/result.json').repo")
+            BRANCH="register/$ID"
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git switch -c "$BRANCH"
+            git add "sources/community/$ID.json"
+            git commit -m "register: $ID ($REPO)"
+            git push --force origin "$BRANCH"
+            PR=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+            if [ -z "$PR" ]; then
+              gh pr create --base main --head "$BRANCH" --title "Register $ID" --body-file "$OUT/pr.md"
+            else
+              gh pr edit "$PR" --body-file "$OUT/pr.md"
+            fi
+          fi
+          gh issue comment "$ISSUE_NUMBER" --body-file "$OUT/comment.md"

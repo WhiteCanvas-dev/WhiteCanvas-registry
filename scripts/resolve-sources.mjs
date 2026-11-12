@@ -16,6 +16,8 @@
  * 比べるのは登録に書いた repo の文字列（GitHub の今の持ち主ではない）なので、あとでリポジトリを移しても、
  * 登録を書き換えない限り結果は変わらない。official（公式）は対象外。
  *
+ * 作者が読むメッセージ（例外の文言）は英語にしている（PR のチェックや Issue のコメントで外部の作者に見えるため）。
+ *
  * 環境変数 GH_TOKEN（か GITHUB_TOKEN）があれば GitHub API に付ける（公開リポジトリだけなら無くても動くが、回数の上限が低い）。
  */
 
@@ -39,7 +41,7 @@ const README_LOCALE_RE = /^README\.([A-Za-z]{2,3}(?:-[A-Za-z]{2,8})?)\.md$/
 const sha256 = (buf) => createHash('sha256').update(buf).digest('hex')
 const readJson = (path) => JSON.parse(readFileSync(path, 'utf8'))
 
-async function api(path, { raw = false } = {}) {
+export async function api(path, { raw = false } = {}) {
   const headers = { 'User-Agent': 'WhiteCanvas-registry', 'X-GitHub-Api-Version': '2022-11-28', Accept: raw ? 'application/octet-stream' : 'application/vnd.github+json' }
   if (TOKEN) headers.Authorization = `Bearer ${TOKEN}`
   const res = await fetch(path.startsWith('http') ? path : `https://api.github.com${path}`, { headers, redirect: 'follow' })
@@ -48,17 +50,17 @@ async function api(path, { raw = false } = {}) {
 }
 
 /** .wce（ZIP）の中身を { パス: Buffer } で読む */
-function readZip(buf) {
+export function readZip(buf) {
   let eocd = -1
   for (let i = buf.length - 22; i >= 0; i--) {
     if (buf.readUInt32LE(i) === 0x06054b50) { eocd = i; break }
   }
-  if (eocd < 0) throw new Error('ZIP として読めません')
+  if (eocd < 0) throw new Error('not a valid ZIP file')
   const count = buf.readUInt16LE(eocd + 10)
   let p = buf.readUInt32LE(eocd + 16)
   const files = {}
   for (let n = 0; n < count; n++) {
-    if (buf.readUInt32LE(p) !== 0x02014b50) throw new Error('ZIP の目次が壊れています')
+    if (buf.readUInt32LE(p) !== 0x02014b50) throw new Error('the ZIP directory is broken')
     const method = buf.readUInt16LE(p + 10)
     const compSize = buf.readUInt32LE(p + 20)
     const nameLen = buf.readUInt16LE(p + 28)
@@ -72,7 +74,7 @@ function readZip(buf) {
     const raw = buf.subarray(dataStart, dataStart + compSize)
     if (method === 0) files[name] = raw
     else if (method === 8) files[name] = inflateRawSync(raw)
-    else throw new Error(`未対応の圧縮方式 ${method}: ${name}`)
+    else throw new Error(`unsupported compression method ${method}: ${name}`)
   }
   return files
 }
@@ -119,7 +121,7 @@ function resolveIcon(files, icon) {
   return svg && svg.length <= MAX_ICON_BYTES ? svg : null
 }
 
-function listSources() {
+export function listSources() {
   const out = []
   for (const kind of KINDS) {
     const dir = join(root, 'sources', kind)
@@ -131,16 +133,18 @@ function listSources() {
   return out
 }
 
-/** 登録 1 件を取り込む。戻り値: 一覧の 1 件。問題があれば例外（メッセージに理由） */
-async function resolveSource(src, previous) {
-  if (!ID_RE.test(src.id)) throw new Error('ファイル名（<id>.json）の id に使えない文字があります')
-  const def = readJson(src.path)
-  if (typeof def.repo !== 'string' || !REPO_RE.test(def.repo)) throw new Error('"repo" は "owner/name" の形で書いてください')
+/**
+ * 登録 1 件を取り込む。戻り値: 一覧の 1 件。問題があれば例外（メッセージに理由）。
+ * def は登録の中身（{ repo }）。省略時は src.path から読む（Issue からの登録は、ファイルを書く前に確かめるため渡す）
+ */
+export async function resolveSource(src, previous, def = readJson(src.path)) {
+  if (!ID_RE.test(src.id)) throw new Error('the id in the file name (<id>.json) has characters that are not allowed (use letters, digits, ".", "_" and "-", up to 64)')
+  if (typeof def.repo !== 'string' || !REPO_RE.test(def.repo)) throw new Error('"repo" must be in the form "owner/name"')
   if (src.kind === 'community') {
     // GitHub の名前は大文字と小文字を区別しないので、小文字にそろえて比べる
     const prefix = `${def.repo.split('/')[0].toLowerCase()}.`
     if (!src.id.toLowerCase().startsWith(prefix) || src.id.length === prefix.length) {
-      throw new Error(`id は repo の持ち主の名前で始めてください（例: ${prefix}my-extension）`)
+      throw new Error(`the id must start with the repository owner's name and a dot (for example ${prefix}my-extension)`)
     }
   }
 
@@ -162,20 +166,20 @@ async function resolveSource(src, previous) {
       versions.push(cached)
       continue
     }
-    if (asset.size > MAX_WCE_BYTES) throw new Error(`${rel.tag_name}: .wce が大きすぎます`)
+    if (asset.size > MAX_WCE_BYTES) throw new Error(`${rel.tag_name}: the .wce is too large`)
     const wce = await api(asset.url, { raw: true })
     const files = readZip(wce)
-    if (!files['manifest.json']) throw new Error(`${rel.tag_name}: .wce の中に manifest.json がありません`)
+    if (!files['manifest.json']) throw new Error(`${rel.tag_name}: there is no manifest.json in the .wce`)
     const manifest = JSON.parse(files['manifest.json'].toString('utf8'))
-    if (manifest.id !== src.id) throw new Error(`${rel.tag_name}: manifest の id（${manifest.id}）が、登録の id（${src.id}）と違います`)
-    if (manifest.version !== tagVersion) throw new Error(`${rel.tag_name}: manifest の version（${manifest.version}）が、タグと違います`)
+    if (manifest.id !== src.id) throw new Error(`${rel.tag_name}: the id in manifest.json (${manifest.id}) is not the registered id (${src.id})`)
+    if (manifest.version !== tagVersion) throw new Error(`${rel.tag_name}: the version in manifest.json (${manifest.version}) does not match the tag`)
     const info = { version: manifest.version, url: asset.browser_download_url, sha256: sha256(wce), size: wce.length }
     if (manifest.minAppVersion) info.minAppVersion = manifest.minAppVersion
     if (manifest.maxAppVersion) info.maxAppVersion = manifest.maxAppVersion
     versions.push(info)
     if (!latest || compareVersion(manifest.version, latest.manifest.version) > 0) latest = { manifest, files, info }
   }
-  if (versions.length === 0 || !latest) throw new Error('.wce を添付した Release がありません')
+  if (versions.length === 0 || !latest) throw new Error('no Release with a .wce attached (drafts and pre-releases are not counted)')
 
   // README はリポジトリの直下（既定のブランチ）。README.md が標準、README.<言語>.md が追加の言語
   const rootFiles = (await api(`/repos/${def.repo}/contents?ref=${encodeURIComponent(repo.default_branch)}`)).filter((f) => f.type === 'file').map((f) => f.name)
@@ -209,10 +213,16 @@ async function resolveSource(src, previous) {
   return entry
 }
 
+/** 本体が直接載せている（official.json の）id */
+export function officialIds() {
+  const path = join(root, 'official.json')
+  return existsSync(path) ? new Set(readJson(path).extensions.map((e) => e.id)) : new Set()
+}
+
 async function main() {
   const check = process.argv.includes('--check')
   const sources = listSources()
-  const official = existsSync(join(root, 'official.json')) ? new Set(readJson(join(root, 'official.json')).extensions.map((e) => e.id)) : new Set()
+  const official = officialIds()
   const resolvedDir = join(root, 'resolved')
   if (!check) mkdirSync(resolvedDir, { recursive: true })
 
@@ -224,7 +234,7 @@ async function main() {
     const previous = existsSync(outPath) ? readJson(outPath) : null
     try {
       // 同じ id を 2 か所に登録できない。本体が直接載せているもの（official.json）とも重ねられない
-      if (seen.has(src.id) || official.has(src.id)) throw new Error(`id "${src.id}" はすでに使われています`)
+      if (seen.has(src.id) || official.has(src.id)) throw new Error(`the id "${src.id}" is already taken`)
       seen.add(src.id)
       const entry = await resolveSource(src, previous)
       if (JSON.stringify(entry) !== JSON.stringify(previous)) {
@@ -256,7 +266,10 @@ async function main() {
   if (check && failed > 0) process.exit(1)
 }
 
-main().catch((e) => {
-  console.error(`error: ${e.message}`)
-  process.exit(1)
-})
+// import されたとき（Issue からの登録の register-from-issue.mjs）は実行しない
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch((e) => {
+    console.error(`error: ${e.message}`)
+    process.exit(1)
+  })
+}
