@@ -1,62 +1,64 @@
 # WhiteCanvas-registry
 
-WhiteCanvas の Extension と Skin の一覧です。アプリが読むのは [`index.json`](index.json) の 1 ファイルだけです。
+**English** | [日本語](README.ja.md)
 
-WhiteCanvas はこのファイルを読んで、入れられる Extension と、更新の有無を調べます。人が読むための一覧は [WhiteCanvas-extensions](https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions) の README にあります。
+The index of WhiteCanvas extensions and skins. The app reads a single file: [`index.json`](index.json).
 
-| 知りたいこと | 見る場所 |
+WhiteCanvas reads this file to find out which extensions can be installed and whether updates are available. For a list meant for people, see the README of [WhiteCanvas-extensions](https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions).
+
+| I want to | Go to |
 |---|---|
-| どんな Extension・Skin があるか | [WhiteCanvas-extensions の README](https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions#readme) |
-| `.wce` をダウンロードしたい | [WhiteCanvas-extensions の README](https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions#readme) の「入手」のリンク（コア Extension はそのリポジトリの Releases、それ以外は Extension ごとのリポジトリの Releases） |
-| ソースを読みたい | コア Extension は [WhiteCanvas-extensions](https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions) の `core/`、それ以外は Extension ごとのリポジトリ |
-| 一覧の形式を知りたい | このページ |
+| See which extensions and skins exist | [The WhiteCanvas-extensions README](https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions#readme) |
+| Download a `.wce` | The download links in [the WhiteCanvas-extensions README](https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions#readme) (core extensions are in that repository's Releases; the others are in each extension's own repository) |
+| Read the source | Core extensions: `core/` in [WhiteCanvas-extensions](https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions). Others: each extension's own repository |
+| Understand the index format | This page |
 
-## ファイル
+## Files
 
-| ファイル | 中身 | 書く人 |
+| File | Contents | Written by |
 |---|---|---|
-| [`index.json`](index.json) | アプリが読む一覧。下の 2 つを合わせたもの | このリポジトリの Actions（[`scripts/build-index.mjs`](scripts/build-index.mjs)） |
-| [`official.json`](official.json) | コア Extension（WhiteCanvas 本体と一体のもの） | WhiteCanvas 本体のリポジトリからの自動反映 |
-| `sources/official/<id>.json`<br>`sources/community/<id>.json` | 登録されたリポジトリの場所。中身は `{ "repo": "owner/name" }` だけ | 登録する人（PR） |
-| `resolved/<id>.json` | 登録されたリポジトリの Release から取り込んだ内容 | このリポジトリの Actions（[`scripts/resolve-sources.mjs`](scripts/resolve-sources.mjs)） |
+| [`index.json`](index.json) | The index the app reads. The two below, merged | This repository's Actions ([`scripts/build-index.mjs`](scripts/build-index.mjs)) |
+| [`official.json`](official.json) | Core extensions (the ones built into WhiteCanvas) | Automatically, from the WhiteCanvas repository |
+| `sources/official/<id>.json`<br>`sources/community/<id>.json` | Where each registered repository is. Contains only `{ "repo": "owner/name" }` | Whoever registers it (by PR) |
+| `resolved/<id>.json` | What was picked up from a registered repository's Releases | This repository's Actions ([`scripts/resolve-sources.mjs`](scripts/resolve-sources.mjs)) |
 
-`official.json` と `resolved/` の 1 件の形は、`index.json` の 1 件と同じです。
+Entries in `official.json` and `resolved/` have the same shape as entries in `index.json`.
 
-## 自分の Extension を載せる
+## Listing your extension
 
-登録は最初の 1 回だけです。以後は、自分のリポジトリで Release を作るだけで、新しい版が一覧に入ります。
+You register only once. After that, every Release you create in your own repository shows up in the index as a new version. For the full guide (`.wceignore`, writing the README, Native code, troubleshooting), see [Listing Your Extension](https://whitecanvas-dev.github.io/WhiteCanvas-site/en/develop/publish.html) on the official site.
 
-### 1. リポジトリを用意する
+### 1. Set up a repository
 
-1 つの Extension につき 1 つのリポジトリにします。直下に `manifest.json` を置きます。
+Use one public repository per extension (the index can't read private repositories), with `manifest.json` at the top level.
 
 ```text
 my-extension/
 ├── manifest.json
-├── README.md            標準の README（アプリの詳細画面に出ます）
-├── README.ja.md         ほかの言語（任意）
-├── docs/screenshot.webp README の画像（任意。同じリポジトリの中に置きます）
+├── README.md            Your main README (shown in the app's detail view)
+├── README.ja.md         Other languages (optional)
+├── docs/screenshot.webp Images for the README (optional; keep them in the same repository)
 └── .github/
     ├── workflows/release.yml
     └── scripts/pack-wce.mjs
 ```
 
-`.github/` の 2 つのファイルは、公式の Extension のリポジトリ（例: [WhiteCanvas-skin-coverflow](https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow)）からそのまま写せます。
+You can copy the two files under `.github/` as they are from any official extension repository (for example [WhiteCanvas-skin-coverflow](https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow)).
 
-### 2. Release を作る
+### 2. Create a Release
 
-`manifest.json` の `version` を上げてコミットし、`v<version>` のタグを付けて push します。
+Bump `version` in `manifest.json`, commit, then tag the commit as `v<version>` and push the tag.
 
 ```bash
 git tag v1.0.0
 git push origin v1.0.0
 ```
 
-ワークフローが `.wce` を作り、Release に載せます。タグと `manifest.json` の `version` が違うと、Release は作られません。
+The workflow builds the `.wce` and attaches it to a Release. If the tag and the `version` in `manifest.json` differ, no Release is created.
 
-### 3. 登録の PR を出す
+### 3. Open a registration PR
 
-このリポジトリに `sources/community/<id>.json` を足す PR を出します。`<id>` は `manifest.json` の `id` と同じにします。
+Open a PR that adds `sources/community/<id>.json` to this repository. Use the same `<id>` as the `id` in `manifest.json`.
 
 ```json
 {
@@ -64,26 +66,26 @@ git push origin v1.0.0
 }
 ```
 
-PR では、次のことが自動で確かめられます。
+The PR automatically checks that:
 
-- リポジトリがあり、`.wce` を添付した Release があること
-- `.wce` の中の `manifest.json` の `id` が、ファイル名の `<id>` と同じであること
-- `manifest.json` の `version` が、Release のタグと同じであること
-- 同じ `id` がすでに使われていないこと
+- The repository exists and has a Release with a `.wce` attached
+- The `id` in the `.wce`'s `manifest.json` matches the `<id>` in the file name
+- The `version` in `manifest.json` matches the Release tag
+- The `id` isn't already taken
 
-### 4. あとは Release を作るだけ
+### 4. From then on, just create Releases
 
-一覧は 6 時間ごとに、登録されたリポジトリの Release を見に行きます。版・対応する WhiteCanvas・ハッシュ・アイコン・README の場所は、`.wce` とリポジトリから読み取ります。一覧に手で書くものは、リポジトリの場所だけです。
+Every 6 hours, the index visits the Releases of every registered repository. It reads the version, the WhiteCanvas versions supported, the hash, the icon, and where the README is from the `.wce` and the repository. The only thing written into the index by hand is where the repository is.
 
-`sources/official/` は WhiteCanvas が作った Extension の置き場所です。どちらに置かれているかで、一覧の `source`（`official` / `community`）が決まります。
+`sources/official/` holds the extensions made by WhiteCanvas. Which folder an entry is in decides its `source` in the index (`official` or `community`).
 
-## 取得する URL
+## URL to fetch
 
 ```text
 https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-registry/main/index.json
 ```
 
-## 全体の形
+## Overall shape
 
 ```json
 {
@@ -96,13 +98,13 @@ https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-registry/main/inde
 }
 ```
 
-| フィールド | 型 | 説明 |
+| Field | Type | Description |
 |---|---|---|
-| `version` | 数値 | この形式の版。今は `1`。互換性のない変更をしたときに上げます |
-| `updated_at` | 文字列 | 最後に中身が変わった日時（UTC、ISO 8601） |
-| `extensions` | 配列 | Extension と Skin。1 つにつき 1 件 |
+| `version` | number | The version of this format. Currently `1`. Raised only for incompatible changes |
+| `updated_at` | string | When the contents last changed (UTC, ISO 8601) |
+| `extensions` | array | Extensions and skins, one entry each |
 
-## Extension 1 件の形
+## Shape of one extension
 
 ```json
 {
@@ -136,78 +138,80 @@ https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-registry/main/inde
 }
 ```
 
-`version`・`url`・`sha256`・`size`・`minAppVersion`・`maxAppVersion` は、最新版の値です。`versions` の先頭と同じ内容になります。
+`version`, `url`, `sha256`, `size`, `minAppVersion`, and `maxAppVersion` describe the latest version. They match the first item in `versions`.
 
-### いつもあるフィールド
+### Always present
 
-| フィールド | 型 | 説明 |
+| Field | Type | Description |
 |---|---|---|
-| `id` | 文字列 | Extension の ID。`manifest.json` の `id` と同じ |
-| `name` | 文字列 | 表示名 |
-| `author` | 文字列 | 作者 |
-| `description` | 文字列 | 説明文 |
-| `version` | 文字列 | 最新版のバージョン |
-| `url` | 文字列 | 最新版の `.wce` を直接ダウンロードできる URL |
-| `homepage` | 文字列 | ソースのある場所 |
-| `type` | 文字列 | `extension` か `skin` |
-| `category` | 文字列 | `core`（コア）・`bundled`（同梱）・`extras`（追加）・`skins` のどれか |
-| `sha256` | 文字列 | 最新版の `.wce` の SHA-256（16 進の小文字） |
-| `size` | 数値 | 最新版の `.wce` のバイト数 |
-| `contentSha256` | 文字列 | 中身だけから計算した指紋。同じ中身を ZIP に詰め直しても変わりません。この一覧を作るスクリプトが、中身が変わったかどうかの判定に使います |
-| `versions` | 配列 | 入手できる版。新しい順 |
-| `source` | 文字列 | `official`（公式）か `community`（公式以外）。どこに登録されているかで決まり、作者は書き換えられません |
+| `id` | string | The extension's ID. Same as `id` in `manifest.json` |
+| `name` | string | Display name |
+| `author` | string | Author |
+| `description` | string | Description |
+| `version` | string | The latest version |
+| `url` | string | A direct download URL for the latest version's `.wce` |
+| `homepage` | string | Where the source is |
+| `type` | string | `extension` or `skin` |
+| `category` | string | `core`, `bundled`, `extras`, or `skins` for official entries. Empty for community entries |
+| `sha256` | string | SHA-256 of the latest version's `.wce` (lowercase hex) |
+| `size` | number | Size in bytes of the latest version's `.wce` |
+| `contentSha256` | string | A fingerprint computed from the contents only, so it stays the same when the same files are zipped again. The scripts that build this index use it to tell whether the contents changed |
+| `versions` | array | The versions available, newest first |
+| `source` | string | `official` or `community`. Decided by where the entry is registered; authors can't change it |
 
-### あるときだけ入るフィールド
+### Present only when applicable
 
-| フィールド | 型 | 説明 |
+| Field | Type | Description |
 |---|---|---|
-| `minAppVersion` | 文字列 | 最新版が動く、最も古い WhiteCanvas のバージョン |
-| `maxAppVersion` | 文字列 | 最新版が動く、最も新しい WhiteCanvas のバージョン。上限を決めている Extension だけ |
-| `runtime` | 文字列 | `quickjs`（JS だけ）・`native`（実行ファイルだけ）・`hybrid`（両方）。Skin には入りません |
-| `platforms` | 配列 | 実行ファイルを含む Extension だけ。対応する OS。今は `["windows"]` |
-| `dependsOn` | 配列 | 先に入っている必要がある Extension の ID |
-| `repo` | 文字列 | 登録されたリポジトリ（`owner/name`）。登録されたリポジトリから取り込んだものだけ |
-| `icon` | 文字列 | アイコン。SVG の文字列（96 KB まで）。画面に出す前に無害化してください |
-| `readmeLocales` | 配列 | `README.<言語>.md` がある言語（例: `["ja"]`）。`readme` と同じフォルダにあります。表示言語に合うものがあればそれを、無ければ `readme` を出します |
-| `readme` | 文字列 | 標準の README（`README.md`。何語で書くかは作者が決めます）の URL。中の画像は、この URL と同じフォルダからの相対パスで読みます。画面に出す前に無害化してください |
+| `minAppVersion` | string | The oldest WhiteCanvas version the latest version works with |
+| `maxAppVersion` | string | The newest WhiteCanvas version the latest version works with. Only for extensions that set an upper limit |
+| `runtime` | string | `quickjs` (JS only), `native` (executable only), or `hybrid` (both). Not set for skins |
+| `platforms` | array | Only for extensions that include an executable. The supported OSes; currently `["windows"]` |
+| `dependsOn` | array | IDs of extensions that must already be installed |
+| `repo` | string | The registered repository (`owner/name`). Only for entries picked up from a registered repository |
+| `icon` | string | The icon, as an SVG string (up to 96 KB). Sanitize it before showing it |
+| `readmeLocales` | array | Languages that have a `README.<language>.md` (for example `["ja"]`), in the same folder as `readme`. Show the one that matches the display language, or `readme` if none does |
+| `readme` | string | URL of the main README (`README.md`; the author chooses its language). Images in it are read by paths relative to this URL. Sanitize it before showing it |
 
-### `versions` の 1 件
+### One item in `versions`
 
-| フィールド | 型 | 説明 |
+| Field | Type | Description |
 |---|---|---|
-| `version` | 文字列 | バージョン |
-| `url` | 文字列 | その版の `.wce` の URL。版ごとに別の URL で、中身が入れ替わることはありません |
-| `sha256` | 文字列 | その版の `.wce` の SHA-256 |
-| `size` | 数値 | その版の `.wce` のバイト数 |
-| `minAppVersion` | 文字列 | その版が動く、最も古い WhiteCanvas のバージョン（あるときだけ） |
-| `maxAppVersion` | 文字列 | その版が動く、最も新しい WhiteCanvas のバージョン（あるときだけ） |
+| `version` | string | The version |
+| `url` | string | URL of that version's `.wce`. Each version has its own URL, and its contents never change |
+| `sha256` | string | SHA-256 of that version's `.wce` |
+| `size` | number | Size in bytes of that version's `.wce` |
+| `minAppVersion` | string | The oldest WhiteCanvas version that version works with (when set) |
+| `maxAppVersion` | string | The newest WhiteCanvas version that version works with (when set) |
 
-## 読む側の決まり
+## Rules for readers
 
-1. **入れる版の選び方**: `versions` を先頭から順に見て、自分の WhiteCanvas のバージョンが `minAppVersion` 以上、`maxAppVersion` 以下（あるときだけ）に入る最初の版を選びます。1 つも合わなければ、その Extension は「入れられる版なし」として扱います。
-2. **ダウンロード後の照合**: 落とした `.wce` の SHA-256 が `sha256` と一致することを確かめます。一致しなければインストールしません。
-3. **実行ファイルを含むものの見分け方**: `platforms` があれば、実行ファイルを含みます。自分の OS が入っていなければ入れられません。
-4. **知らないフィールド**: 無視します。フィールドは今後も増えることがあります。
-5. **`versions` が無い場合**: 外側の `version`・`url`・`sha256` の 1 版だけがあるものとして扱います。
-6. **形式の版**: 先頭の `version` が知らない値のときは、警告を出したうえで、分かる範囲で読みます。
+1. **Choosing a version to install**: Go through `versions` from the top and pick the first one where your WhiteCanvas version is at least `minAppVersion` and, when set, at most `maxAppVersion`. If none fits, treat the extension as having no installable version.
+2. **Checking the download**: Make sure the SHA-256 of the downloaded `.wce` matches `sha256`. If it doesn't, don't install it.
+3. **Spotting executables**: If `platforms` is present, the extension includes an executable. If your OS isn't listed, it can't be installed.
+4. **Unknown fields**: Ignore them. More fields may be added in the future.
+5. **When `versions` is missing**: Treat the outer `version`, `url`, and `sha256` as the only version.
+6. **Format version**: If the top-level `version` has a value you don't know, show a warning and read what you can.
 
-## 残している版
+## Versions kept
 
-Extension ごとに、次の版を `versions` に残しています（コア Extension は Releases からも、それより古い版を消します。Extension ごとのリポジトリの Releases は作者が管理し、一覧に載せないだけで消しません）。
+For each extension, `versions` keeps:
 
-- 新しい順に 3 版
-- 対応する WhiteCanvas のバージョン（`minAppVersion`）ごとに、最後の版
+- The 3 newest versions
+- The last version for each WhiteCanvas version required (`minAppVersion`)
 
-2 つ目の決まりがあるので、最新版が新しい WhiteCanvas を要求するようになっても、古い WhiteCanvas で入れられる版が 1 つは残ります。
+Older versions drop out. Core extensions also have those older files removed from their Releases. For extensions in their own repositories, the author manages the Releases; the index just stops listing old versions and never deletes anything.
 
-## 更新のしくみ
+Because of the second rule, even after the latest version starts requiring a newer WhiteCanvas, at least one version that installs on older WhiteCanvas versions remains.
 
-`index.json` は、次の 2 つの経路でそろえています。
+## How the index is kept up to date
 
-**コア Extension**（`official.json`）: WhiteCanvas 本体のリポジトリから自動で書き換えます。Extension のバージョンが上がると、新しい版の `.wce` を Releases に足してから `official.json` と `index.json` を書き換え、最後に残さない古い版を消します。
+`index.json` is kept in sync through two paths.
 
-**登録されたリポジトリ**（`sources/` → `resolved/`）: 6 時間ごとと、`sources/` が変わったときに、Release を見に行って取り込みます。取り込めなかったとき（リポジトリが一時的に読めないなど）は、前に取り込んだ内容を残します。
+**Core extensions** (`official.json`): Updated automatically from the WhiteCanvas repository. When an extension's version goes up, the new `.wce` is added to the Releases first, then `official.json` and `index.json` are updated, and finally the old versions that are no longer kept are removed.
 
-どちらの場合も、`index.json` に載っている URL は、いつでもダウンロードできる状態にしています。
+**Registered repositories** (`sources/` → `resolved/`): Every 6 hours, and whenever `sources/` changes, the index visits their Releases and picks up what's new. If something can't be picked up (for example, a repository is temporarily unreachable), what was picked up before is kept.
 
-`official.json`・`resolved/`・`index.json` を直接書き換えても、次の反映で上書きされます。手で書き換えるのは `sources/` だけにしてください。
+Either way, every URL in `index.json` can be downloaded at any time.
+
+Editing `official.json`, `resolved/`, or `index.json` directly is overwritten by the next update. Only edit `sources/` by hand.
