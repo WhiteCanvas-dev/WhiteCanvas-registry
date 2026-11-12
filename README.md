@@ -26,7 +26,7 @@ Entries in `official.json` and `resolved/` have the same shape as entries in `in
 
 ## Listing your extension
 
-You register only once. After that, every Release you create in your own repository shows up in the index as a new version. For the full guide (`.wceignore`, writing the README, Native code, troubleshooting), see [Listing Your Extension](https://whitecanvas-dev.github.io/WhiteCanvas-site/en/develop/publish.html) on the official site.
+You register only once. After that, every Release you create in your own repository shows up in the index as a new version. For the full guide (`.wceignore`, writing the README, Native code, troubleshooting), see [Build & Distribute → List it in the index](https://whitecanvas-dev.github.io/WhiteCanvas-site/en/develop/build-and-distribute.html#publish) on the official site.
 
 ### 1. Set up a repository
 
