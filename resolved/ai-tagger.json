@@ -1,0 +1,27 @@
+{
+  "id": "ai-tagger",
+  "name": "AI Tagger",
+  "author": "WhiteCanvas Dev",
+  "description": "画像に Danbooru 形式のタグを AI で提案・付与する。推定エンジンは tagger:* を公開するプロバイダー Extension（wd.tagger 等）に委ね、しきい値・除外・置換・親タグへの振り分けなどの整形と候補ダイアログを担当する。",
+  "version": "0.2.0",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/releases/download/v0.2.0/ai-tagger-0.2.0.wce",
+  "sha256": "b98aa62ee50b25df5e64dff9e0896bd43432675a3c39c810a53aa300415137fe",
+  "size": 14311,
+  "minAppVersion": "0.1.0",
+  "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger",
+  "repo": "WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger",
+  "type": "extension",
+  "category": "bundled",
+  "source": "official",
+  "contentSha256": "b81ba4c4b984b4477880f6028c064f133954cacf4e606b0fd3539cc4be56d8ee",
+  "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4h5.9a1.5 1.5 0 0 1 1.06.44l7.1 7.1a1.5 1.5 0 0 1 0 2.12l-5.9 5.9a1.5 1.5 0 0 1-2.12 0l-7.1-7.1A1.5 1.5 0 0 1 4 11.4V5.5z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1.3\" fill=\"currentColor\"/><path d=\"M15.5 3.5l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6z\" fill=\"currentColor\" opacity=\"0.8\"/></svg>",
+  "versions": [
+    {
+      "version": "0.2.0",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/releases/download/v0.2.0/ai-tagger-0.2.0.wce",
+      "sha256": "b98aa62ee50b25df5e64dff9e0896bd43432675a3c39c810a53aa300415137fe",
+      "size": 14311,
+      "minAppVersion": "0.1.0"
+    }
+  ]
+}

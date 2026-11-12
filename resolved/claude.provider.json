@@ -1,0 +1,30 @@
+{
+  "id": "claude.provider",
+  "name": "Claude Provider",
+  "author": "WhiteCanvas Dev",
+  "description": "Anthropic Messages API（Claude）を ai-chat のプロバイダーとして提供する。ストリーミング・ツール呼び出し・画像入力に対応。",
+  "version": "0.1.3",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/releases/download/v0.1.3/claude.provider-0.1.3.wce",
+  "sha256": "08fa361a683903f1dab40ad6760056bb37bd875d4d940c3615006bea8795cd3c",
+  "size": 5413,
+  "minAppVersion": "0.1.0",
+  "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider",
+  "repo": "WhiteCanvas-dev/WhiteCanvas-ext-claude.provider",
+  "type": "extension",
+  "category": "bundled",
+  "source": "official",
+  "contentSha256": "5b61a1f7dcba9766442f6150c54ebda715a6ef9a918a7b0193a0c21935ba721c",
+  "dependsOn": [
+    "ai-chat"
+  ],
+  "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 3l2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>",
+  "versions": [
+    {
+      "version": "0.1.3",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/releases/download/v0.1.3/claude.provider-0.1.3.wce",
+      "sha256": "08fa361a683903f1dab40ad6760056bb37bd875d4d940c3615006bea8795cd3c",
+      "size": 5413,
+      "minAppVersion": "0.1.0"
+    }
+  ]
+}

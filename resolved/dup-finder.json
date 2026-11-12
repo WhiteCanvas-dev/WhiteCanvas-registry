@@ -1,0 +1,27 @@
+{
+  "id": "dup-finder",
+  "name": "Duplicate Finder",
+  "author": "WhiteCanvas Dev",
+  "description": "管理しているファイルから内容が同じもの（ハッシュ一致。ファイル名は見ない）を探し、専用タブに 1 組 = 横 1 行で並べます。残すものを選んで、他をゴミ箱へ移すか完全に削除できます。",
+  "version": "0.3.0",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.0/dup-finder-0.3.0.wce",
+  "sha256": "c6cfce880a467880dfe1792e06f0758213ae333736fe5969a06df930aa052a3f",
+  "size": 14723,
+  "minAppVersion": "0.1.0",
+  "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder",
+  "repo": "WhiteCanvas-dev/WhiteCanvas-ext-dup-finder",
+  "type": "extension",
+  "category": "extras",
+  "source": "official",
+  "contentSha256": "2f4248ec54f0a85a966314a38b56badf1fc31131130378c2bcf8dc63dbcfc3a1",
+  "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"6\" width=\"11\" height=\"14\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M8 6V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M6.5 13l2 2 3.5-4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "versions": [
+    {
+      "version": "0.3.0",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.0/dup-finder-0.3.0.wce",
+      "sha256": "c6cfce880a467880dfe1792e06f0758213ae333736fe5969a06df930aa052a3f",
+      "size": 14723,
+      "minAppVersion": "0.1.0"
+    }
+  ]
+}

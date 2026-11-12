@@ -1,0 +1,27 @@
+{
+  "id": "quick-flag",
+  "name": "Quick Flag",
+  "author": "WhiteCanvas Dev",
+  "description": "rating（星評価）とは独立に、ワンボタンで positive / negative を付けられるクイック評価機能。ラベル・アイコンはカスタマイズ可能。",
+  "version": "1.6.1",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag/releases/download/v1.6.1/quick-flag-1.6.1.wce",
+  "sha256": "96053169258666eeb708d0bea4f34d453ccb66bd71f93b5b7f74999ddd6ae8cc",
+  "size": 3454,
+  "minAppVersion": "0.1.0",
+  "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag",
+  "repo": "WhiteCanvas-dev/WhiteCanvas-ext-quick-flag",
+  "type": "extension",
+  "category": "extras",
+  "source": "official",
+  "contentSha256": "bbcd4fa39c22a682ecc8306e1f45cc3a44f378c13b315c3027b3b9b959facc27",
+  "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M5 3v18\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M5 4h13l-3 4 3 4H5\" fill=\"currentColor\" opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>",
+  "versions": [
+    {
+      "version": "1.6.1",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag/releases/download/v1.6.1/quick-flag-1.6.1.wce",
+      "sha256": "96053169258666eeb708d0bea4f34d453ccb66bd71f93b5b7f74999ddd6ae8cc",
+      "size": 3454,
+      "minAppVersion": "0.1.0"
+    }
+  ]
+}
