@@ -109,6 +109,7 @@ https://raw.githubusercontent.com/dolphinNa-lab/WhiteCanvas-registry/main/index.
 | `runtime` | 文字列 | `quickjs`（JS だけ）・`native`（実行ファイルだけ）・`hybrid`（両方）。Skin には入りません |
 | `platforms` | 配列 | 実行ファイルを含む Extension だけ。対応する OS。今は `["windows"]` |
 | `dependsOn` | 配列 | 先に入っている必要がある Extension の ID |
+| `icon` | 文字列 | アイコン。SVG の文字列（96 KB まで）。画面に出す前に無害化してください |
 
 ### `versions` の 1 件
 
