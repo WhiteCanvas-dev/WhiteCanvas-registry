@@ -2,13 +2,13 @@
 
 WhiteCanvas の Extension と Skin の一覧です。アプリが読むのは [`index.json`](index.json) の 1 ファイルだけです。
 
-WhiteCanvas はこのファイルを読んで、入れられる Extension と、更新の有無を調べます。人が読むための一覧は [WhiteCanvas-extensions](https://github.com/dolphinNa-lab/WhiteCanvas-extensions) の README にあります。
+WhiteCanvas はこのファイルを読んで、入れられる Extension と、更新の有無を調べます。人が読むための一覧は [WhiteCanvas-extensions](https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions) の README にあります。
 
 | 知りたいこと | 見る場所 |
 |---|---|
-| どんな Extension・Skin があるか | [WhiteCanvas-extensions の README](https://github.com/dolphinNa-lab/WhiteCanvas-extensions#readme) |
-| `.wce` をダウンロードしたい | [WhiteCanvas-extensions の Releases](https://github.com/dolphinNa-lab/WhiteCanvas-extensions/releases) |
-| ソースを読みたい | [WhiteCanvas-extensions](https://github.com/dolphinNa-lab/WhiteCanvas-extensions) の各フォルダ |
+| どんな Extension・Skin があるか | [WhiteCanvas-extensions の README](https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions#readme) |
+| `.wce` をダウンロードしたい | [WhiteCanvas-extensions の Releases](https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases) |
+| ソースを読みたい | [WhiteCanvas-extensions](https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions) の各フォルダ |
 | 一覧の形式を知りたい | このページ |
 
 ## ファイル
@@ -41,7 +41,7 @@ my-extension/
     └── scripts/pack-wce.mjs
 ```
 
-`.github/` の 2 つのファイルは、公式の Extension のリポジトリ（例: [WhiteCanvas-skin-coverflow](https://github.com/dolphinNa-lab/WhiteCanvas-skin-coverflow)）からそのまま写せます。
+`.github/` の 2 つのファイルは、公式の Extension のリポジトリ（例: [WhiteCanvas-skin-coverflow](https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow)）からそのまま写せます。
 
 ### 2. Release を作る
 
@@ -80,7 +80,7 @@ PR では、次のことが自動で確かめられます。
 ## 取得する URL
 
 ```text
-https://raw.githubusercontent.com/dolphinNa-lab/WhiteCanvas-registry/main/index.json
+https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-registry/main/index.json
 ```
 
 ## 全体の形
@@ -111,8 +111,8 @@ https://raw.githubusercontent.com/dolphinNa-lab/WhiteCanvas-registry/main/index.
   "author": "WhiteCanvas Dev",
   "description": "…",
   "version": "0.1.1",
-  "url": "https://github.com/dolphinNa-lab/WhiteCanvas-extensions/releases/download/wd.tagger/wd.tagger-0.1.1.wce",
-  "homepage": "https://github.com/dolphinNa-lab/WhiteCanvas-extensions/tree/main/bundled/wd.tagger",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/wd.tagger/wd.tagger-0.1.1.wce",
+  "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/tree/main/bundled/wd.tagger",
   "type": "extension",
   "category": "bundled",
   "source": "official",
@@ -126,7 +126,7 @@ https://raw.githubusercontent.com/dolphinNa-lab/WhiteCanvas-registry/main/index.
   "versions": [
     {
       "version": "0.1.1",
-      "url": "https://github.com/dolphinNa-lab/WhiteCanvas-extensions/releases/download/wd.tagger/wd.tagger-0.1.1.wce",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/wd.tagger/wd.tagger-0.1.1.wce",
       "sha256": "30723a82f7ad66c620338a7cc986f894d968a7783cf54cdbd229dbe7d04688df",
       "size": 1790588,
       "minAppVersion": "0.1.0"
