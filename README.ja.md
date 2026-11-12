@@ -32,6 +32,8 @@ WhiteCanvas はこのファイルを読んで、入れられる Extension と、
 
 1 つの Extension につき 1 つの公開リポジトリにします（非公開のリポジトリは一覧から読めません）。直下に `manifest.json` を置きます。
 
+`manifest.json` の `id` は、**リポジトリの持ち主（GitHub のユーザー名か組織名）+ `.` + 名前** にします（例: リポジトリが `alice/photo-tagger` なら `alice.photo-tagger`）。GitHub の名前はほかの人と重ならないので、一覧の中を探さなくても、ほかの作者と重ならない `id` になります。大文字と小文字は区別しません。`id` は設定や保存データの置き場所にも使われるので、公開した後は変えないでください。
+
 ```text
 my-extension/
 ├── manifest.json
@@ -58,11 +60,11 @@ git push origin v1.0.0
 
 ### 3. 登録の PR を出す
 
-このリポジトリに `sources/community/<id>.json` を足す PR を出します。`<id>` は `manifest.json` の `id` と同じにします。
+このリポジトリに `sources/community/<id>.json` を足す PR を出します。`<id>` は `manifest.json` の `id` と同じにします（例: `sources/community/alice.photo-tagger.json`）。
 
 ```json
 {
-  "repo": "your-name/my-extension"
+  "repo": "alice/photo-tagger"
 }
 ```
 
@@ -71,6 +73,7 @@ PR では、次のことが自動で確かめられます。
 - リポジトリがあり、`.wce` を添付した Release があること
 - `.wce` の中の `manifest.json` の `id` が、ファイル名の `<id>` と同じであること
 - `manifest.json` の `version` が、Release のタグと同じであること
+- `id` がリポジトリの持ち主の名前 + `.` で始まること（`sources/community/` だけ。公式は対象外）
 - 同じ `id` がすでに使われていないこと
 
 ### 4. あとは Release を作るだけ

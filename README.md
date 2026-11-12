@@ -32,6 +32,8 @@ You register only once. After that, every Release you create in your own reposit
 
 Use one public repository per extension (the index can't read private repositories), with `manifest.json` at the top level.
 
+Set `id` in `manifest.json` to **the repository owner (your GitHub user or organization name) + `.` + a name** (for example `alice.photo-tagger` for the repository `alice/photo-tagger`). GitHub names are unique, so your `id` won't clash with other authors' without you having to search the index. Case doesn't matter. The `id` is also where settings and saved data are kept, so don't change it after you publish.
+
 ```text
 my-extension/
 ├── manifest.json
@@ -58,11 +60,11 @@ The workflow builds the `.wce` and attaches it to a Release. If the tag and the 
 
 ### 3. Open a registration PR
 
-Open a PR that adds `sources/community/<id>.json` to this repository. Use the same `<id>` as the `id` in `manifest.json`.
+Open a PR that adds `sources/community/<id>.json` to this repository. Use the same `<id>` as the `id` in `manifest.json` (for example `sources/community/alice.photo-tagger.json`).
 
 ```json
 {
-  "repo": "your-name/my-extension"
+  "repo": "alice/photo-tagger"
 }
 ```
 
@@ -71,6 +73,7 @@ The PR automatically checks that:
 - The repository exists and has a Release with a `.wce` attached
 - The `id` in the `.wce`'s `manifest.json` matches the `<id>` in the file name
 - The `version` in `manifest.json` matches the Release tag
+- The `id` starts with the repository owner's name + `.` (`sources/community/` only; official entries are exempt)
 - The `id` isn't already taken
 
 ### 4. From then on, just create Releases

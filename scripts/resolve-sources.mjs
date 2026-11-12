@@ -11,6 +11,11 @@
  *
  * official / community のどちらに置いたかで、一覧の `source` が決まる（作者は自分で「公式」を名乗れない）。
  *
+ * community の id は「repo の持ち主 + .」で始める（例: repo が alice/photo-tagger なら alice.photo-tagger）。
+ * GitHub の名前は 1 つしか無いので、作者は一覧の中を探さなくても、ほかの作者と重ならない id を付けられる。
+ * 比べるのは登録に書いた repo の文字列（GitHub の今の持ち主ではない）なので、あとでリポジトリを移しても、
+ * 登録を書き換えない限り結果は変わらない。official（公式）は対象外。
+ *
  * 環境変数 GH_TOKEN（か GITHUB_TOKEN）があれば GitHub API に付ける（公開リポジトリだけなら無くても動くが、回数の上限が低い）。
  */
 
@@ -131,6 +136,13 @@ async function resolveSource(src, previous) {
   if (!ID_RE.test(src.id)) throw new Error('ファイル名（<id>.json）の id に使えない文字があります')
   const def = readJson(src.path)
   if (typeof def.repo !== 'string' || !REPO_RE.test(def.repo)) throw new Error('"repo" は "owner/name" の形で書いてください')
+  if (src.kind === 'community') {
+    // GitHub の名前は大文字と小文字を区別しないので、小文字にそろえて比べる
+    const prefix = `${def.repo.split('/')[0].toLowerCase()}.`
+    if (!src.id.toLowerCase().startsWith(prefix) || src.id.length === prefix.length) {
+      throw new Error(`id は repo の持ち主の名前で始めてください（例: ${prefix}my-extension）`)
+    }
+  }
 
   const repo = await api(`/repos/${def.repo}`)
   const releases = (await api(`/repos/${def.repo}/releases?per_page=30`)).filter((r) => !r.draft && !r.prerelease)
