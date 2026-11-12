@@ -19,7 +19,7 @@ WhiteCanvas はこのファイルを読んで、入れられる Extension と、
 |---|---|---|
 | [`index.json`](index.json) | アプリが読む一覧。下の 2 つを合わせたもの | このリポジトリの Actions（[`scripts/build-index.mjs`](scripts/build-index.mjs)） |
 | [`official.json`](official.json) | コア Extension（WhiteCanvas 本体と一体のもの） | WhiteCanvas 本体のリポジトリからの自動反映 |
-| `sources/official/<id>.json`<br>`sources/community/<id>.json` | 登録されたリポジトリの場所。中身は `{ "repo": "owner/name" }` だけ | 登録する人（PR） |
+| `sources/official/<id>.json`<br>`sources/community/<id>.json` | 登録されたリポジトリの場所。中身は `{ "repo": "owner/name" }` だけ | 登録の Issue からボットが作る PR（か、登録する人の PR） |
 | `resolved/<id>.json` | 登録されたリポジトリの Release から取り込んだ内容 | このリポジトリの Actions（[`scripts/resolve-sources.mjs`](scripts/resolve-sources.mjs)） |
 
 `official.json` と `resolved/` の 1 件の形は、`index.json` の 1 件と同じです。
@@ -58,23 +58,20 @@ git push origin v1.0.0
 
 ワークフローが `.wce` を作り、Release に載せます。タグと `manifest.json` の `version` が違うと、Release は作られません。
 
-### 3. 登録の PR を出す
+### 3. 登録の Issue を送る
 
-このリポジトリに `sources/community/<id>.json` を足す PR を出します。`<id>` は `manifest.json` の `id` と同じにします（例: `sources/community/alice.photo-tagger.json`）。
+[登録の Issue のフォーム](https://github.com/WhiteCanvas-dev/WhiteCanvas-registry/issues/new?template=register.yml)を開き、リポジトリ（`alice/photo-tagger` か GitHub の URL）を書いて送ります。フォークや PR は要りません。
 
-```json
-{
-  "repo": "alice/photo-tagger"
-}
-```
+数分でボットが次のことを確かめます。`id` は Release の `.wce` の `manifest.json` から読むので、書く必要はありません。
 
-PR では、次のことが自動で確かめられます。
-
-- リポジトリがあり、`.wce` を添付した Release があること
-- `.wce` の中の `manifest.json` の `id` が、ファイル名の `<id>` と同じであること
+- リポジトリが公開されていて、`.wce` を添付した Release があること
 - `manifest.json` の `version` が、Release のタグと同じであること
-- `id` がリポジトリの持ち主の名前 + `.` で始まること（`sources/community/` だけ。公式は対象外）
+- `id` がリポジトリの持ち主の名前 + `.` で始まること
 - 同じ `id` がすでに使われていないこと
+
+通れば、ボットが `sources/community/<id>.json` を足す PR を作り、管理者がマージすると一覧に載ります。通らなければ、直すところを Issue にコメントします。リポジトリを直してから Issue を編集すると、もう一度確かめます。
+
+自分で `sources/community/<id>.json`（中身は `{ "repo": "alice/photo-tagger" }`）を足す PR を出しても登録できます。PR でも同じことが自動で確かめられます。
 
 ### 4. あとは Release を作るだけ
 
