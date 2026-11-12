@@ -1,6 +1,8 @@
 # official.json・community/ から index.json を作り直す。
 # 本体からの反映は official.json と index.json を同じコミットで書くので、そのときは差分なしで終わる。
 # community/ が変わったとき（外部の作者の分を足したとき）に、ここが index.json をそろえる。
+# Action はタグではなくコミットで固定する（タグは後から付け替えられるため）。上げるときは、公式のリリースのコミットと、
+# 実行環境（action.yml の using）を確かめてから、コミットと右のコメントの版を一緒に書き換える
 name: build-index
 
 on:
@@ -30,11 +32,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: 22
+          node-version: 24
 
       # PR では合成できるか（id の重複・必須フィールド）だけ確かめる。作った index.json は捨てる
       # （index.json はマージ後にここが書くので、PR に含めなくてよい）
