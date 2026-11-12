@@ -16,10 +16,66 @@ WhiteCanvas はこのファイルを読んで、入れられる Extension と、
 | ファイル | 中身 | 書く人 |
 |---|---|---|
 | [`index.json`](index.json) | アプリが読む一覧。下の 2 つを合わせたもの | このリポジトリの Actions（[`scripts/build-index.mjs`](scripts/build-index.mjs)） |
-| [`official.json`](official.json) | 公式の Extension と Skin | WhiteCanvas 本体のリポジトリからの自動反映 |
-| `community/<id>.json` | 公式以外の Extension。1 つにつき 1 ファイル | （受付はまだ始めていません） |
+| [`official.json`](official.json) | コア Extension（WhiteCanvas 本体と一体のもの） | WhiteCanvas 本体のリポジトリからの自動反映 |
+| `sources/official/<id>.json`<br>`sources/community/<id>.json` | 登録されたリポジトリの場所。中身は `{ "repo": "owner/name" }` だけ | 登録する人（PR） |
+| `resolved/<id>.json` | 登録されたリポジトリの Release から取り込んだ内容 | このリポジトリの Actions（[`scripts/resolve-sources.mjs`](scripts/resolve-sources.mjs)） |
 
-`official.json` と `community/` の 1 件の形は、`index.json` の 1 件と同じです（`source` だけは合成のときに付きます）。
+`official.json` と `resolved/` の 1 件の形は、`index.json` の 1 件と同じです。
+
+## 自分の Extension を載せる
+
+登録は最初の 1 回だけです。以後は、自分のリポジトリで Release を作るだけで、新しい版が一覧に入ります。
+
+### 1. リポジトリを用意する
+
+1 つの Extension につき 1 つのリポジトリにします。直下に `manifest.json` を置きます。
+
+```text
+my-extension/
+├── manifest.json
+├── README.md            標準の README（アプリの詳細画面に出ます）
+├── README.ja.md         ほかの言語（任意）
+├── docs/screenshot.webp README の画像（任意。同じリポジトリの中に置きます）
+└── .github/
+    ├── workflows/release.yml
+    └── scripts/pack-wce.mjs
+```
+
+`.github/` の 2 つのファイルは、公式の Extension のリポジトリ（例: [WhiteCanvas-skin-coverflow](https://github.com/dolphinNa-lab/WhiteCanvas-skin-coverflow)）からそのまま写せます。
+
+### 2. Release を作る
+
+`manifest.json` の `version` を上げてコミットし、`v<version>` のタグを付けて push します。
+
+```bash
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+ワークフローが `.wce` を作り、Release に載せます。タグと `manifest.json` の `version` が違うと、Release は作られません。
+
+### 3. 登録の PR を出す
+
+このリポジトリに `sources/community/<id>.json` を足す PR を出します。`<id>` は `manifest.json` の `id` と同じにします。
+
+```json
+{
+  "repo": "your-name/my-extension"
+}
+```
+
+PR では、次のことが自動で確かめられます。
+
+- リポジトリがあり、`.wce` を添付した Release があること
+- `.wce` の中の `manifest.json` の `id` が、ファイル名の `<id>` と同じであること
+- `manifest.json` の `version` が、Release のタグと同じであること
+- 同じ `id` がすでに使われていないこと
+
+### 4. あとは Release を作るだけ
+
+一覧は 6 時間ごとに、登録されたリポジトリの Release を見に行きます。版・対応する WhiteCanvas・ハッシュ・アイコン・README の場所は、`.wce` とリポジトリから読み取ります。一覧に手で書くものは、リポジトリの場所だけです。
+
+`sources/official/` は WhiteCanvas が作った Extension の置き場所です。どちらに置かれているかで、一覧の `source`（`official` / `community`）が決まります。
 
 ## 取得する URL
 
@@ -98,7 +154,7 @@ https://raw.githubusercontent.com/dolphinNa-lab/WhiteCanvas-registry/main/index.
 | `size` | 数値 | 最新版の `.wce` のバイト数 |
 | `contentSha256` | 文字列 | 中身だけから計算した指紋。同じ中身を ZIP に詰め直しても変わりません。この一覧を作るスクリプトが、中身が変わったかどうかの判定に使います |
 | `versions` | 配列 | 入手できる版。新しい順 |
-| `source` | 文字列 | `official`（公式）か `community`（公式以外）。どのファイルから来たかで決まり、書き換えられません |
+| `source` | 文字列 | `official`（公式）か `community`（公式以外）。どこに登録されているかで決まり、作者は書き換えられません |
 
 ### あるときだけ入るフィールド
 
@@ -109,6 +165,7 @@ https://raw.githubusercontent.com/dolphinNa-lab/WhiteCanvas-registry/main/index.
 | `runtime` | 文字列 | `quickjs`（JS だけ）・`native`（実行ファイルだけ）・`hybrid`（両方）。Skin には入りません |
 | `platforms` | 配列 | 実行ファイルを含む Extension だけ。対応する OS。今は `["windows"]` |
 | `dependsOn` | 配列 | 先に入っている必要がある Extension の ID |
+| `repo` | 文字列 | 登録されたリポジトリ（`owner/name`）。登録されたリポジトリから取り込んだものだけ |
 | `icon` | 文字列 | アイコン。SVG の文字列（96 KB まで）。画面に出す前に無害化してください |
 | `readmeLocales` | 配列 | `README.<言語>.md` がある言語（例: `["ja"]`）。`readme` と同じフォルダにあります。表示言語に合うものがあればそれを、無ければ `readme` を出します |
 | `readme` | 文字列 | 標準の README（`README.md`。何語で書くかは作者が決めます）の URL。中の画像は、この URL と同じフォルダからの相対パスで読みます。画面に出す前に無害化してください |
@@ -144,19 +201,12 @@ Extension ごとに、次の版を `versions` と Releases に残しています
 
 ## 更新のしくみ
 
-公式の分は WhiteCanvas 本体のリポジトリから自動で書き換えています。Extension のバージョンが上がると、次の順で反映されます。
+`index.json` は、次の 2 つの経路でそろえています。
 
-1. ソースを WhiteCanvas-extensions に反映する
-2. 新しい版の `.wce` を Releases に足す
-3. `official.json` を書き換え、同じコミットで `index.json` を作り直す
-4. 残さない古い版の `.wce` を Releases から消す
+**コア Extension**（`official.json`）: WhiteCanvas 本体のリポジトリから自動で書き換えます。Extension のバージョンが上がると、新しい版の `.wce` を Releases に足してから `official.json` と `index.json` を書き換え、最後に残さない古い版を消します。
 
-この順番なので、`index.json` に載っている URL は、いつでもダウンロードできます。
+**登録されたリポジトリ**（`sources/` → `resolved/`）: 6 時間ごとと、`sources/` が変わったときに、Release を見に行って取り込みます。取り込めなかったとき（リポジトリが一時的に読めないなど）は、前に取り込んだ内容を残します。
 
-`official.json` と `index.json` を直接書き換えても、次の反映で上書きされます。直接の編集はしないでください。
+どちらの場合も、`index.json` に載っている URL は、いつでもダウンロードできる状態にしています。
 
-`index.json` を作り直すときの決まり:
-
-- 公式と同じ `id` は `community/` に置けません（合成がエラーになります）
-- `community/` のファイル名は `<id>.json` にします
-- `id`・`name`・`author`・`description`・`version`・`url`・`sha256` が無いものは載りません
+`official.json`・`resolved/`・`index.json` を直接書き換えても、次の反映で上書きされます。手で書き換えるのは `sources/` だけにしてください。
