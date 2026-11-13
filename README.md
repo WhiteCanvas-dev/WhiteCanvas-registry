@@ -215,3 +215,7 @@ Because of the second rule, even after the latest version starts requiring a new
 Either way, every URL in `index.json` can be downloaded at any time.
 
 Editing `official.json`, `resolved/`, or `index.json` directly is overwritten by the next update. Only edit `sources/` by hand.
+
+## License
+
+The scripts and data in this repository are under the [MIT License](LICENSE). Each extension listed in the index has its own license, set by its author.

@@ -213,3 +213,7 @@ Extension ごとに、次の版を `versions` に残しています（コア Ext
 どちらの場合も、`index.json` に載っている URL は、いつでもダウンロードできる状態にしています。
 
 `official.json`・`resolved/`・`index.json` を直接書き換えても、次の反映で上書きされます。手で書き換えるのは `sources/` だけにしてください。
+
+## ライセンス
+
+このリポジトリのスクリプトとデータは [MIT License](LICENSE) です。一覧に載っている各 Extension のライセンスは、それぞれの作者が決めたものです。
