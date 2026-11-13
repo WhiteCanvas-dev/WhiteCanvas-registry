@@ -3,23 +3,30 @@
   "name": "Cinema",
   "author": "WhiteCanvas",
   "description": "動画コレクション向け Netflix スタイルスキン",
-  "version": "0.6.4",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.6.4/skin-cinema-0.6.4.wce",
-  "sha256": "ef9b18fa929291f6d09e5a2770eb0235043f902648b5030c7066655528d15db8",
-  "size": 179981,
+  "version": "0.6.5",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.6.5/skin-cinema-0.6.5.wce",
+  "sha256": "9436a97d723d69ad29d0b9a910579fb47b8a69214b2b2849e5f2fed3632bd2d5",
+  "size": 183094,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema",
   "repo": "WhiteCanvas-dev/WhiteCanvas-skin-cinema",
   "type": "skin",
   "category": "skins",
   "source": "official",
-  "contentSha256": "d61c400af95773b5a5a7873504367d5a91632f86714123687af84325db89af55",
+  "contentSha256": "879293280b88b6001d63712368de56afad4461ce4507a5b3e296a0ff94f719e4",
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"3\" fill=\"#0a0a0a\"/><polygon points=\"9,7 19,12 9,17\" fill=\"#e53935\"/></svg>",
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/main/README.md",
   "readmeLocales": [
     "ja"
   ],
   "versions": [
+    {
+      "version": "0.6.5",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.6.5/skin-cinema-0.6.5.wce",
+      "sha256": "9436a97d723d69ad29d0b9a910579fb47b8a69214b2b2849e5f2fed3632bd2d5",
+      "size": 183094,
+      "minAppVersion": "0.1.0"
+    },
     {
       "version": "0.6.4",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.6.4/skin-cinema-0.6.4.wce",

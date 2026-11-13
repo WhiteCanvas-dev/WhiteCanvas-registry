@@ -3,17 +3,17 @@
   "name": "OpenAI Compatible Provider",
   "author": "WhiteCanvas Dev",
   "description": "OpenAI Chat Completions API とその互換エンドポイント（Gemini 互換 / DeepSeek / Groq / OpenRouter / LM Studio / ollama 等）を ai-chat のプロバイダーとして提供する。",
-  "version": "0.1.4",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-openai.provider/releases/download/v0.1.4/openai.provider-0.1.4.wce",
-  "sha256": "dc6ef22170cc735947b5d0587751f21e59374e065ca91b711199afc2624a3c7b",
-  "size": 9231,
+  "version": "0.1.5",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-openai.provider/releases/download/v0.1.5/openai.provider-0.1.5.wce",
+  "sha256": "7074cf7e9cbed072cf9578b9a8c60714163bbe8b5abdf9bf20497d1f4c3aa2b4",
+  "size": 10318,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-openai.provider",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-openai.provider",
   "type": "extension",
   "category": "bundled",
   "source": "official",
-  "contentSha256": "16c6b331b4b7c18ba524680cb149a5bee1586dcfbc633aaaac74f7621367846e",
+  "contentSha256": "12857392bd68f52c2a1d548631393f6c80feaaea1e5c66e92cdc22bd8eb841ad",
   "dependsOn": [
     "ai-chat"
   ],
@@ -23,6 +23,13 @@
     "ja"
   ],
   "versions": [
+    {
+      "version": "0.1.5",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-openai.provider/releases/download/v0.1.5/openai.provider-0.1.5.wce",
+      "sha256": "7074cf7e9cbed072cf9578b9a8c60714163bbe8b5abdf9bf20497d1f4c3aa2b4",
+      "size": 10318,
+      "minAppVersion": "0.1.0"
+    },
     {
       "version": "0.1.4",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-openai.provider/releases/download/v0.1.4/openai.provider-0.1.4.wce",

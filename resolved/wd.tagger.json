@@ -3,17 +3,17 @@
   "name": "WD Tagger v3",
   "author": "WhiteCanvas Dev",
   "description": "SmilingWolf の WD v3 系タガー（Danbooru 形式タグの分類器・ONNX）をローカルで推論し、ai-tagger に tagger:wd.* として提供する。モデルと ONNX Runtime は初回利用時にダウンロードする（GPU 不要）。",
-  "version": "0.1.3",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.3/wd.tagger-0.1.3.wce",
-  "sha256": "5513aa2b3cc71723cc200706d83e6a77e4a6231d601528815bdc30e832489d70",
-  "size": 1821069,
+  "version": "0.1.4",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.4/wd.tagger-0.1.4.wce",
+  "sha256": "d9207ad3b5473ff9ebcd9f22eff7025c360f91c6ac31878f4cfcc4045ab59b39",
+  "size": 1821332,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger",
   "type": "extension",
   "category": "bundled",
   "source": "official",
-  "contentSha256": "8e781c6a1734e5683e028ec61048790bdbdedc2e4d20a4060aeb97799d92bd79",
+  "contentSha256": "834568dcae66ff8fdd45d22feb9b7f2261df5bdf8321e538142574a3e56fa1f7",
   "runtime": "hybrid",
   "platforms": [
     "windows"
@@ -28,6 +28,13 @@
   ],
   "versions": [
     {
+      "version": "0.1.4",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.4/wd.tagger-0.1.4.wce",
+      "sha256": "d9207ad3b5473ff9ebcd9f22eff7025c360f91c6ac31878f4cfcc4045ab59b39",
+      "size": 1821332,
+      "minAppVersion": "0.1.0"
+    },
+    {
       "version": "0.1.3",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.3/wd.tagger-0.1.3.wce",
       "sha256": "5513aa2b3cc71723cc200706d83e6a77e4a6231d601528815bdc30e832489d70",
@@ -39,13 +46,6 @@
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.2/wd.tagger-0.1.2.wce",
       "sha256": "ba10e5b0354d93bb488547b84c5a36a87a583966c034d253645d91a903f8c1f9",
       "size": 1817198,
-      "minAppVersion": "0.1.0"
-    },
-    {
-      "version": "0.1.1",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.1/wd.tagger-0.1.1.wce",
-      "sha256": "68a3e8dbce01f1598d9588d07c2cd2dfb6e2327a75621e52fcef923ebe5878d8",
-      "size": 1833934,
       "minAppVersion": "0.1.0"
     }
   ]

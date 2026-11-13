@@ -3,17 +3,17 @@
   "name": "ニコニコ Adapter",
   "author": "WhiteCanvas Dev",
   "description": "ニコニコ動画 URL の動画情報を web-bookmark に提供するアダプター。",
-  "version": "1.1.3",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter/releases/download/v1.1.3/niconico.adapter-1.1.3.wce",
-  "sha256": "0bc5a88eec2bdd742dbab10aa2695e7266e6564d94f7ef5c0d0605c776adfc6e",
-  "size": 3401,
+  "version": "1.1.5",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter/releases/download/v1.1.5/niconico.adapter-1.1.5.wce",
+  "sha256": "23a599eaaa040140a71e5c4390a7d9ad0d0305dc885f686b84e59c03857e64b3",
+  "size": 5677,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter",
   "type": "extension",
   "category": "extras",
   "source": "official",
-  "contentSha256": "339e442981e5d83ab9966bab137e37abcd1fcf148a00dd5a17fd5b9b77ee5235",
+  "contentSha256": "f2a4656d06f18e9a43da1df044fcdb65102f9bb005d6d9abfae2f8b5290186f3",
   "dependsOn": [
     "web-bookmark"
   ],
@@ -24,17 +24,24 @@
   ],
   "versions": [
     {
+      "version": "1.1.5",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter/releases/download/v1.1.5/niconico.adapter-1.1.5.wce",
+      "sha256": "23a599eaaa040140a71e5c4390a7d9ad0d0305dc885f686b84e59c03857e64b3",
+      "size": 5677,
+      "minAppVersion": "0.1.0"
+    },
+    {
+      "version": "1.1.4",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter/releases/download/v1.1.4/niconico.adapter-1.1.4.wce",
+      "sha256": "d83e2c346db7b4db7144d45d3248a2a729a5ebbfed2da014e24df807f16cd235",
+      "size": 4231,
+      "minAppVersion": "0.1.0"
+    },
+    {
       "version": "1.1.3",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter/releases/download/v1.1.3/niconico.adapter-1.1.3.wce",
       "sha256": "0bc5a88eec2bdd742dbab10aa2695e7266e6564d94f7ef5c0d0605c776adfc6e",
       "size": 3401,
-      "minAppVersion": "0.1.0"
-    },
-    {
-      "version": "1.1.2",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter/releases/download/v1.1.2/niconico.adapter-1.1.2.wce",
-      "sha256": "891d14ce921fe9411615b47afdbc8ce467181b9a9ae0d4d6aa741eed08f7bd7f",
-      "size": 1327,
       "minAppVersion": "0.1.0"
     }
   ]

@@ -3,17 +3,17 @@
   "name": "YouTube Adapter",
   "author": "WhiteCanvas Dev",
   "description": "YouTube URL の動画情報を web-bookmark に提供するアダプター。",
-  "version": "2.4.3",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.3/youtube.adapter-2.4.3.wce",
-  "sha256": "074b7f972e0f29dba758fd659290d7eb224e9c91e91517e9673a8a6ef1bad6db",
-  "size": 5940,
+  "version": "2.4.5",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.5/youtube.adapter-2.4.5.wce",
+  "sha256": "f542166ba78f87a2589d238cea76aecfa7c28abeec274007de8da058e4d63b6d",
+  "size": 8815,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter",
   "type": "extension",
   "category": "bundled",
   "source": "official",
-  "contentSha256": "511c12b22a64ec05a179f5718122a72a517200fa51af712b327abd798f06e22b",
+  "contentSha256": "ff2749d8dd58d30c3be398ccd6df8d4320e04ca29442b335cfd5f2d8046b4ca2",
   "dependsOn": [
     "web-bookmark"
   ],
@@ -24,17 +24,24 @@
   ],
   "versions": [
     {
+      "version": "2.4.5",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.5/youtube.adapter-2.4.5.wce",
+      "sha256": "f542166ba78f87a2589d238cea76aecfa7c28abeec274007de8da058e4d63b6d",
+      "size": 8815,
+      "minAppVersion": "0.1.0"
+    },
+    {
+      "version": "2.4.4",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.4/youtube.adapter-2.4.4.wce",
+      "sha256": "22c844858a45874ee587309c6687aa5ad0b21af5a93fa81c0b1545ccf6d7781f",
+      "size": 7807,
+      "minAppVersion": "0.1.0"
+    },
+    {
       "version": "2.4.3",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.3/youtube.adapter-2.4.3.wce",
       "sha256": "074b7f972e0f29dba758fd659290d7eb224e9c91e91517e9673a8a6ef1bad6db",
       "size": 5940,
-      "minAppVersion": "0.1.0"
-    },
-    {
-      "version": "2.4.2",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.2/youtube.adapter-2.4.2.wce",
-      "sha256": "32eb76c58ba2f0e9e7c1cb388336348238752f76b607af2151fc8ab8d581e2fd",
-      "size": 3263,
       "minAppVersion": "0.1.0"
     }
   ]

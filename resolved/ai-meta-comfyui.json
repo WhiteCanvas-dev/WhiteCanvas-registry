@@ -3,23 +3,30 @@
   "name": "AI Meta — ComfyUI",
   "author": "WhiteCanvas Dev",
   "description": "ComfyUI 形式の PNG メタデータ（KSampler ノードのプロンプト・モデル・生成パラメータ）を抽出し、FTS5 検索に登録します。",
-  "version": "1.3.1",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui/releases/download/v1.3.1/ai-meta-comfyui-1.3.1.wce",
-  "sha256": "1c890bb1c3729e0c0c3c98588e51e5c379773deb3dbef953c7854791e5b13730",
-  "size": 18958,
+  "version": "1.3.2",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui/releases/download/v1.3.2/ai-meta-comfyui-1.3.2.wce",
+  "sha256": "8e0b90c21ed667ff88161662aad8004a8c4eae081b5c48a6a29771e83a16e4bc",
+  "size": 20027,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui",
   "type": "extension",
   "category": "bundled",
   "source": "official",
-  "contentSha256": "a2f1b655811c4227f6684e1fb763ccaa9e166276af8ef55d4a5e3b777125f2e2",
+  "contentSha256": "d4b10da2986ec826ec192007d09b9783ecb5c018093cf9eaa8a29b558adbe781",
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"5\" cy=\"7\" r=\"2.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"5\" cy=\"17\" r=\"2.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"11\" y=\"9.5\" width=\"8\" height=\"5\" rx=\"1.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M7.5 8L11 11M7.5 16L11 13\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>",
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui/main/README.md",
   "readmeLocales": [
     "ja"
   ],
   "versions": [
+    {
+      "version": "1.3.2",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui/releases/download/v1.3.2/ai-meta-comfyui-1.3.2.wce",
+      "sha256": "8e0b90c21ed667ff88161662aad8004a8c4eae081b5c48a6a29771e83a16e4bc",
+      "size": 20027,
+      "minAppVersion": "0.1.0"
+    },
     {
       "version": "1.3.1",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui/releases/download/v1.3.1/ai-meta-comfyui-1.3.1.wce",
