@@ -3,22 +3,33 @@
   "name": "Vimeo Adapter",
   "author": "WhiteCanvas Dev",
   "description": "Vimeo URL の動画情報を web-bookmark に提供するアダプター。",
-  "version": "1.1.2",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.1.2/vimeo.adapter-1.1.2.wce",
-  "sha256": "e7835d4c579e097cb4718b159249f4fa7298f454b96fd5266708c6a3d9e9e1a2",
-  "size": 1434,
+  "version": "1.1.3",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.1.3/vimeo.adapter-1.1.3.wce",
+  "sha256": "3f9a493c70b3f9066f0524dbdd177e86639b07cd0078647e877e3f6b6c309039",
+  "size": 3466,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter",
   "type": "extension",
   "category": "extras",
   "source": "official",
-  "contentSha256": "3822bb5890a3943e6947e398f03988810faf6abd3e059c181c2a48d3ef0006ff",
+  "contentSha256": "d41ead56beeed1acc331c3fe44deef0038dd47f5069d98dbd07b215fb3053c34",
   "dependsOn": [
     "web-bookmark"
   ],
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M8 9c2 0 3 2.5 4 5 1-2 2-5 4-5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/main/README.md",
+  "readmeLocales": [
+    "ja"
+  ],
   "versions": [
+    {
+      "version": "1.1.3",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.1.3/vimeo.adapter-1.1.3.wce",
+      "sha256": "3f9a493c70b3f9066f0524dbdd177e86639b07cd0078647e877e3f6b6c309039",
+      "size": 3466,
+      "minAppVersion": "0.1.0"
+    },
     {
       "version": "1.1.2",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.1.2/vimeo.adapter-1.1.2.wce",

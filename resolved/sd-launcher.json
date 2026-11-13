@@ -3,19 +3,30 @@
   "name": "SD Launcher",
   "author": "WhiteCanvas Dev",
   "description": "localhost で起動しているツール（Stable Diffusion WebUI 等）をタブ内に開く",
-  "version": "0.1.1",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.1/sd-launcher-0.1.1.wce",
-  "sha256": "a6dc78cb1e29ccf0d8b1e56f66ed76dddbd43c9644582b96f26f302fa5834d13",
-  "size": 1422,
+  "version": "0.1.2",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.2/sd-launcher-0.1.2.wce",
+  "sha256": "969d0aeba4019785360c2f229dcd75cb05ac58d09310c59bc9b1f0ca75320773",
+  "size": 3985,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher",
   "type": "extension",
   "category": "bundled",
   "source": "official",
-  "contentSha256": "043db1dfb231e5ef8e7344dd1b4fe62e494bd3ccdab0d88478c7037ea5362e4f",
+  "contentSha256": "bd465ca25aa21a7a83f415ad8cf9fe581d9747a254968f4ebc7ea27f81e53be6",
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"13\" rx=\"1.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M8 21h8M12 17v4\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M7 12l3-4 3 3 4-5\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/main/README.md",
+  "readmeLocales": [
+    "ja"
+  ],
   "versions": [
+    {
+      "version": "0.1.2",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.2/sd-launcher-0.1.2.wce",
+      "sha256": "969d0aeba4019785360c2f229dcd75cb05ac58d09310c59bc9b1f0ca75320773",
+      "size": 3985,
+      "minAppVersion": "0.1.0"
+    },
     {
       "version": "0.1.1",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.1/sd-launcher-0.1.1.wce",
