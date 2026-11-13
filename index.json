@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-13T15:02:56.443Z",
+  "updated_at": "2026-11-13T19:04:29.412Z",
   "extensions": [
     {
       "id": "archive-zip",
@@ -708,17 +708,17 @@
       "name": "ニコニコ Adapter",
       "author": "WhiteCanvas Dev",
       "description": "ニコニコ動画 URL の動画情報を web-bookmark に提供するアダプター。",
-      "version": "1.1.5",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter/releases/download/v1.1.5/niconico.adapter-1.1.5.wce",
-      "sha256": "23a599eaaa040140a71e5c4390a7d9ad0d0305dc885f686b84e59c03857e64b3",
-      "size": 5677,
+      "version": "1.1.6",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter/releases/download/v1.1.6/niconico.adapter-1.1.6.wce",
+      "sha256": "02a4ace1d66541201ac6a0e5f28519d3bc024df561d632f698f12a54d8f8447d",
+      "size": 7736,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter",
       "type": "extension",
       "category": "extras",
       "source": "official",
-      "contentSha256": "f2a4656d06f18e9a43da1df044fcdb65102f9bb005d6d9abfae2f8b5290186f3",
+      "contentSha256": "b5c48dd91e24836d493f5ee2e3459093d4b01193cf2cde291532bb53dcbda04d",
       "dependsOn": [
         "web-bookmark"
       ],
@@ -728,6 +728,13 @@
         "ja"
       ],
       "versions": [
+        {
+          "version": "1.1.6",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter/releases/download/v1.1.6/niconico.adapter-1.1.6.wce",
+          "sha256": "02a4ace1d66541201ac6a0e5f28519d3bc024df561d632f698f12a54d8f8447d",
+          "size": 7736,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "1.1.5",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter/releases/download/v1.1.5/niconico.adapter-1.1.5.wce",
@@ -740,13 +747,6 @@
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter/releases/download/v1.1.4/niconico.adapter-1.1.4.wce",
           "sha256": "d83e2c346db7b4db7144d45d3248a2a729a5ebbfed2da014e24df807f16cd235",
           "size": 4231,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "1.1.3",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter/releases/download/v1.1.3/niconico.adapter-1.1.3.wce",
-          "sha256": "0bc5a88eec2bdd742dbab10aa2695e7266e6564d94f7ef5c0d0605c776adfc6e",
-          "size": 3401,
           "minAppVersion": "0.1.0"
         }
       ]
@@ -1029,17 +1029,17 @@
       "name": "Vimeo Adapter",
       "author": "WhiteCanvas Dev",
       "description": "Vimeo URL の動画情報を web-bookmark に提供するアダプター。",
-      "version": "1.1.4",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.1.4/vimeo.adapter-1.1.4.wce",
-      "sha256": "e0510940e8b4dcb8bc33166650cf519cf1e14758f491cc67ad6699f1fbb33bc6",
-      "size": 4292,
+      "version": "1.1.5",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.1.5/vimeo.adapter-1.1.5.wce",
+      "sha256": "61d59733db4c22dbdc3d8a28b5a50e87092cc720374ec11d404e111c77c84fc7",
+      "size": 6508,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter",
       "type": "extension",
       "category": "extras",
       "source": "official",
-      "contentSha256": "ae6ad3dd8c8ddb4c6c884894ef66412e5f2e97613634b80141ba93d1f6e98d4e",
+      "contentSha256": "e9561b5b9b021f663bc77b16f9435240f36827c1bd9a0386bdbb73c3b37d5261",
       "dependsOn": [
         "web-bookmark"
       ],
@@ -1049,6 +1049,13 @@
         "ja"
       ],
       "versions": [
+        {
+          "version": "1.1.5",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.1.5/vimeo.adapter-1.1.5.wce",
+          "sha256": "61d59733db4c22dbdc3d8a28b5a50e87092cc720374ec11d404e111c77c84fc7",
+          "size": 6508,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "1.1.4",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.1.4/vimeo.adapter-1.1.4.wce",
@@ -1061,13 +1068,6 @@
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.1.3/vimeo.adapter-1.1.3.wce",
           "sha256": "3f9a493c70b3f9066f0524dbdd177e86639b07cd0078647e877e3f6b6c309039",
           "size": 3466,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "1.1.2",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.1.2/vimeo.adapter-1.1.2.wce",
-          "sha256": "e7835d4c579e097cb4718b159249f4fa7298f454b96fd5266708c6a3d9e9e1a2",
-          "size": 1434,
           "minAppVersion": "0.1.0"
         }
       ]
@@ -1166,17 +1166,17 @@
       "name": "YouTube Adapter",
       "author": "WhiteCanvas Dev",
       "description": "YouTube URL の動画情報を web-bookmark に提供するアダプター。",
-      "version": "2.4.5",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.5/youtube.adapter-2.4.5.wce",
-      "sha256": "f542166ba78f87a2589d238cea76aecfa7c28abeec274007de8da058e4d63b6d",
-      "size": 8815,
+      "version": "2.4.6",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.6/youtube.adapter-2.4.6.wce",
+      "sha256": "986f9f1385d11dd82aa1b65aa9108d364d93220c7417d0d5ad33843ce3f2fc7f",
+      "size": 10784,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter",
       "type": "extension",
       "category": "bundled",
       "source": "official",
-      "contentSha256": "ff2749d8dd58d30c3be398ccd6df8d4320e04ca29442b335cfd5f2d8046b4ca2",
+      "contentSha256": "0f61c71da18ebaf480c9caccbffa7801b3ee32555e462c29c24e346844b08b15",
       "dependsOn": [
         "web-bookmark"
       ],
@@ -1186,6 +1186,13 @@
         "ja"
       ],
       "versions": [
+        {
+          "version": "2.4.6",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.6/youtube.adapter-2.4.6.wce",
+          "sha256": "986f9f1385d11dd82aa1b65aa9108d364d93220c7417d0d5ad33843ce3f2fc7f",
+          "size": 10784,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "2.4.5",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.5/youtube.adapter-2.4.5.wce",
@@ -1198,13 +1205,6 @@
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.4/youtube.adapter-2.4.4.wce",
           "sha256": "22c844858a45874ee587309c6687aa5ad0b21af5a93fa81c0b1545ccf6d7781f",
           "size": 7807,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "2.4.3",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.3/youtube.adapter-2.4.3.wce",
-          "sha256": "074b7f972e0f29dba758fd659290d7eb224e9c91e91517e9673a8a6ef1bad6db",
-          "size": 5940,
           "minAppVersion": "0.1.0"
         }
       ]
