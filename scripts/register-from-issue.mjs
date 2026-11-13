@@ -25,7 +25,7 @@ import { api, listSources, officialIds, readZip, resolveSource } from './resolve
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const REPO_RE = /^[A-Za-z0-9][A-Za-z0-9-]*\/[A-Za-z0-9._-]+$/
-const SITE_GUIDE = 'https://whitecanvas-dev.github.io/WhiteCanvas-site/en/develop/build-and-distribute.html#publish'
+const SITE_GUIDE = 'https://whitecanvas-dev.github.io/WhiteCanvas-site/en/develop/distribute.html#publish'
 
 /** 作者のミス（直せば通るもの）。メッセージをそのまま Issue に出す */
 class RegistrationError extends Error {}

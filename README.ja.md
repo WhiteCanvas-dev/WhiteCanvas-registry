@@ -26,7 +26,7 @@ WhiteCanvas はこのファイルを読んで、入れられる Extension と、
 
 ## 自分の Extension を載せる
 
-登録は最初の 1 回だけです。以後は、自分のリポジトリで Release を作るだけで、新しい版が一覧に入ります。詳しい手順（`.wceignore`・README の書き方・Native を含む場合・うまくいかないとき）は、公式サイトの[ビルドと配布 → 一覧に載せる](https://whitecanvas-dev.github.io/WhiteCanvas-site/develop/build-and-distribute.html#publish)にあります。
+登録は最初の 1 回だけです。以後は、自分のリポジトリで Release を作るだけで、新しい版が一覧に入ります。詳しい手順（`.wceignore`・README の書き方・Native を含む場合・うまくいかないとき）は、公式サイトの[配布する → 一覧に載せる](https://whitecanvas-dev.github.io/WhiteCanvas-site/develop/distribute.html#publish)にあります。
 
 ### 1. リポジトリを用意する
 

@@ -12,7 +12,7 @@ body:
         - `manifest.json` at the top level, with an `id` that starts with the repository owner's name and a dot (for example `alice.photo-tagger` for `alice/photo-tagger`)
         - At least one Release with a `.wce` attached (not a draft or pre-release)
 
-        See [Build & Distribute → List it in the index](https://whitecanvas-dev.github.io/WhiteCanvas-site/en/develop/build-and-distribute.html#publish) for the full guide.
+        See [Distributing → List it in the index](https://whitecanvas-dev.github.io/WhiteCanvas-site/en/develop/distribute.html#publish) for the full guide.
 
         ---
 
@@ -22,7 +22,7 @@ body:
         - 直下の `manifest.json`。`id` はリポジトリの持ち主の名前 + `.` で始める（例: `alice/photo-tagger` なら `alice.photo-tagger`）
         - `.wce` を添付した Release が 1 つ以上（下書き・プレリリースは数えません）
 
-        詳しい手順は [ビルドと配布 → 一覧に載せる](https://whitecanvas-dev.github.io/WhiteCanvas-site/develop/build-and-distribute.html#publish) にあります。
+        詳しい手順は [配布する → 一覧に載せる](https://whitecanvas-dev.github.io/WhiteCanvas-site/develop/distribute.html#publish) にあります。
   - type: input
     id: repository
     attributes:
