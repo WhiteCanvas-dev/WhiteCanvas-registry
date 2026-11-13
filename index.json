@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-13T14:14:45.930Z",
+  "updated_at": "2026-11-13T15:02:56.443Z",
   "extensions": [
     {
       "id": "archive-zip",
@@ -293,16 +293,28 @@
       "name": "Web ブックマーク登録",
       "author": "WhiteCanvas Dev",
       "description": "URL から Web ブックマーク（YouTube・ニコニコ・Vimeo 等）をライブラリに登録する。",
-      "version": "1.3.3",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/web-bookmark/web-bookmark-1.3.3.wce",
+      "version": "1.3.4",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/web-bookmark/web-bookmark-1.3.4.wce",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/tree/main/core/web-bookmark#readme",
       "type": "extension",
       "category": "core",
-      "sha256": "d06075a4d9f8edadc96fc76d4597eae7cca011393d87be5d76fb17b698e837f5",
-      "size": 3786,
-      "contentSha256": "6d585e2adacc4d4bf857f8b93f3f03edfb40c9807c9897670a41a8b3e5fc025b",
+      "sha256": "d83078590c9b7823f4bc85a65574929a8ac69d27705fa2b1d9392a3c8be6ab34",
+      "size": 4288,
+      "contentSha256": "6bdd57aea933caa92d9ec38fcba4bf062497f259c5e859e94ced584a94e20cac",
       "minAppVersion": "0.1.0",
+      "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"12\" cy=\"12\" r=\"9\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M10 8.5l5.5 3.5-5.5 3.5V8.5z\" fill=\"currentColor\" opacity=\"0.7\"/></svg>",
+      "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-extensions/main/core/web-bookmark/README.md",
+      "readmeLocales": [
+        "ja"
+      ],
       "versions": [
+        {
+          "version": "1.3.4",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/web-bookmark/web-bookmark-1.3.4.wce",
+          "sha256": "d83078590c9b7823f4bc85a65574929a8ac69d27705fa2b1d9392a3c8be6ab34",
+          "size": 4288,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "1.3.3",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/web-bookmark/web-bookmark-1.3.3.wce",
@@ -317,11 +329,6 @@
           "size": 1421,
           "minAppVersion": "0.1.0"
         }
-      ],
-      "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"12\" cy=\"12\" r=\"9\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M10 8.5l5.5 3.5-5.5 3.5V8.5z\" fill=\"currentColor\" opacity=\"0.7\"/></svg>",
-      "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-extensions/main/core/web-bookmark/README.md",
-      "readmeLocales": [
-        "ja"
       ],
       "source": "official"
     },
