@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-13T02:44:59.257Z",
+  "updated_at": "2026-11-13T02:46:16.509Z",
   "extensions": [
     {
       "id": "archive-zip",
@@ -336,23 +336,30 @@
       "name": "7Z/CB7 アーカイブハンドラ",
       "author": "WhiteCanvas Dev",
       "description": "7Z・CB7 書庫をバーチャル展開して内部の画像・動画ファイルをライブラリに登録します。Native Runtime で動作します。",
-      "version": "0.1.1",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.1/archive-7z-0.1.1.wce",
-      "sha256": "218fc1c931db7244634bcad3739b72a867e4a8d7b28a3dc8bd8a767b263c4703",
-      "size": 296980,
+      "version": "0.1.2",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.2/archive-7z-0.1.2.wce",
+      "sha256": "39bdcb1d266dc763a2a435707f151558b60c49eadbdecdcf284cb99023fc8620",
+      "size": 290679,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-archive-7z",
       "type": "extension",
       "category": "extras",
       "source": "official",
-      "contentSha256": "02829fa93d780878f5c895553cc3ad0931cf81a0d1a62e11d5efbaffe9e632a7",
+      "contentSha256": "94a1d25da76e5b4f8a5f89a76a976f5f4d596e231da06fa6ad6dfe77ec30bb20",
       "runtime": "native",
       "platforms": [
         "windows"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 8v13H3V8\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"1\" y=\"3\" width=\"22\" height=\"5\" rx=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M10 13h4M12 11v6\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
       "versions": [
+        {
+          "version": "0.1.2",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.2/archive-7z-0.1.2.wce",
+          "sha256": "39bdcb1d266dc763a2a435707f151558b60c49eadbdecdcf284cb99023fc8620",
+          "size": 290679,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.1.1",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.1/archive-7z-0.1.1.wce",
@@ -367,23 +374,30 @@
       "name": "RAR/CBR アーカイブハンドラ",
       "author": "WhiteCanvas Dev",
       "description": "RAR・CBR 書庫をバーチャル展開して内部の画像・動画ファイルをライブラリに登録します。Native Runtime で動作し、公式 UnRAR（フリーウェア）をサイドカーとして同梱しています。",
-      "version": "0.1.1",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.1/archive-rar-0.1.1.wce",
-      "sha256": "abad3c365d89aaa65234c3b012564a66b7481902b6d390d89eadb4a534c5cfdb",
-      "size": 462184,
+      "version": "0.1.2",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.2/archive-rar-0.1.2.wce",
+      "sha256": "b94e2fc3d65a2f05852319ba47b2ea4f171a64eaa4d29f1538e9a6392800cf7a",
+      "size": 456253,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-archive-rar",
       "type": "extension",
       "category": "extras",
       "source": "official",
-      "contentSha256": "fcf9a2111b7aba8d9e1dd6d6cbdb3f04fe3e6d2e217e5465ef67d870742d77ea",
+      "contentSha256": "423e4cf4d137d17f52f17c616059eb8791a74c07a395b04b652851d2d718ca22",
       "runtime": "native",
       "platforms": [
         "windows"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 8v13H3V8\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"1\" y=\"3\" width=\"22\" height=\"5\" rx=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M10 13h4M12 11v6\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
       "versions": [
+        {
+          "version": "0.1.2",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.2/archive-rar-0.1.2.wce",
+          "sha256": "b94e2fc3d65a2f05852319ba47b2ea4f171a64eaa4d29f1538e9a6392800cf7a",
+          "size": 456253,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.1.1",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.1/archive-rar-0.1.1.wce",
@@ -684,17 +698,17 @@
       "name": "WD Tagger v3",
       "author": "WhiteCanvas Dev",
       "description": "SmilingWolf の WD v3 系タガー（Danbooru 形式タグの分類器・ONNX）をローカルで推論し、ai-tagger に tagger:wd.* として提供する。モデルと ONNX Runtime は初回利用時にダウンロードする（GPU 不要）。",
-      "version": "0.1.1",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.1/wd.tagger-0.1.1.wce",
-      "sha256": "68a3e8dbce01f1598d9588d07c2cd2dfb6e2327a75621e52fcef923ebe5878d8",
-      "size": 1833934,
+      "version": "0.1.2",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.2/wd.tagger-0.1.2.wce",
+      "sha256": "ba10e5b0354d93bb488547b84c5a36a87a583966c034d253645d91a903f8c1f9",
+      "size": 1817198,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger",
       "type": "extension",
       "category": "bundled",
       "source": "official",
-      "contentSha256": "0575e5ce73246f23367c034e6cdb5dde4fbee284c4c99c7f1dd3c2cf843f6f70",
+      "contentSha256": "f8d8b1aced3c747c1ed8e6a1d0101e7bbfc884630f284ab74551d8a84c819937",
       "runtime": "hybrid",
       "platforms": [
         "windows"
@@ -704,6 +718,13 @@
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4h5.9a1.5 1.5 0 0 1 1.06.44l7.1 7.1a1.5 1.5 0 0 1 0 2.12l-5.9 5.9a1.5 1.5 0 0 1-2.12 0l-7.1-7.1A1.5 1.5 0 0 1 4 11.4V5.5z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M7.5 8.5h2M7.5 11h4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
       "versions": [
+        {
+          "version": "0.1.2",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.2/wd.tagger-0.1.2.wce",
+          "sha256": "ba10e5b0354d93bb488547b84c5a36a87a583966c034d253645d91a903f8c1f9",
+          "size": 1817198,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.1.1",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.1/wd.tagger-0.1.1.wce",

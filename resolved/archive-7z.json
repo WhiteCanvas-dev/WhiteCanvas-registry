@@ -3,23 +3,30 @@
   "name": "7Z/CB7 アーカイブハンドラ",
   "author": "WhiteCanvas Dev",
   "description": "7Z・CB7 書庫をバーチャル展開して内部の画像・動画ファイルをライブラリに登録します。Native Runtime で動作します。",
-  "version": "0.1.1",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.1/archive-7z-0.1.1.wce",
-  "sha256": "218fc1c931db7244634bcad3739b72a867e4a8d7b28a3dc8bd8a767b263c4703",
-  "size": 296980,
+  "version": "0.1.2",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.2/archive-7z-0.1.2.wce",
+  "sha256": "39bdcb1d266dc763a2a435707f151558b60c49eadbdecdcf284cb99023fc8620",
+  "size": 290679,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-archive-7z",
   "type": "extension",
   "category": "extras",
   "source": "official",
-  "contentSha256": "02829fa93d780878f5c895553cc3ad0931cf81a0d1a62e11d5efbaffe9e632a7",
+  "contentSha256": "94a1d25da76e5b4f8a5f89a76a976f5f4d596e231da06fa6ad6dfe77ec30bb20",
   "runtime": "native",
   "platforms": [
     "windows"
   ],
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 8v13H3V8\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"1\" y=\"3\" width=\"22\" height=\"5\" rx=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M10 13h4M12 11v6\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
   "versions": [
+    {
+      "version": "0.1.2",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.2/archive-7z-0.1.2.wce",
+      "sha256": "39bdcb1d266dc763a2a435707f151558b60c49eadbdecdcf284cb99023fc8620",
+      "size": 290679,
+      "minAppVersion": "0.1.0"
+    },
     {
       "version": "0.1.1",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.1/archive-7z-0.1.1.wce",
