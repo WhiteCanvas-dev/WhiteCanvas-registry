@@ -1,0 +1,8 @@
+{
+  "name": "whitecanvas-registry",
+  "private": true,
+  "description": "Scripts for the WhiteCanvas extension index. Versions are compared with semver (the same rule as WhiteCanvas).",
+  "dependencies": {
+    "semver": "7.8.0"
+  }
+}

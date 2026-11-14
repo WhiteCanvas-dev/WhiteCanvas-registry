@@ -26,6 +26,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { inflateRawSync } from 'node:zlib'
+import semver from 'semver'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const TOKEN = process.env.GH_TOKEN || process.env.GITHUB_TOKEN || ''
@@ -86,14 +87,26 @@ function contentDigest(files) {
   return h.digest('hex')
 }
 
+/**
+ * Whether a string is a semver version (`1.2.0`, `1.2.0-beta.1`, `1.2.0+build`). WhiteCanvas (the Rust `semver` crate) installs nothing else.
+ * npm's `semver` accepts a leading `v` or surrounding spaces and drops build metadata, so a version only counts when
+ * rebuilding it from the parsed result gives back exactly the same string (the same decision as WhiteCanvas).
+ */
+function isSemver(v) {
+  if (typeof v !== 'string') return false
+  const p = semver.parse(v)
+  return p !== null && v === p.version + (p.build.length > 0 ? `+${p.build.join('.')}` : '')
+}
+
+/**
+ * Version order: semver 2.0 precedence (npm's `semver`; WhiteCanvas uses the Rust `semver` crate and the same npm package).
+ * `1.1.0-beta.1` < `1.1.0` < `1.1.1`, and build metadata after `+` is ignored. Unreadable versions sort before readable ones.
+ */
 function compareVersion(a, b) {
-  const pa = String(a).split('.').map((x) => parseInt(x, 10) || 0)
-  const pb = String(b).split('.').map((x) => parseInt(x, 10) || 0)
-  for (let i = 0; i < Math.max(pa.length, pb.length); i++) {
-    const d = (pa[i] ?? 0) - (pb[i] ?? 0)
-    if (d !== 0) return d
-  }
-  return 0
+  const [va, vb] = [isSemver(String(a)), isSemver(String(b))]
+  if (va && vb) return semver.compare(String(a), String(b))
+  if (va !== vb) return va ? 1 : -1
+  return String(a) < String(b) ? -1 : String(a) > String(b) ? 1 : 0
 }
 
 function keptVersions(versions) {
@@ -173,6 +186,11 @@ export async function resolveSource(src, previous, def = readJson(src.path)) {
     const manifest = JSON.parse(files['manifest.json'].toString('utf8'))
     if (manifest.id !== src.id) throw new Error(`${rel.tag_name}: the id in manifest.json (${manifest.id}) is not the registered id (${src.id})`)
     if (manifest.version !== tagVersion) throw new Error(`${rel.tag_name}: the version in manifest.json (${manifest.version}) does not match the tag`)
+    for (const key of ['version', 'minAppVersion', 'maxAppVersion']) {
+      if (manifest[key] !== undefined && !isSemver(manifest[key])) {
+        throw new Error(`${rel.tag_name}: ${key} in manifest.json (${manifest[key]}) is not a semver version (for example 1.2.0, or 1.2.0-beta.1 for a pre-release)`)
+      }
+    }
     const info = { version: manifest.version, url: asset.browser_download_url, sha256: sha256(wce), size: wce.length }
     if (manifest.minAppVersion) info.minAppVersion = manifest.minAppVersion
     if (manifest.maxAppVersion) info.maxAppVersion = manifest.maxAppVersion

@@ -33,6 +33,11 @@ jobs:
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: 24
+          cache: npm
+
+      # 版の比べ方は npm の semver を使う（本体と同じ。T180）。インストール時のスクリプトは動かさない
+      - name: 依存を入れる
+        run: npm ci --ignore-scripts
 
       - name: Check the registration
         env:
