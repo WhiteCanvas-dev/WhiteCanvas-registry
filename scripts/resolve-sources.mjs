@@ -86,15 +86,44 @@ function contentDigest(files) {
   return h.digest('hex')
 }
 
+/**
+ * Version order (the same rule as WhiteCanvas: src-tauri/src/version.rs and scripts/publish-extensions.mjs; change all three together).
+ * Build metadata after `+` is ignored. Everything after the first `-` marks a pre-release. The release part is compared
+ * number by number (missing parts are 0). With the same release part, a pre-release comes first (`1.1.0-beta.1` < `1.1.0`),
+ * and pre-releases follow semver 2.0 (`alpha` < `alpha.1` < `alpha.beta` < `beta` < `beta.2` < `beta.11` < `rc.1`).
+ */
 function compareVersion(a, b) {
-  const pa = String(a).split('.').map((x) => parseInt(x, 10) || 0)
-  const pb = String(b).split('.').map((x) => parseInt(x, 10) || 0)
-  for (let i = 0; i < Math.max(pa.length, pb.length); i++) {
-    const d = (pa[i] ?? 0) - (pb[i] ?? 0)
+  const split = (v) => {
+    const s = String(v).trim().split('+')[0]
+    const i = s.indexOf('-')
+    return i < 0 ? [s, null] : [s.slice(0, i), s.slice(i + 1)]
+  }
+  const [ca, pa] = split(a)
+  const [cb, pb] = split(b)
+  const na = ca.split('.').map((x) => parseInt(x, 10) || 0)
+  const nb = cb.split('.').map((x) => parseInt(x, 10) || 0)
+  for (let i = 0; i < Math.max(na.length, nb.length); i++) {
+    const d = (na[i] ?? 0) - (nb[i] ?? 0)
+    if (d !== 0) return Math.sign(d)
+  }
+  if (pa === null || pb === null) return pa === pb ? 0 : pa === null ? 1 : -1
+  const ia = pa.split('.')
+  const ib = pb.split('.')
+  for (let i = 0; i < Math.min(ia.length, ib.length); i++) {
+    const [x, y] = [ia[i], ib[i]]
+    const [nx, ny] = [/^\d+$/.test(x), /^\d+$/.test(y)]
+    let d
+    if (nx && ny) d = Math.sign(Number(x) - Number(y))
+    else if (nx !== ny) d = nx ? -1 : 1 // numeric identifiers come before alphanumeric ones
+    else d = x < y ? -1 : x > y ? 1 : 0
     if (d !== 0) return d
   }
-  return 0
+  return Math.sign(ia.length - ib.length)
 }
+
+/** A semver version (`1.2.0`, `1.2.0-beta.1`, `1.2.0+build`). WhiteCanvas does not install a version in any other form */
+const SEMVER_RE =
+  /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(?:-((?:0|[1-9]\d*|\d*[a-zA-Z-][0-9a-zA-Z-]*)(?:\.(?:0|[1-9]\d*|\d*[a-zA-Z-][0-9a-zA-Z-]*))*))?(?:\+[0-9a-zA-Z-]+(?:\.[0-9a-zA-Z-]+)*)?$/
 
 function keptVersions(versions) {
   const sorted = [...versions].sort((a, b) => compareVersion(b.version, a.version))
@@ -173,6 +202,11 @@ export async function resolveSource(src, previous, def = readJson(src.path)) {
     const manifest = JSON.parse(files['manifest.json'].toString('utf8'))
     if (manifest.id !== src.id) throw new Error(`${rel.tag_name}: the id in manifest.json (${manifest.id}) is not the registered id (${src.id})`)
     if (manifest.version !== tagVersion) throw new Error(`${rel.tag_name}: the version in manifest.json (${manifest.version}) does not match the tag`)
+    for (const key of ['version', 'minAppVersion', 'maxAppVersion']) {
+      if (manifest[key] !== undefined && !SEMVER_RE.test(String(manifest[key]))) {
+        throw new Error(`${rel.tag_name}: ${key} in manifest.json (${manifest[key]}) is not a semver version (for example 1.2.0, or 1.2.0-beta.1 for a pre-release)`)
+      }
+    }
     const info = { version: manifest.version, url: asset.browser_download_url, sha256: sha256(wce), size: wce.length }
     if (manifest.minAppVersion) info.minAppVersion = manifest.minAppVersion
     if (manifest.maxAppVersion) info.maxAppVersion = manifest.maxAppVersion
