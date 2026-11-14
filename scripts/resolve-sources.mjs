@@ -26,6 +26,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { inflateRawSync } from 'node:zlib'
+import semver from 'semver'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const TOKEN = process.env.GH_TOKEN || process.env.GITHUB_TOKEN || ''
@@ -87,43 +88,26 @@ function contentDigest(files) {
 }
 
 /**
- * Version order (the same rule as WhiteCanvas: src-tauri/src/version.rs and scripts/publish-extensions.mjs; change all three together).
- * Build metadata after `+` is ignored. Everything after the first `-` marks a pre-release. The release part is compared
- * number by number (missing parts are 0). With the same release part, a pre-release comes first (`1.1.0-beta.1` < `1.1.0`),
- * and pre-releases follow semver 2.0 (`alpha` < `alpha.1` < `alpha.beta` < `beta` < `beta.2` < `beta.11` < `rc.1`).
+ * Whether a string is a semver version (`1.2.0`, `1.2.0-beta.1`, `1.2.0+build`). WhiteCanvas (the Rust `semver` crate) installs nothing else.
+ * npm's `semver` accepts a leading `v` or surrounding spaces and drops build metadata, so a version only counts when
+ * rebuilding it from the parsed result gives back exactly the same string (the same decision as WhiteCanvas).
  */
-function compareVersion(a, b) {
-  const split = (v) => {
-    const s = String(v).trim().split('+')[0]
-    const i = s.indexOf('-')
-    return i < 0 ? [s, null] : [s.slice(0, i), s.slice(i + 1)]
-  }
-  const [ca, pa] = split(a)
-  const [cb, pb] = split(b)
-  const na = ca.split('.').map((x) => parseInt(x, 10) || 0)
-  const nb = cb.split('.').map((x) => parseInt(x, 10) || 0)
-  for (let i = 0; i < Math.max(na.length, nb.length); i++) {
-    const d = (na[i] ?? 0) - (nb[i] ?? 0)
-    if (d !== 0) return Math.sign(d)
-  }
-  if (pa === null || pb === null) return pa === pb ? 0 : pa === null ? 1 : -1
-  const ia = pa.split('.')
-  const ib = pb.split('.')
-  for (let i = 0; i < Math.min(ia.length, ib.length); i++) {
-    const [x, y] = [ia[i], ib[i]]
-    const [nx, ny] = [/^\d+$/.test(x), /^\d+$/.test(y)]
-    let d
-    if (nx && ny) d = Math.sign(Number(x) - Number(y))
-    else if (nx !== ny) d = nx ? -1 : 1 // numeric identifiers come before alphanumeric ones
-    else d = x < y ? -1 : x > y ? 1 : 0
-    if (d !== 0) return d
-  }
-  return Math.sign(ia.length - ib.length)
+function isSemver(v) {
+  if (typeof v !== 'string') return false
+  const p = semver.parse(v)
+  return p !== null && v === p.version + (p.build.length > 0 ? `+${p.build.join('.')}` : '')
 }
 
-/** A semver version (`1.2.0`, `1.2.0-beta.1`, `1.2.0+build`). WhiteCanvas does not install a version in any other form */
-const SEMVER_RE =
-  /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(?:-((?:0|[1-9]\d*|\d*[a-zA-Z-][0-9a-zA-Z-]*)(?:\.(?:0|[1-9]\d*|\d*[a-zA-Z-][0-9a-zA-Z-]*))*))?(?:\+[0-9a-zA-Z-]+(?:\.[0-9a-zA-Z-]+)*)?$/
+/**
+ * Version order: semver 2.0 precedence (npm's `semver`; WhiteCanvas uses the Rust `semver` crate and the same npm package).
+ * `1.1.0-beta.1` < `1.1.0` < `1.1.1`, and build metadata after `+` is ignored. Unreadable versions sort before readable ones.
+ */
+function compareVersion(a, b) {
+  const [va, vb] = [isSemver(String(a)), isSemver(String(b))]
+  if (va && vb) return semver.compare(String(a), String(b))
+  if (va !== vb) return va ? 1 : -1
+  return String(a) < String(b) ? -1 : String(a) > String(b) ? 1 : 0
+}
 
 function keptVersions(versions) {
   const sorted = [...versions].sort((a, b) => compareVersion(b.version, a.version))
@@ -203,7 +187,7 @@ export async function resolveSource(src, previous, def = readJson(src.path)) {
     if (manifest.id !== src.id) throw new Error(`${rel.tag_name}: the id in manifest.json (${manifest.id}) is not the registered id (${src.id})`)
     if (manifest.version !== tagVersion) throw new Error(`${rel.tag_name}: the version in manifest.json (${manifest.version}) does not match the tag`)
     for (const key of ['version', 'minAppVersion', 'maxAppVersion']) {
-      if (manifest[key] !== undefined && !SEMVER_RE.test(String(manifest[key]))) {
+      if (manifest[key] !== undefined && !isSemver(manifest[key])) {
         throw new Error(`${rel.tag_name}: ${key} in manifest.json (${manifest[key]}) is not a semver version (for example 1.2.0, or 1.2.0-beta.1 for a pre-release)`)
       }
     }
