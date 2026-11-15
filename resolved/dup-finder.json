@@ -3,23 +3,30 @@
   "name": "Duplicate Finder",
   "author": "WhiteCanvas Dev",
   "description": "管理しているファイルから内容が同じもの（ハッシュ一致。ファイル名は見ない）を探し、専用タブに 1 組 = 横 1 行で並べます。残すものを選んで、他をゴミ箱へ移すか完全に削除できます。",
-  "version": "0.3.2",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.2/dup-finder-0.3.2.wce",
-  "sha256": "b8853c6f2ea7754a47587ad48a1ecaf4ccd8abff08abbd0f9b6e59f8307bf58c",
-  "size": 65313,
+  "version": "0.3.3",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.3/dup-finder-0.3.3.wce",
+  "sha256": "bd9124e804766e78083d8fe9a7e94b421ea4ba9958c79652ebbe5396b12e54f1",
+  "size": 65577,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-dup-finder",
   "type": "extension",
   "category": "extras",
   "source": "official",
-  "contentSha256": "c877fbd0b5e6a37529a67b1b955524895be4c29008191e0aedd088f41767413e",
+  "contentSha256": "8262ca488146521b31ab7baa99e651fc80514b26eaffa04dcb2cd651230e8eb5",
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"6\" width=\"11\" height=\"14\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M8 6V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M6.5 13l2 2 3.5-4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/main/README.md",
   "readmeLocales": [
     "ja"
   ],
   "versions": [
+    {
+      "version": "0.3.3",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.3/dup-finder-0.3.3.wce",
+      "sha256": "bd9124e804766e78083d8fe9a7e94b421ea4ba9958c79652ebbe5396b12e54f1",
+      "size": 65577,
+      "minAppVersion": "0.1.0"
+    },
     {
       "version": "0.3.2",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.2/dup-finder-0.3.2.wce",
@@ -32,13 +39,6 @@
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.1/dup-finder-0.3.1.wce",
       "sha256": "dd28636e92cb63fae00eeb6e319546b88de6baae9f17349b63e2728d71fab7d3",
       "size": 65106,
-      "minAppVersion": "0.1.0"
-    },
-    {
-      "version": "0.3.0",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.0/dup-finder-0.3.0.wce",
-      "sha256": "c6cfce880a467880dfe1792e06f0758213ae333736fe5969a06df930aa052a3f",
-      "size": 14723,
       "minAppVersion": "0.1.0"
     }
   ]

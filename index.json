@@ -1,29 +1,36 @@
 {
   "version": 1,
-  "updated_at": "2026-11-14T11:08:08.671Z",
+  "updated_at": "2026-11-15T18:55:55.576Z",
   "extensions": [
     {
       "id": "ai-chat",
       "name": "AI Chat",
       "author": "WhiteCanvas Dev",
       "description": "左パネルのチャットから自然言語でライブラリを検索・タグ付け・評価する。AI への接続はプロバイダー Extension（claude.provider / openai.provider 等）に委ね、ツールはコアの MCP ツール層を使う。",
-      "version": "0.1.5",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/releases/download/v0.1.5/ai-chat-0.1.5.wce",
-      "sha256": "070e2172f22c7a9b2b18415a5d7b784813be3560482ed204ba8dc70d16e811c1",
-      "size": 271474,
+      "version": "0.1.6",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/releases/download/v0.1.6/ai-chat-0.1.6.wce",
+      "sha256": "399ff02f6208768af885c691284c199d9db89a95e79deb4efe4a427d43208622",
+      "size": 271682,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-ai-chat",
       "type": "extension",
       "category": "bundled",
       "source": "official",
-      "contentSha256": "a8a60d2ee9681f4e153b18c9e446b98e90c72287508f632292a2d2ced4b9666a",
+      "contentSha256": "e41884b2b7e451d498fe333f085f30b922a6670912412398adab29d15d6b2296",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5v-7z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M12 7.5l1 2.3 2.3 1-2.3 1-1 2.3-1-2.3-2.3-1 2.3-1z\" fill=\"currentColor\" opacity=\"0.8\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/main/README.md",
       "readmeLocales": [
         "ja"
       ],
       "versions": [
+        {
+          "version": "0.1.6",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/releases/download/v0.1.6/ai-chat-0.1.6.wce",
+          "sha256": "399ff02f6208768af885c691284c199d9db89a95e79deb4efe4a427d43208622",
+          "size": 271682,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.1.5",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/releases/download/v0.1.5/ai-chat-0.1.5.wce",
@@ -37,13 +44,6 @@
           "sha256": "53453d979df614dea4b88c031b8b98fa3b0c2f89d3ff6fcd83434cc44dad5c9a",
           "size": 270859,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.1.3",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/releases/download/v0.1.3/ai-chat-0.1.3.wce",
-          "sha256": "6908f5b1df7e16cffd28c965bf45037683faa99b96a070dd407db8f7d4545b84",
-          "size": 12496,
-          "minAppVersion": "0.1.0"
         }
       ]
     },
@@ -52,23 +52,30 @@
       "name": "AI Meta — Stable Diffusion / A1111",
       "author": "WhiteCanvas Dev",
       "description": "Stable Diffusion / Automatic1111 形式の PNG メタデータ（プロンプト・モデル・生成パラメータ）を抽出し、FTS5 検索に登録します。",
-      "version": "1.4.2",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.4.2/ai-meta-a1111-1.4.2.wce",
-      "sha256": "e5cbd7a8340c3d38488f0ffb59e8fa99416bcd99c0cfd19b3b5f1c02eb01c3a3",
-      "size": 260466,
+      "version": "1.4.3",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.4.3/ai-meta-a1111-1.4.3.wce",
+      "sha256": "5caff6313a49a81827ae427d100572731c7ee0bb96f4e8f4a73d6a297cb4d65f",
+      "size": 260679,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111",
       "type": "extension",
       "category": "bundled",
       "source": "official",
-      "contentSha256": "d5b37caf4cbbf39c821952d0c188077c53c0334d861e3f187533d98f73e17964",
+      "contentSha256": "6490677cb24465a766786a9cf7d2885e7acdeebe3f2c9e6e3e71d16c1040e063",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 9l3-5h12l3 5-9 11L3 9z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M3 9h18M8 4l1.5 5M16 4l-1.5 5M12 4v5\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/main/README.md",
       "readmeLocales": [
         "ja"
       ],
       "versions": [
+        {
+          "version": "1.4.3",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.4.3/ai-meta-a1111-1.4.3.wce",
+          "sha256": "5caff6313a49a81827ae427d100572731c7ee0bb96f4e8f4a73d6a297cb4d65f",
+          "size": 260679,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "1.4.2",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.4.2/ai-meta-a1111-1.4.2.wce",
@@ -82,13 +89,6 @@
           "sha256": "af8097c91165a8878b4c1904861560c8bd7c39841d37b934951a6cffdb2bba19",
           "size": 259397,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "1.4.0",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.4.0/ai-meta-a1111-1.4.0.wce",
-          "sha256": "8bd198afdaf33f8d54203682c55c6f7bd953ddcb042e2845341354fbbe8b26f1",
-          "size": 14700,
-          "minAppVersion": "0.1.0"
         }
       ]
     },
@@ -97,23 +97,30 @@
       "name": "AI Meta — ComfyUI",
       "author": "WhiteCanvas Dev",
       "description": "ComfyUI 形式の PNG メタデータ（KSampler ノードのプロンプト・モデル・生成パラメータ）を抽出し、FTS5 検索に登録します。",
-      "version": "1.3.2",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui/releases/download/v1.3.2/ai-meta-comfyui-1.3.2.wce",
-      "sha256": "8e0b90c21ed667ff88161662aad8004a8c4eae081b5c48a6a29771e83a16e4bc",
-      "size": 20027,
+      "version": "1.3.3",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui/releases/download/v1.3.3/ai-meta-comfyui-1.3.3.wce",
+      "sha256": "dee441ca9b793c8dfc83e874888e37d824aa0d5cad03be18610335aa459afc58",
+      "size": 20230,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui",
       "type": "extension",
       "category": "bundled",
       "source": "official",
-      "contentSha256": "d4b10da2986ec826ec192007d09b9783ecb5c018093cf9eaa8a29b558adbe781",
+      "contentSha256": "641fc9a90949b3ff082ddfaa84ab8476563d43c626beff49cdf640ab46e2175f",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"5\" cy=\"7\" r=\"2.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"5\" cy=\"17\" r=\"2.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"11\" y=\"9.5\" width=\"8\" height=\"5\" rx=\"1.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M7.5 8L11 11M7.5 16L11 13\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui/main/README.md",
       "readmeLocales": [
         "ja"
       ],
       "versions": [
+        {
+          "version": "1.3.3",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui/releases/download/v1.3.3/ai-meta-comfyui-1.3.3.wce",
+          "sha256": "dee441ca9b793c8dfc83e874888e37d824aa0d5cad03be18610335aa459afc58",
+          "size": 20230,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "1.3.2",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui/releases/download/v1.3.2/ai-meta-comfyui-1.3.2.wce",
@@ -127,13 +134,6 @@
           "sha256": "1c890bb1c3729e0c0c3c98588e51e5c379773deb3dbef953c7854791e5b13730",
           "size": 18958,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "1.3.0",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui/releases/download/v1.3.0/ai-meta-comfyui-1.3.0.wce",
-          "sha256": "ebeb1ac7a514de1896aa313ec32f1dd27bc26bc0c9e0dbfc15a193cfa9fc5671",
-          "size": 14984,
-          "minAppVersion": "0.1.0"
         }
       ]
     },
@@ -142,23 +142,30 @@
       "name": "AI Tagger",
       "author": "WhiteCanvas Dev",
       "description": "画像に Danbooru 形式のタグを AI で提案・付与する。推定エンジンは tagger:* を公開するプロバイダー Extension（wd.tagger 等）に委ね、しきい値・除外・置換・親タグへの振り分けなどの整形と候補ダイアログを担当する。",
-      "version": "0.2.2",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/releases/download/v0.2.2/ai-tagger-0.2.2.wce",
-      "sha256": "f73fe2b72e4eedf0084edb841011075ac210038b815345cbcd193e272f7ddfd3",
-      "size": 159052,
+      "version": "0.2.3",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/releases/download/v0.2.3/ai-tagger-0.2.3.wce",
+      "sha256": "29f594375bda8a67f09124491d4c9fc74752639b48269b1ef8ddbad4e83b3748",
+      "size": 159303,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger",
       "type": "extension",
       "category": "bundled",
       "source": "official",
-      "contentSha256": "4bba8faab3deec4ccf59cc9ee69c99155604fdd04afa57aee73a106fc338dea4",
+      "contentSha256": "424277b4063d76ace717db6cda9cb92e70455164a82721e1e031eeea0a2854b6",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4h5.9a1.5 1.5 0 0 1 1.06.44l7.1 7.1a1.5 1.5 0 0 1 0 2.12l-5.9 5.9a1.5 1.5 0 0 1-2.12 0l-7.1-7.1A1.5 1.5 0 0 1 4 11.4V5.5z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1.3\" fill=\"currentColor\"/><path d=\"M15.5 3.5l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6z\" fill=\"currentColor\" opacity=\"0.8\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/main/README.md",
       "readmeLocales": [
         "ja"
       ],
       "versions": [
+        {
+          "version": "0.2.3",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/releases/download/v0.2.3/ai-tagger-0.2.3.wce",
+          "sha256": "29f594375bda8a67f09124491d4c9fc74752639b48269b1ef8ddbad4e83b3748",
+          "size": 159303,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.2.2",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/releases/download/v0.2.2/ai-tagger-0.2.2.wce",
@@ -172,13 +179,6 @@
           "sha256": "978342d32c97883fed0753bafce9d0bfda79d9f28f0a99ee039a1a426b7632c6",
           "size": 156377,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.2.0",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/releases/download/v0.2.0/ai-tagger-0.2.0.wce",
-          "sha256": "b98aa62ee50b25df5e64dff9e0896bd43432675a3c39c810a53aa300415137fe",
-          "size": 14311,
-          "minAppVersion": "0.1.0"
         }
       ]
     },
@@ -187,17 +187,17 @@
       "name": "7Z/CB7 アーカイブハンドラ",
       "author": "WhiteCanvas Dev",
       "description": "7Z・CB7 書庫をバーチャル展開して内部の画像・動画ファイルをライブラリに登録します。Native Runtime で動作します。",
-      "version": "0.1.3",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.3/archive-7z-0.1.3.wce",
-      "sha256": "94e2169d8e6c844de647ea5623b9895f93071b66ccf4019d29bf065efecd343a",
-      "size": 293409,
+      "version": "0.1.4",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.4/archive-7z-0.1.4.wce",
+      "sha256": "cead572da87336f1d6e293b059c036e8dd20a18f2ce1980641aedb2e6212a347",
+      "size": 294044,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-archive-7z",
       "type": "extension",
       "category": "extras",
       "source": "official",
-      "contentSha256": "fc5c6bac61eaeec5565f7c1280c8d2bba8cc4daf259480c7edce971daa831e15",
+      "contentSha256": "e11da91207a1f0a2010c1e453b467b51f595b5377b5ab70d8e0a49678ddcf421",
       "runtime": "native",
       "platforms": [
         "windows"
@@ -208,6 +208,13 @@
         "ja"
       ],
       "versions": [
+        {
+          "version": "0.1.4",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.4/archive-7z-0.1.4.wce",
+          "sha256": "cead572da87336f1d6e293b059c036e8dd20a18f2ce1980641aedb2e6212a347",
+          "size": 294044,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.1.3",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.3/archive-7z-0.1.3.wce",
@@ -221,13 +228,6 @@
           "sha256": "39bdcb1d266dc763a2a435707f151558b60c49eadbdecdcf284cb99023fc8620",
           "size": 290679,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.1.1",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.1/archive-7z-0.1.1.wce",
-          "sha256": "218fc1c931db7244634bcad3739b72a867e4a8d7b28a3dc8bd8a767b263c4703",
-          "size": 296980,
-          "minAppVersion": "0.1.0"
         }
       ]
     },
@@ -236,17 +236,17 @@
       "name": "RAR/CBR アーカイブハンドラ",
       "author": "WhiteCanvas Dev",
       "description": "RAR・CBR 書庫をバーチャル展開して内部の画像・動画ファイルをライブラリに登録します。Native Runtime で動作し、公式 UnRAR（フリーウェア）をサイドカーとして同梱しています。",
-      "version": "0.1.3",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.3/archive-rar-0.1.3.wce",
-      "sha256": "5966998bef8e9125ee7e77ed4ebfe315c47917be20577172e15049083b97976c",
-      "size": 459229,
+      "version": "0.1.4",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.4/archive-rar-0.1.4.wce",
+      "sha256": "c74a3b538799fb80dc9fd1f2d5840d1a321dee8a7807f562c067b505339f7b65",
+      "size": 459950,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-archive-rar",
       "type": "extension",
       "category": "extras",
       "source": "official",
-      "contentSha256": "9fb76eea567087e1010fedb83883a57be11f18316e1df20eead8385a0daea341",
+      "contentSha256": "986cdc0771f37916f60b7f93cc2f2ad7a22146af1456aa8966ebb594072862c6",
       "runtime": "native",
       "platforms": [
         "windows"
@@ -257,6 +257,13 @@
         "ja"
       ],
       "versions": [
+        {
+          "version": "0.1.4",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.4/archive-rar-0.1.4.wce",
+          "sha256": "c74a3b538799fb80dc9fd1f2d5840d1a321dee8a7807f562c067b505339f7b65",
+          "size": 459950,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.1.3",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.3/archive-rar-0.1.3.wce",
@@ -270,13 +277,6 @@
           "sha256": "b94e2fc3d65a2f05852319ba47b2ea4f171a64eaa4d29f1538e9a6392800cf7a",
           "size": 456253,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.1.1",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.1/archive-rar-0.1.1.wce",
-          "sha256": "abad3c365d89aaa65234c3b012564a66b7481902b6d390d89eadb4a534c5cfdb",
-          "size": 462184,
-          "minAppVersion": "0.1.0"
         }
       ]
     },
@@ -285,17 +285,17 @@
       "name": "Claude Provider",
       "author": "WhiteCanvas Dev",
       "description": "Anthropic Messages API（Claude）を ai-chat のプロバイダーとして提供する。ストリーミング・ツール呼び出し・画像入力に対応。",
-      "version": "0.1.5",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/releases/download/v0.1.5/claude.provider-0.1.5.wce",
-      "sha256": "e06671a2289dafbda7aa18954ed07c2d7bb970cf11cc85288caa4600d2dd3d69",
-      "size": 9132,
+      "version": "0.1.6",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/releases/download/v0.1.6/claude.provider-0.1.6.wce",
+      "sha256": "0f718a24a4c907d6c051badd3506fdce06fbee3f45e519433ce5f692e339d8e4",
+      "size": 9290,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-claude.provider",
       "type": "extension",
       "category": "bundled",
       "source": "official",
-      "contentSha256": "f635bfa86d357a9876a0118852d4441d043910634b31035261483598d07881f0",
+      "contentSha256": "9085db5bc65ab512f192b6b735e64def91c6968b27d4335ea29c3ecfeadf294f",
       "dependsOn": [
         "ai-chat"
       ],
@@ -305,6 +305,13 @@
         "ja"
       ],
       "versions": [
+        {
+          "version": "0.1.6",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/releases/download/v0.1.6/claude.provider-0.1.6.wce",
+          "sha256": "0f718a24a4c907d6c051badd3506fdce06fbee3f45e519433ce5f692e339d8e4",
+          "size": 9290,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.1.5",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/releases/download/v0.1.5/claude.provider-0.1.5.wce",
@@ -318,13 +325,6 @@
           "sha256": "40895754f5b17d2f23d1362b4a158a939efdc58b4c85cbe6b5cb3b87001de1a8",
           "size": 8636,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.1.3",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/releases/download/v0.1.3/claude.provider-0.1.3.wce",
-          "sha256": "08fa361a683903f1dab40ad6760056bb37bd875d4d940c3615006bea8795cd3c",
-          "size": 5413,
-          "minAppVersion": "0.1.0"
         }
       ]
     },
@@ -333,23 +333,30 @@
       "name": "Duplicate Finder",
       "author": "WhiteCanvas Dev",
       "description": "管理しているファイルから内容が同じもの（ハッシュ一致。ファイル名は見ない）を探し、専用タブに 1 組 = 横 1 行で並べます。残すものを選んで、他をゴミ箱へ移すか完全に削除できます。",
-      "version": "0.3.2",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.2/dup-finder-0.3.2.wce",
-      "sha256": "b8853c6f2ea7754a47587ad48a1ecaf4ccd8abff08abbd0f9b6e59f8307bf58c",
-      "size": 65313,
+      "version": "0.3.3",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.3/dup-finder-0.3.3.wce",
+      "sha256": "bd9124e804766e78083d8fe9a7e94b421ea4ba9958c79652ebbe5396b12e54f1",
+      "size": 65577,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-dup-finder",
       "type": "extension",
       "category": "extras",
       "source": "official",
-      "contentSha256": "c877fbd0b5e6a37529a67b1b955524895be4c29008191e0aedd088f41767413e",
+      "contentSha256": "8262ca488146521b31ab7baa99e651fc80514b26eaffa04dcb2cd651230e8eb5",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"6\" width=\"11\" height=\"14\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M8 6V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M6.5 13l2 2 3.5-4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/main/README.md",
       "readmeLocales": [
         "ja"
       ],
       "versions": [
+        {
+          "version": "0.3.3",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.3/dup-finder-0.3.3.wce",
+          "sha256": "bd9124e804766e78083d8fe9a7e94b421ea4ba9958c79652ebbe5396b12e54f1",
+          "size": 65577,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.3.2",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.2/dup-finder-0.3.2.wce",
@@ -363,13 +370,6 @@
           "sha256": "dd28636e92cb63fae00eeb6e319546b88de6baae9f17349b63e2728d71fab7d3",
           "size": 65106,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.3.0",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.0/dup-finder-0.3.0.wce",
-          "sha256": "c6cfce880a467880dfe1792e06f0758213ae333736fe5969a06df930aa052a3f",
-          "size": 14723,
-          "minAppVersion": "0.1.0"
         }
       ]
     },
@@ -378,17 +378,17 @@
       "name": "ニコニコ Adapter",
       "author": "WhiteCanvas Dev",
       "description": "ニコニコ動画 URL の動画情報を web-bookmark に提供するアダプター。",
-      "version": "1.1.6",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter/releases/download/v1.1.6/niconico.adapter-1.1.6.wce",
-      "sha256": "02a4ace1d66541201ac6a0e5f28519d3bc024df561d632f698f12a54d8f8447d",
-      "size": 7736,
+      "version": "1.1.7",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter/releases/download/v1.1.7/niconico.adapter-1.1.7.wce",
+      "sha256": "9cc0f8fb2ea3ef71bec66764b9a2d3de65264e2edf4097ec0f533618acc3c4fb",
+      "size": 7929,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter",
       "type": "extension",
       "category": "extras",
       "source": "official",
-      "contentSha256": "b5c48dd91e24836d493f5ee2e3459093d4b01193cf2cde291532bb53dcbda04d",
+      "contentSha256": "eee0795edc36055aeb5c55dd402bd612c3142b3bbc1dffc75e700eeac4100b51",
       "dependsOn": [
         "web-bookmark"
       ],
@@ -398,6 +398,13 @@
         "ja"
       ],
       "versions": [
+        {
+          "version": "1.1.7",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter/releases/download/v1.1.7/niconico.adapter-1.1.7.wce",
+          "sha256": "9cc0f8fb2ea3ef71bec66764b9a2d3de65264e2edf4097ec0f533618acc3c4fb",
+          "size": 7929,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "1.1.6",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter/releases/download/v1.1.6/niconico.adapter-1.1.6.wce",
@@ -411,13 +418,6 @@
           "sha256": "23a599eaaa040140a71e5c4390a7d9ad0d0305dc885f686b84e59c03857e64b3",
           "size": 5677,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "1.1.4",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter/releases/download/v1.1.4/niconico.adapter-1.1.4.wce",
-          "sha256": "d83e2c346db7b4db7144d45d3248a2a729a5ebbfed2da014e24df807f16cd235",
-          "size": 4231,
-          "minAppVersion": "0.1.0"
         }
       ]
     },
@@ -426,17 +426,17 @@
       "name": "OpenAI Compatible Provider",
       "author": "WhiteCanvas Dev",
       "description": "OpenAI Chat Completions API とその互換エンドポイント（Gemini 互換 / DeepSeek / Groq / OpenRouter / LM Studio / ollama 等）を ai-chat のプロバイダーとして提供する。",
-      "version": "0.1.5",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-openai.provider/releases/download/v0.1.5/openai.provider-0.1.5.wce",
-      "sha256": "7074cf7e9cbed072cf9578b9a8c60714163bbe8b5abdf9bf20497d1f4c3aa2b4",
-      "size": 10318,
+      "version": "0.1.6",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-openai.provider/releases/download/v0.1.6/openai.provider-0.1.6.wce",
+      "sha256": "5ef6585887642b72f41a5f95b76a791bc85ffef70c60787c0c23507981f118c7",
+      "size": 10507,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-openai.provider",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-openai.provider",
       "type": "extension",
       "category": "bundled",
       "source": "official",
-      "contentSha256": "12857392bd68f52c2a1d548631393f6c80feaaea1e5c66e92cdc22bd8eb841ad",
+      "contentSha256": "e990a7b0af9ae937741f88c04a9979ed24dc8692be9dec73fdff82d80f25ce86",
       "dependsOn": [
         "ai-chat"
       ],
@@ -446,6 +446,13 @@
         "ja"
       ],
       "versions": [
+        {
+          "version": "0.1.6",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-openai.provider/releases/download/v0.1.6/openai.provider-0.1.6.wce",
+          "sha256": "5ef6585887642b72f41a5f95b76a791bc85ffef70c60787c0c23507981f118c7",
+          "size": 10507,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.1.5",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-openai.provider/releases/download/v0.1.5/openai.provider-0.1.5.wce",
@@ -459,13 +466,6 @@
           "sha256": "dc6ef22170cc735947b5d0587751f21e59374e065ca91b711199afc2624a3c7b",
           "size": 9231,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.1.3",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-openai.provider/releases/download/v0.1.3/openai.provider-0.1.3.wce",
-          "sha256": "4e4bbc2934a9dc1bf9f095b6b6e3bbc320a130c864e7528c1b2e3d441cbbe6cd",
-          "size": 5520,
-          "minAppVersion": "0.1.0"
         }
       ]
     },
@@ -474,23 +474,30 @@
       "name": "Quick Flag",
       "author": "WhiteCanvas Dev",
       "description": "rating（星評価）とは独立に、ワンボタンで positive / negative を付けられるクイック評価機能。ラベル・アイコンはカスタマイズ可能。",
-      "version": "1.6.3",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag/releases/download/v1.6.3/quick-flag-1.6.3.wce",
-      "sha256": "0c6bb8825ddf234866f5481b1be8f22881ab3071bd4d6f6f3525dd1b1c85881c",
-      "size": 7149,
+      "version": "1.6.4",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag/releases/download/v1.6.4/quick-flag-1.6.4.wce",
+      "sha256": "426a083ffadb8363d48c64b9f1da3fd076d18d4018ec487ddcdbdf9dd8c95790",
+      "size": 7353,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-quick-flag",
       "type": "extension",
       "category": "extras",
       "source": "official",
-      "contentSha256": "75f0a1929fc26c2f775613d8329720dc28fbdb2884c6adc3be4128337c403d08",
+      "contentSha256": "6bc1412a9f88e90d26cbc4b6e337305e529dc03b3d5c138eea55ae4bc1e0adca",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M5 3v18\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M5 4h13l-3 4 3 4H5\" fill=\"currentColor\" opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag/main/README.md",
       "readmeLocales": [
         "ja"
       ],
       "versions": [
+        {
+          "version": "1.6.4",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag/releases/download/v1.6.4/quick-flag-1.6.4.wce",
+          "sha256": "426a083ffadb8363d48c64b9f1da3fd076d18d4018ec487ddcdbdf9dd8c95790",
+          "size": 7353,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "1.6.3",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag/releases/download/v1.6.3/quick-flag-1.6.3.wce",
@@ -504,13 +511,6 @@
           "sha256": "4cb31bd0d270dfd896eab5bb33abcb13c815f1308262bca0dc8aa4a9ba24e377",
           "size": 6206,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "1.6.1",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag/releases/download/v1.6.1/quick-flag-1.6.1.wce",
-          "sha256": "96053169258666eeb708d0bea4f34d453ccb66bd71f93b5b7f74999ddd6ae8cc",
-          "size": 3454,
-          "minAppVersion": "0.1.0"
         }
       ]
     },
@@ -519,23 +519,30 @@
       "name": "SD Launcher",
       "author": "WhiteCanvas Dev",
       "description": "localhost で起動しているツール（Stable Diffusion WebUI 等）をタブ内に開く",
-      "version": "0.1.3",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.3/sd-launcher-0.1.3.wce",
-      "sha256": "486050e8ccbc2b01159198dca5ebdbc4f51e0ea0ff8e44708b5c10f6050d7975",
-      "size": 4439,
+      "version": "0.1.4",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.4/sd-launcher-0.1.4.wce",
+      "sha256": "5786f6031f0a19a501019f422bc90e7346c4e7db0f1306e8b9002b2f0f8031dc",
+      "size": 4614,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher",
       "type": "extension",
       "category": "bundled",
       "source": "official",
-      "contentSha256": "09d12180af42ab5d3aa906c748077dd2d0eb1b3038c30be94011592c26b4d397",
+      "contentSha256": "dc9cf382af077fcec5de7d2054b7d815156e1fcb1bcd9584c896eb36e9fbcbdf",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"13\" rx=\"1.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M8 21h8M12 17v4\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M7 12l3-4 3 3 4-5\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/main/README.md",
       "readmeLocales": [
         "ja"
       ],
       "versions": [
+        {
+          "version": "0.1.4",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.4/sd-launcher-0.1.4.wce",
+          "sha256": "5786f6031f0a19a501019f422bc90e7346c4e7db0f1306e8b9002b2f0f8031dc",
+          "size": 4614,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.1.3",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.3/sd-launcher-0.1.3.wce",
@@ -549,13 +556,6 @@
           "sha256": "969d0aeba4019785360c2f229dcd75cb05ac58d09310c59bc9b1f0ca75320773",
           "size": 3985,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.1.1",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.1/sd-launcher-0.1.1.wce",
-          "sha256": "a6dc78cb1e29ccf0d8b1e56f66ed76dddbd43c9644582b96f26f302fa5834d13",
-          "size": 1422,
-          "minAppVersion": "0.1.0"
         }
       ]
     },
@@ -564,17 +564,17 @@
       "name": "Archive Shelf",
       "author": "WhiteCanvas",
       "description": "アーカイブ（漫画・書庫）コレクション向け本棚風スキン",
-      "version": "0.2.8",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.2.8/skin-archive-0.2.8.wce",
-      "sha256": "44a5c2ee01f68e40e6985730c33e5ff60a95623354a4cce312602b239505d36e",
-      "size": 693344,
+      "version": "0.2.10",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.2.10/skin-archive-0.2.10.wce",
+      "sha256": "e3a2c8aeec3ec9b6c7b719d2e045398923c3d970c93c001ac5e280a1fb14af7c",
+      "size": 693655,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive",
       "repo": "WhiteCanvas-dev/WhiteCanvas-skin-archive",
       "type": "skin",
       "category": "skins",
       "source": "official",
-      "contentSha256": "dc225f73487a6ca06a9b81fad2b1a26bcad8131a65d8f24365f30e4f5c2ee31f",
+      "contentSha256": "a91bfcea15e0028c45db7fde828af9d14624e89829c573913abeb9dee74a1421",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"3\" rx=\"0.5\" fill=\"#8d6e63\"/><rect x=\"3\" y=\"17\" width=\"18\" height=\"3\" rx=\"0.5\" fill=\"#8d6e63\"/><rect x=\"5\" y=\"8\" width=\"3\" height=\"8\" fill=\"#e53935\"/><rect x=\"9\" y=\"7.5\" width=\"3\" height=\"8.5\" fill=\"#43a047\"/><rect x=\"13\" y=\"8\" width=\"3\" height=\"8\" fill=\"#1e88e5\"/><rect x=\"17\" y=\"7.5\" width=\"2\" height=\"8.5\" fill=\"#fb8c00\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/main/README.md",
       "readmeLocales": [
@@ -582,24 +582,24 @@
       ],
       "versions": [
         {
+          "version": "0.2.10",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.2.10/skin-archive-0.2.10.wce",
+          "sha256": "e3a2c8aeec3ec9b6c7b719d2e045398923c3d970c93c001ac5e280a1fb14af7c",
+          "size": 693655,
+          "minAppVersion": "0.1.0"
+        },
+        {
+          "version": "0.2.9",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.2.9/skin-archive-0.2.9.wce",
+          "sha256": "5c6de00d5d73e92f2f44866af8f75ced5678a1e40e9002bca30685db5445f7f5",
+          "size": 693544,
+          "minAppVersion": "0.1.0"
+        },
+        {
           "version": "0.2.8",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.2.8/skin-archive-0.2.8.wce",
           "sha256": "44a5c2ee01f68e40e6985730c33e5ff60a95623354a4cce312602b239505d36e",
           "size": 693344,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.2.7",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.2.7/skin-archive-0.2.7.wce",
-          "sha256": "fcaad35527248ba5a465ed66b9d2285fb6dfeee25f3dfcfe3bcb779ce1827d7b",
-          "size": 691785,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.2.6",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.2.6/skin-archive-0.2.6.wce",
-          "sha256": "a29d3ce422f3a7afa07e7bcbd58d6af13d9ce7609fd15ec8dcc762eb3f38ccf8",
-          "size": 509443,
           "minAppVersion": "0.1.0"
         }
       ]
@@ -609,17 +609,17 @@
       "name": "Cinema",
       "author": "WhiteCanvas",
       "description": "動画コレクション向け Netflix スタイルスキン",
-      "version": "0.6.5",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.6.5/skin-cinema-0.6.5.wce",
-      "sha256": "9436a97d723d69ad29d0b9a910579fb47b8a69214b2b2849e5f2fed3632bd2d5",
-      "size": 183094,
+      "version": "0.6.7",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.6.7/skin-cinema-0.6.7.wce",
+      "sha256": "5a2020bcab8bb43ea8fc97bf6d0d1aaed5ff9b75e44ef0b5b8b24f18038b2d68",
+      "size": 183300,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema",
       "repo": "WhiteCanvas-dev/WhiteCanvas-skin-cinema",
       "type": "skin",
       "category": "skins",
       "source": "official",
-      "contentSha256": "879293280b88b6001d63712368de56afad4461ce4507a5b3e296a0ff94f719e4",
+      "contentSha256": "2611810c1fe4101dd005ec9fe272dc79ce8a4b099837905c97dbe9270fccc173",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"3\" fill=\"#0a0a0a\"/><polygon points=\"9,7 19,12 9,17\" fill=\"#e53935\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/main/README.md",
       "readmeLocales": [
@@ -627,24 +627,24 @@
       ],
       "versions": [
         {
+          "version": "0.6.7",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.6.7/skin-cinema-0.6.7.wce",
+          "sha256": "5a2020bcab8bb43ea8fc97bf6d0d1aaed5ff9b75e44ef0b5b8b24f18038b2d68",
+          "size": 183300,
+          "minAppVersion": "0.1.0"
+        },
+        {
+          "version": "0.6.6",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.6.6/skin-cinema-0.6.6.wce",
+          "sha256": "49c29abdaa415c622272b7fd175cdff700685f49695f090c5b014b75fcae4275",
+          "size": 183204,
+          "minAppVersion": "0.1.0"
+        },
+        {
           "version": "0.6.5",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.6.5/skin-cinema-0.6.5.wce",
           "sha256": "9436a97d723d69ad29d0b9a910579fb47b8a69214b2b2849e5f2fed3632bd2d5",
           "size": 183094,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.6.4",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.6.4/skin-cinema-0.6.4.wce",
-          "sha256": "ef9b18fa929291f6d09e5a2770eb0235043f902648b5030c7066655528d15db8",
-          "size": 179981,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.6.3",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.6.3/skin-cinema-0.6.3.wce",
-          "sha256": "3cda622114850155fbe7916772c46732ca6b1adfa833902605043c2a99d5c0b1",
-          "size": 44335,
           "minAppVersion": "0.1.0"
         }
       ]
@@ -654,17 +654,17 @@
       "name": "CoverFlow",
       "author": "WhiteCanvas",
       "description": "選んだアイテムを中央に大きく、左右を 3D で奥へ傾けて並べ、横に流して選ぶスキン",
-      "version": "0.1.4",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.4/skin-coverflow-0.1.4.wce",
-      "sha256": "d6c4a1f5d08cf6a3cdb135f5e1bd7e52d25fe3302a05401322e8ca15f1d70de1",
-      "size": 310888,
+      "version": "0.1.6",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.6/skin-coverflow-0.1.6.wce",
+      "sha256": "0a0682b1a8e29d2340f6cb85b2d33dacb3e1df918b81aea414ab9c46f1481147",
+      "size": 310878,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow",
       "repo": "WhiteCanvas-dev/WhiteCanvas-skin-coverflow",
       "type": "skin",
       "category": "skins",
       "source": "official",
-      "contentSha256": "80ef4b4ce4482bb1c511ae4a93fa9c209cc055ffb5b84a93ebfc6e7959f00f80",
+      "contentSha256": "626db5bb18f3ed41af246b122026a327ea28f9414a2d9aa588280d306333be5a",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"3\" fill=\"#05060a\"/><path d=\"M2.5 8 7 9.5v5L2.5 16z\" fill=\"#3b4a7a\"/><path d=\"M21.5 8 17 9.5v5l4.5 1.5z\" fill=\"#3b4a7a\"/><rect x=\"8\" y=\"6\" width=\"8\" height=\"10\" rx=\"1\" fill=\"#7aa2ff\"/><rect x=\"8\" y=\"17\" width=\"8\" height=\"2\" rx=\"1\" fill=\"#7aa2ff\" opacity=\".3\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/main/README.md",
       "readmeLocales": [
@@ -672,24 +672,24 @@
       ],
       "versions": [
         {
+          "version": "0.1.6",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.6/skin-coverflow-0.1.6.wce",
+          "sha256": "0a0682b1a8e29d2340f6cb85b2d33dacb3e1df918b81aea414ab9c46f1481147",
+          "size": 310878,
+          "minAppVersion": "0.1.0"
+        },
+        {
+          "version": "0.1.5",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.5/skin-coverflow-0.1.5.wce",
+          "sha256": "1413447c47543e17ff8b5c773ed7b80798ed4bba2ea07ce42a3a386cfe370477",
+          "size": 310688,
+          "minAppVersion": "0.1.0"
+        },
+        {
           "version": "0.1.4",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.4/skin-coverflow-0.1.4.wce",
           "sha256": "d6c4a1f5d08cf6a3cdb135f5e1bd7e52d25fe3302a05401322e8ca15f1d70de1",
           "size": 310888,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.1.3",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.3/skin-coverflow-0.1.3.wce",
-          "sha256": "d6eef09d0fb56d38e2e3363f09b78bf325a6a65b4942a1892a66258d295a8c5a",
-          "size": 310565,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.1.2",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.2/skin-coverflow-0.1.2.wce",
-          "sha256": "7f64918e67bb832d176eb29dd76d053708371cf6d807d9b128a091106492b53c",
-          "size": 309744,
           "minAppVersion": "0.1.0"
         }
       ]
@@ -699,17 +699,17 @@
       "name": "Vimeo Adapter",
       "author": "WhiteCanvas Dev",
       "description": "Vimeo URL の動画情報を web-bookmark に提供するアダプター。",
-      "version": "1.1.5",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.1.5/vimeo.adapter-1.1.5.wce",
-      "sha256": "61d59733db4c22dbdc3d8a28b5a50e87092cc720374ec11d404e111c77c84fc7",
-      "size": 6508,
+      "version": "1.1.6",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.1.6/vimeo.adapter-1.1.6.wce",
+      "sha256": "907599fb5d3bf7918b58e2dc999cd641b5be39f9ca9222c37f9284b0f079a609",
+      "size": 6702,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter",
       "type": "extension",
       "category": "extras",
       "source": "official",
-      "contentSha256": "e9561b5b9b021f663bc77b16f9435240f36827c1bd9a0386bdbb73c3b37d5261",
+      "contentSha256": "dcd2caaa7a0d1aa41cb76cec8d553e1b8f205fdb7750dedd2feea75d9ed81a52",
       "dependsOn": [
         "web-bookmark"
       ],
@@ -719,6 +719,13 @@
         "ja"
       ],
       "versions": [
+        {
+          "version": "1.1.6",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.1.6/vimeo.adapter-1.1.6.wce",
+          "sha256": "907599fb5d3bf7918b58e2dc999cd641b5be39f9ca9222c37f9284b0f079a609",
+          "size": 6702,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "1.1.5",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.1.5/vimeo.adapter-1.1.5.wce",
@@ -732,13 +739,6 @@
           "sha256": "e0510940e8b4dcb8bc33166650cf519cf1e14758f491cc67ad6699f1fbb33bc6",
           "size": 4292,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "1.1.3",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.1.3/vimeo.adapter-1.1.3.wce",
-          "sha256": "3f9a493c70b3f9066f0524dbdd177e86639b07cd0078647e877e3f6b6c309039",
-          "size": 3466,
-          "minAppVersion": "0.1.0"
         }
       ]
     },
@@ -747,17 +747,17 @@
       "name": "WD Tagger v3",
       "author": "WhiteCanvas Dev",
       "description": "SmilingWolf の WD v3 系タガー（Danbooru 形式タグの分類器・ONNX）をローカルで推論し、ai-tagger に tagger:wd.* として提供する。モデルと ONNX Runtime は初回利用時にダウンロードする（GPU 不要）。",
-      "version": "0.1.4",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.4/wd.tagger-0.1.4.wce",
-      "sha256": "d9207ad3b5473ff9ebcd9f22eff7025c360f91c6ac31878f4cfcc4045ab59b39",
-      "size": 1821332,
+      "version": "0.1.5",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.5/wd.tagger-0.1.5.wce",
+      "sha256": "3e7bc4b1c871a2878a2d6fbc1d51c50630ebb72bf6d639ec85760e555bfcfd09",
+      "size": 1821536,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger",
       "type": "extension",
       "category": "bundled",
       "source": "official",
-      "contentSha256": "834568dcae66ff8fdd45d22feb9b7f2261df5bdf8321e538142574a3e56fa1f7",
+      "contentSha256": "4a8d0368361603ca34da2e6e94df75a5ae8e745949a2cf1ff721ac580efc29f6",
       "runtime": "hybrid",
       "platforms": [
         "windows"
@@ -772,6 +772,13 @@
       ],
       "versions": [
         {
+          "version": "0.1.5",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.5/wd.tagger-0.1.5.wce",
+          "sha256": "3e7bc4b1c871a2878a2d6fbc1d51c50630ebb72bf6d639ec85760e555bfcfd09",
+          "size": 1821536,
+          "minAppVersion": "0.1.0"
+        },
+        {
           "version": "0.1.4",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.4/wd.tagger-0.1.4.wce",
           "sha256": "d9207ad3b5473ff9ebcd9f22eff7025c360f91c6ac31878f4cfcc4045ab59b39",
@@ -784,13 +791,6 @@
           "sha256": "5513aa2b3cc71723cc200706d83e6a77e4a6231d601528815bdc30e832489d70",
           "size": 1821069,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.1.2",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.2/wd.tagger-0.1.2.wce",
-          "sha256": "ba10e5b0354d93bb488547b84c5a36a87a583966c034d253645d91a903f8c1f9",
-          "size": 1817198,
-          "minAppVersion": "0.1.0"
         }
       ]
     },
@@ -799,22 +799,29 @@
       "name": "Web Image Adapter",
       "author": "WhiteCanvas Dev",
       "description": "直リンク画像 URL のブックマークに _web_content_type を設定する。",
-      "version": "1.0.3",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-web-image.adapter/releases/download/v1.0.3/web-image.adapter-1.0.3.wce",
-      "sha256": "0f7701bb40036d98aa0a8dfa2c936db12f96c4071fed2120e7ee5928a681b44c",
-      "size": 2899,
+      "version": "1.0.4",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-web-image.adapter/releases/download/v1.0.4/web-image.adapter-1.0.4.wce",
+      "sha256": "ae67f63325183748993c5664648ab707e233a76b02d949998f41a27fdbd775f9",
+      "size": 3392,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-web-image.adapter",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-web-image.adapter",
       "type": "extension",
       "category": "bundled",
       "source": "official",
-      "contentSha256": "ffe10cf82091b9e14d0ef823b01ff9f70e8ee300558aba815717e0937bc376ae",
+      "contentSha256": "772758a601fabf62c0b02cbce7b311b36dab67d310b7775b21758ac64fbf06ea",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-web-image.adapter/main/README.md",
       "readmeLocales": [
         "ja"
       ],
       "versions": [
+        {
+          "version": "1.0.4",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-web-image.adapter/releases/download/v1.0.4/web-image.adapter-1.0.4.wce",
+          "sha256": "ae67f63325183748993c5664648ab707e233a76b02d949998f41a27fdbd775f9",
+          "size": 3392,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "1.0.3",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-web-image.adapter/releases/download/v1.0.3/web-image.adapter-1.0.3.wce",
@@ -836,17 +843,17 @@
       "name": "YouTube Adapter",
       "author": "WhiteCanvas Dev",
       "description": "YouTube URL の動画情報を web-bookmark に提供するアダプター。",
-      "version": "2.4.6",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.6/youtube.adapter-2.4.6.wce",
-      "sha256": "986f9f1385d11dd82aa1b65aa9108d364d93220c7417d0d5ad33843ce3f2fc7f",
-      "size": 10784,
+      "version": "2.4.7",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.7/youtube.adapter-2.4.7.wce",
+      "sha256": "6ea65669a82e64566ea1bbc2706b5dbc1d05681938e1e101a59c9122f979a9f7",
+      "size": 10936,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter",
       "type": "extension",
       "category": "bundled",
       "source": "official",
-      "contentSha256": "0f61c71da18ebaf480c9caccbffa7801b3ee32555e462c29c24e346844b08b15",
+      "contentSha256": "7c39275c394b54f3d5e6e387b84aa5f7feb1b2812f1cdabc2f01ec3cc4d6d2b4",
       "dependsOn": [
         "web-bookmark"
       ],
@@ -856,6 +863,13 @@
         "ja"
       ],
       "versions": [
+        {
+          "version": "2.4.7",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.7/youtube.adapter-2.4.7.wce",
+          "sha256": "6ea65669a82e64566ea1bbc2706b5dbc1d05681938e1e101a59c9122f979a9f7",
+          "size": 10936,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "2.4.6",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.6/youtube.adapter-2.4.6.wce",
@@ -868,13 +882,6 @@
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.5/youtube.adapter-2.4.5.wce",
           "sha256": "f542166ba78f87a2589d238cea76aecfa7c28abeec274007de8da058e4d63b6d",
           "size": 8815,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "2.4.4",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.4/youtube.adapter-2.4.4.wce",
-          "sha256": "22c844858a45874ee587309c6687aa5ad0b21af5a93fa81c0b1545ccf6d7781f",
-          "size": 7807,
           "minAppVersion": "0.1.0"
         }
       ]
