@@ -126,6 +126,7 @@ https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-registry/main/inde
   "runtime": "hybrid",
   "platforms": ["windows"],
   "dependsOn": ["ai-tagger"],
+  "permissions": ["metadata:write"],
   "versions": [
     {
       "version": "0.1.1",
@@ -168,6 +169,7 @@ https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-registry/main/inde
 | `runtime` | string | `quickjs` (JS only), `native` (executable only), or `hybrid` (both). Not set for skins |
 | `platforms` | array | Only for extensions that include an executable. The supported OSes; currently `["windows"]` |
 | `dependsOn` | array | IDs of extensions that must already be installed |
+| `permissions` | array | The permissions the latest version requests (`permissions` in `manifest.json`). Only for extensions; an empty array means none. Show them before installing |
 | `repo` | string | The registered repository (`owner/name`). Only for entries picked up from a registered repository |
 | `icon` | string | The icon, as an SVG string (up to 96 KB). Sanitize it before showing it |
 | `readmeLocales` | array | Languages that have a `README.<language>.md` (for example `["ja"]`), in the same folder as `readme`. Show the one that matches the display language, or `readme` if none does |
@@ -189,9 +191,10 @@ https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-registry/main/inde
 1. **Choosing a version to install**: Go through `versions` from the top and pick the first one where your WhiteCanvas version is at least `minAppVersion` and, when set, at most `maxAppVersion`. If none fits, treat the extension as having no installable version.
 2. **Checking the download**: Make sure the SHA-256 of the downloaded `.wce` matches `sha256`. If it doesn't, don't install it.
 3. **Spotting executables**: If `platforms` is present, the extension includes an executable. If your OS isn't listed, it can't be installed.
-4. **Unknown fields**: Ignore them. More fields may be added in the future.
-5. **When `versions` is missing**: Treat the outer `version`, `url`, and `sha256` as the only version.
-6. **Format version**: If the top-level `version` has a value you don't know, show a warning and read what you can.
+4. **Permissions**: Show `permissions` before installing an extension that is not from the official list, and let the user decide. When it is missing (an index made before this field existed), read the permissions from the downloaded `.wce`.
+5. **Unknown fields**: Ignore them. More fields may be added in the future.
+6. **When `versions` is missing**: Treat the outer `version`, `url`, and `sha256` as the only version.
+7. **Format version**: If the top-level `version` has a value you don't know, show a warning and read what you can.
 
 ## Versions kept
 
