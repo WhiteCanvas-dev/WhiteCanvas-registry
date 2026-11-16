@@ -38,3 +38,5 @@ body:
       options:
         - label: I own this repository, or I am a member of the organization that owns it. / このリポジトリの持ち主か、持ち主の組織のメンバーです。
           required: true
+        - label: Anyone can install and use it for free (no purchase, license key, or subscription needed to unlock it; donation links are fine). / 誰でも無料で入れて使えます（使うのに購入・ライセンスキー・定期の支払いは要りません。寄付の案内はかまいません）。
+          required: true
