@@ -28,6 +28,13 @@ Entries in `official.json` and `resolved/` have the same shape as entries in `in
 
 You register only once. After that, every Release you create in your own repository shows up in the index as a new version. For the full guide (`.wceignore`, writing the README, Native code, troubleshooting), see [Distributing → List it in the index](https://whitecanvas-dev.github.io/WhiteCanvas-site/en/develop/distribute.html#publish) on the official site.
 
+### What can be listed
+
+The index lists only extensions and skins that **anyone can install and use for free**. The `.wce` in your Release must work without a purchase, a license key, or a subscription to unlock it.
+
+- Fine: a link for donations or sponsorship, paid support, and features that use the user's own account or API key for an outside service (such as an AI provider).
+- Not listed: extensions that are sold, or that need a purchase from you to work. You may still sell them yourself and distribute them elsewhere (users can install them with **Add from file** or **Add from GitHub**); the WhiteCanvas terms allow it.
+
 ### 1. Set up a repository
 
 Use one public repository per extension (the index can't read private repositories), with `manifest.json` at the top level.

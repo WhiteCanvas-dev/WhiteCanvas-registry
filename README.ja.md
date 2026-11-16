@@ -28,6 +28,13 @@ WhiteCanvas はこのファイルを読んで、入れられる Extension と、
 
 登録は最初の 1 回だけです。以後は、自分のリポジトリで Release を作るだけで、新しい版が一覧に入ります。詳しい手順（`.wceignore`・README の書き方・Native を含む場合・うまくいかないとき）は、公式サイトの[配布する → 一覧に載せる](https://whitecanvas-dev.github.io/WhiteCanvas-site/develop/distribute.html#publish)にあります。
 
+### 載せられるもの
+
+一覧に載せるのは、**誰でも無料で入れて使える** Extension・Skin だけです。Release の `.wce` が、購入・ライセンスキー・定期の支払いなしで使えることが条件です。
+
+- よいもの: 寄付・支援の案内、有料のサポート、外部のサービス（AI のサービスなど）を利用者自身のアカウントや API キーで使う機能。
+- 載せないもの: 売っている Extension、作者からの購入が無いと動かない Extension。自分で売って、ほかの場所で配るのは自由です（利用者は **ファイルから追加**・**GitHub から追加** で入れられます。WhiteCanvas の利用規約で認めています）。
+
 ### 1. リポジトリを用意する
 
 1 つの Extension につき 1 つの公開リポジトリにします（非公開のリポジトリは一覧から読めません）。直下に `manifest.json` を置きます。
