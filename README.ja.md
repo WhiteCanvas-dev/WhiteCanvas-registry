@@ -126,6 +126,7 @@ https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-registry/main/inde
   "runtime": "hybrid",
   "platforms": ["windows"],
   "dependsOn": ["ai-tagger"],
+  "permissions": ["metadata:write"],
   "versions": [
     {
       "version": "0.1.1",
@@ -168,6 +169,7 @@ https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-registry/main/inde
 | `runtime` | 文字列 | `quickjs`（JS だけ）・`native`（実行ファイルだけ）・`hybrid`（両方）。Skin には入りません |
 | `platforms` | 配列 | 実行ファイルを含む Extension だけ。対応する OS。今は `["windows"]` |
 | `dependsOn` | 配列 | 先に入っている必要がある Extension の ID |
+| `permissions` | 配列 | 最新の版が求める権限（`manifest.json` の `permissions`）。Extension だけ。空の配列なら求めない。入れる前に見せる |
 | `repo` | 文字列 | 登録されたリポジトリ（`owner/name`）。登録されたリポジトリから取り込んだものだけ |
 | `icon` | 文字列 | アイコン。SVG の文字列（96 KB まで）。画面に出す前に無害化してください |
 | `readmeLocales` | 配列 | `README.<言語>.md` がある言語（例: `["ja"]`）。`readme` と同じフォルダにあります。表示言語に合うものがあればそれを、無ければ `readme` を出します |
@@ -189,9 +191,10 @@ https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-registry/main/inde
 1. **入れる版の選び方**: `versions` を先頭から順に見て、自分の WhiteCanvas のバージョンが `minAppVersion` 以上、`maxAppVersion` 以下（あるときだけ）に入る最初の版を選びます。1 つも合わなければ、その Extension は「入れられる版なし」として扱います。
 2. **ダウンロード後の照合**: 落とした `.wce` の SHA-256 が `sha256` と一致することを確かめます。一致しなければインストールしません。
 3. **実行ファイルを含むものの見分け方**: `platforms` があれば、実行ファイルを含みます。自分の OS が入っていなければ入れられません。
-4. **知らないフィールド**: 無視します。フィールドは今後も増えることがあります。
-5. **`versions` が無い場合**: 外側の `version`・`url`・`sha256` の 1 版だけがあるものとして扱います。
-6. **形式の版**: 先頭の `version` が知らない値のときは、警告を出したうえで、分かる範囲で読みます。
+4. **権限**: 公式の一覧のものでない Extension を入れる前に `permissions` を見せ、入れるかどうかを利用者に決めてもらいます。無いとき（この項目ができる前の一覧）は、落とした `.wce` の中の権限を読みます。
+5. **知らないフィールド**: 無視します。フィールドは今後も増えることがあります。
+6. **`versions` が無い場合**: 外側の `version`・`url`・`sha256` の 1 版だけがあるものとして扱います。
+7. **形式の版**: 先頭の `version` が知らない値のときは、警告を出したうえで、分かる範囲で読みます。
 
 ## 残している版
 

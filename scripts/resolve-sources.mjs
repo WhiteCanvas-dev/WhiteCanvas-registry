@@ -221,6 +221,8 @@ export async function resolveSource(src, previous, def = readJson(src.path)) {
   if (m.runtime) entry.runtime = m.runtime
   if (m.nativeEntry && typeof m.nativeEntry === 'object') entry.platforms = Object.keys(m.nativeEntry).sort()
   if (Array.isArray(m.dependsOn) && m.dependsOn.length > 0) entry.dependsOn = m.dependsOn
+  // 最新の版の権限。アプリが入れる前の確認と詳細画面に出す（T46）。Skin には無い
+  if (entry.type === 'extension') entry.permissions = Array.isArray(m.permissions) ? m.permissions.filter((p) => typeof p === 'string') : []
   const icon = resolveIcon(latest.files, m.icon)
   if (icon) entry.icon = icon
   if (rootFiles.includes('README.md')) {
