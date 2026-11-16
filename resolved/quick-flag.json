@@ -14,6 +14,9 @@
   "category": "extras",
   "source": "official",
   "contentSha256": "6bc1412a9f88e90d26cbc4b6e337305e529dc03b3d5c138eea55ae4bc1e0adca",
+  "permissions": [
+    "metadata:write"
+  ],
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M5 3v18\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M5 4h13l-3 4 3 4H5\" fill=\"currentColor\" opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>",
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag/main/README.md",
   "readmeLocales": [

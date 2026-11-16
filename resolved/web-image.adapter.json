@@ -14,6 +14,11 @@
   "category": "bundled",
   "source": "official",
   "contentSha256": "772758a601fabf62c0b02cbce7b311b36dab67d310b7775b21758ac64fbf06ea",
+  "permissions": [
+    "metadata:write",
+    "thumb:write",
+    "http:get"
+  ],
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-web-image.adapter/main/README.md",
   "readmeLocales": [
     "ja"

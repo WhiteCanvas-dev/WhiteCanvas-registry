@@ -17,6 +17,13 @@
   "dependsOn": [
     "web-bookmark"
   ],
+  "permissions": [
+    "media:read",
+    "media:write",
+    "metadata:write",
+    "http:get",
+    "search:write"
+  ],
   "icon": "<svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"4\" fill=\"#FF0000\"/><path d=\"M9.5 7.5v9l7-4.5z\" fill=\"#fff\"/></svg>",
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/main/README.md",
   "readmeLocales": [

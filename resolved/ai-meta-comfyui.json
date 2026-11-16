@@ -14,6 +14,11 @@
   "category": "bundled",
   "source": "official",
   "contentSha256": "641fc9a90949b3ff082ddfaa84ab8476563d43c626beff49cdf640ab46e2175f",
+  "permissions": [
+    "media:read",
+    "media:write",
+    "metadata:write"
+  ],
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"5\" cy=\"7\" r=\"2.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"5\" cy=\"17\" r=\"2.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"11\" y=\"9.5\" width=\"8\" height=\"5\" rx=\"1.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M7.5 8L11 11M7.5 16L11 13\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>",
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui/main/README.md",
   "readmeLocales": [

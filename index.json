@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-15T18:55:55.576Z",
+  "updated_at": "2026-11-16T07:05:39.783Z",
   "extensions": [
     {
       "id": "ai-chat",
@@ -18,6 +18,11 @@
       "category": "bundled",
       "source": "official",
       "contentSha256": "e41884b2b7e451d498fe333f085f30b922a6670912412398adab29d15d6b2296",
+      "permissions": [
+        "ext:call",
+        "mcp:call",
+        "search:query"
+      ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5v-7z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M12 7.5l1 2.3 2.3 1-2.3 1-1 2.3-1-2.3-2.3-1 2.3-1z\" fill=\"currentColor\" opacity=\"0.8\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/main/README.md",
       "readmeLocales": [
@@ -63,6 +68,11 @@
       "category": "bundled",
       "source": "official",
       "contentSha256": "6490677cb24465a766786a9cf7d2885e7acdeebe3f2c9e6e3e71d16c1040e063",
+      "permissions": [
+        "media:read",
+        "media:write",
+        "metadata:write"
+      ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 9l3-5h12l3 5-9 11L3 9z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M3 9h18M8 4l1.5 5M16 4l-1.5 5M12 4v5\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/main/README.md",
       "readmeLocales": [
@@ -108,6 +118,11 @@
       "category": "bundled",
       "source": "official",
       "contentSha256": "641fc9a90949b3ff082ddfaa84ab8476563d43c626beff49cdf640ab46e2175f",
+      "permissions": [
+        "media:read",
+        "media:write",
+        "metadata:write"
+      ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"5\" cy=\"7\" r=\"2.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"5\" cy=\"17\" r=\"2.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"11\" y=\"9.5\" width=\"8\" height=\"5\" rx=\"1.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M7.5 8L11 11M7.5 16L11 13\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui/main/README.md",
       "readmeLocales": [
@@ -153,6 +168,13 @@
       "category": "bundled",
       "source": "official",
       "contentSha256": "424277b4063d76ace717db6cda9cb92e70455164a82721e1e031eeea0a2854b6",
+      "permissions": [
+        "ext:call",
+        "media:read",
+        "tags:write",
+        "metadata:write",
+        "search:write"
+      ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4h5.9a1.5 1.5 0 0 1 1.06.44l7.1 7.1a1.5 1.5 0 0 1 0 2.12l-5.9 5.9a1.5 1.5 0 0 1-2.12 0l-7.1-7.1A1.5 1.5 0 0 1 4 11.4V5.5z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1.3\" fill=\"currentColor\"/><path d=\"M15.5 3.5l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6z\" fill=\"currentColor\" opacity=\"0.8\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/main/README.md",
       "readmeLocales": [
@@ -201,6 +223,11 @@
       "runtime": "native",
       "platforms": [
         "windows"
+      ],
+      "permissions": [
+        "archive:read",
+        "media:read",
+        "fs:cache"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 8v13H3V8\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"1\" y=\"3\" width=\"22\" height=\"5\" rx=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M10 13h4M12 11v6\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/main/README.md",
@@ -251,6 +278,11 @@
       "platforms": [
         "windows"
       ],
+      "permissions": [
+        "archive:read",
+        "media:read",
+        "fs:cache"
+      ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 8v13H3V8\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"1\" y=\"3\" width=\"22\" height=\"5\" rx=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M10 13h4M12 11v6\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/main/README.md",
       "readmeLocales": [
@@ -299,6 +331,9 @@
       "dependsOn": [
         "ai-chat"
       ],
+      "permissions": [
+        "net:fetch"
+      ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 3l2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/main/README.md",
       "readmeLocales": [
@@ -344,6 +379,10 @@
       "category": "extras",
       "source": "official",
       "contentSha256": "8262ca488146521b31ab7baa99e651fc80514b26eaffa04dcb2cd651230e8eb5",
+      "permissions": [
+        "media:read",
+        "media:delete"
+      ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"6\" width=\"11\" height=\"14\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M8 6V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M6.5 13l2 2 3.5-4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/main/README.md",
       "readmeLocales": [
@@ -391,6 +430,12 @@
       "contentSha256": "eee0795edc36055aeb5c55dd402bd612c3142b3bbc1dffc75e700eeac4100b51",
       "dependsOn": [
         "web-bookmark"
+      ],
+      "permissions": [
+        "media:read",
+        "media:write",
+        "metadata:write",
+        "http:get"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"12\" cy=\"12\" r=\"9\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M8.5 14c.8 1.5 2 2.5 3.5 2.5s2.7-1 3.5-2.5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"9.5\" cy=\"10.5\" r=\"1.2\" fill=\"currentColor\"/><circle cx=\"14.5\" cy=\"10.5\" r=\"1.2\" fill=\"currentColor\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter/main/README.md",
@@ -440,6 +485,9 @@
       "dependsOn": [
         "ai-chat"
       ],
+      "permissions": [
+        "net:fetch"
+      ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"12\" cy=\"12\" r=\"8.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M12 7.5v9M7.5 12h9\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-openai.provider/main/README.md",
       "readmeLocales": [
@@ -485,6 +533,9 @@
       "category": "extras",
       "source": "official",
       "contentSha256": "6bc1412a9f88e90d26cbc4b6e337305e529dc03b3d5c138eea55ae4bc1e0adca",
+      "permissions": [
+        "metadata:write"
+      ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M5 3v18\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M5 4h13l-3 4 3 4H5\" fill=\"currentColor\" opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag/main/README.md",
       "readmeLocales": [
@@ -530,6 +581,9 @@
       "category": "bundled",
       "source": "official",
       "contentSha256": "dc9cf382af077fcec5de7d2054b7d815156e1fcb1bcd9584c896eb36e9fbcbdf",
+      "permissions": [
+        "tabs:open-url"
+      ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"13\" rx=\"1.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M8 21h8M12 17v4\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M7 12l3-4 3 3 4-5\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/main/README.md",
       "readmeLocales": [
@@ -713,6 +767,11 @@
       "dependsOn": [
         "web-bookmark"
       ],
+      "permissions": [
+        "media:read",
+        "media:write",
+        "metadata:write"
+      ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M8 9c2 0 3 2.5 4 5 1-2 2-5 4-5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/main/README.md",
       "readmeLocales": [
@@ -765,6 +824,7 @@
       "dependsOn": [
         "ai-tagger"
       ],
+      "permissions": [],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4h5.9a1.5 1.5 0 0 1 1.06.44l7.1 7.1a1.5 1.5 0 0 1 0 2.12l-5.9 5.9a1.5 1.5 0 0 1-2.12 0l-7.1-7.1A1.5 1.5 0 0 1 4 11.4V5.5z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M7.5 8.5h2M7.5 11h4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/main/README.md",
       "readmeLocales": [
@@ -810,6 +870,11 @@
       "category": "bundled",
       "source": "official",
       "contentSha256": "772758a601fabf62c0b02cbce7b311b36dab67d310b7775b21758ac64fbf06ea",
+      "permissions": [
+        "metadata:write",
+        "thumb:write",
+        "http:get"
+      ],
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-web-image.adapter/main/README.md",
       "readmeLocales": [
         "ja"
@@ -856,6 +921,13 @@
       "contentSha256": "7c39275c394b54f3d5e6e387b84aa5f7feb1b2812f1cdabc2f01ec3cc4d6d2b4",
       "dependsOn": [
         "web-bookmark"
+      ],
+      "permissions": [
+        "media:read",
+        "media:write",
+        "metadata:write",
+        "http:get",
+        "search:write"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"4\" fill=\"#FF0000\"/><path d=\"M9.5 7.5v9l7-4.5z\" fill=\"#fff\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/main/README.md",
