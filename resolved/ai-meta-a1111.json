@@ -3,17 +3,17 @@
   "name": "AI Meta — Stable Diffusion / A1111",
   "author": "WhiteCanvas Dev",
   "description": "Stable Diffusion / Automatic1111 形式の PNG メタデータ（プロンプト・モデル・生成パラメータ）を抽出し、FTS5 検索に登録します。",
-  "version": "1.4.4",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.4.4/ai-meta-a1111-1.4.4.wce",
-  "sha256": "8a79f36be7467782ce17450342aa8e52bc7e18e5dde0c646b7bb3a797e3385ef",
-  "size": 260997,
+  "version": "1.5.0",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.5.0/ai-meta-a1111-1.5.0.wce",
+  "sha256": "fcadc9607dcc9c84421ec0a16d8e30ae84555cb37f5b81ce055d8a939bdb9ae4",
+  "size": 261352,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111",
   "type": "extension",
   "category": "bundled",
   "source": "official",
-  "contentSha256": "00ab8f2c5c5f4ae4308de576f45f6dea478841b460056b95225d3d9dbcbc213e",
+  "contentSha256": "0d6632fa9f708d043446de8f60a936f8539fd9d8b077bdcf5cd0c9fc77c0d5bc",
   "permissions": [
     "media:read",
     "media:write",
@@ -26,6 +26,13 @@
   ],
   "versions": [
     {
+      "version": "1.5.0",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.5.0/ai-meta-a1111-1.5.0.wce",
+      "sha256": "fcadc9607dcc9c84421ec0a16d8e30ae84555cb37f5b81ce055d8a939bdb9ae4",
+      "size": 261352,
+      "minAppVersion": "0.1.0"
+    },
+    {
       "version": "1.4.4",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.4.4/ai-meta-a1111-1.4.4.wce",
       "sha256": "8a79f36be7467782ce17450342aa8e52bc7e18e5dde0c646b7bb3a797e3385ef",
@@ -37,13 +44,6 @@
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.4.3/ai-meta-a1111-1.4.3.wce",
       "sha256": "5caff6313a49a81827ae427d100572731c7ee0bb96f4e8f4a73d6a297cb4d65f",
       "size": 260679,
-      "minAppVersion": "0.1.0"
-    },
-    {
-      "version": "1.4.2",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.4.2/ai-meta-a1111-1.4.2.wce",
-      "sha256": "e5cbd7a8340c3d38488f0ffb59e8fa99416bcd99c0cfd19b3b5f1c02eb01c3a3",
-      "size": 260466,
       "minAppVersion": "0.1.0"
     }
   ]
