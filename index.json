@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-16T15:17:00.639Z",
+  "updated_at": "2026-11-17T01:23:58.826Z",
   "extensions": [
     {
       "id": "ai-chat",
@@ -57,17 +57,17 @@
       "name": "AI Meta — Stable Diffusion / A1111",
       "author": "WhiteCanvas Dev",
       "description": "Stable Diffusion / Automatic1111 形式の PNG メタデータ（プロンプト・モデル・生成パラメータ）を抽出し、FTS5 検索に登録します。",
-      "version": "1.4.3",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.4.3/ai-meta-a1111-1.4.3.wce",
-      "sha256": "5caff6313a49a81827ae427d100572731c7ee0bb96f4e8f4a73d6a297cb4d65f",
-      "size": 260679,
+      "version": "1.4.4",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.4.4/ai-meta-a1111-1.4.4.wce",
+      "sha256": "8a79f36be7467782ce17450342aa8e52bc7e18e5dde0c646b7bb3a797e3385ef",
+      "size": 260997,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111",
       "type": "extension",
       "category": "bundled",
       "source": "official",
-      "contentSha256": "6490677cb24465a766786a9cf7d2885e7acdeebe3f2c9e6e3e71d16c1040e063",
+      "contentSha256": "00ab8f2c5c5f4ae4308de576f45f6dea478841b460056b95225d3d9dbcbc213e",
       "permissions": [
         "media:read",
         "media:write",
@@ -79,6 +79,13 @@
         "ja"
       ],
       "versions": [
+        {
+          "version": "1.4.4",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.4.4/ai-meta-a1111-1.4.4.wce",
+          "sha256": "8a79f36be7467782ce17450342aa8e52bc7e18e5dde0c646b7bb3a797e3385ef",
+          "size": 260997,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "1.4.3",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.4.3/ai-meta-a1111-1.4.3.wce",
@@ -92,13 +99,6 @@
           "sha256": "e5cbd7a8340c3d38488f0ffb59e8fa99416bcd99c0cfd19b3b5f1c02eb01c3a3",
           "size": 260466,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "1.4.1",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.4.1/ai-meta-a1111-1.4.1.wce",
-          "sha256": "af8097c91165a8878b4c1904861560c8bd7c39841d37b934951a6cffdb2bba19",
-          "size": 259397,
-          "minAppVersion": "0.1.0"
         }
       ]
     },
@@ -107,17 +107,17 @@
       "name": "AI Meta — ComfyUI",
       "author": "WhiteCanvas Dev",
       "description": "ComfyUI 形式の PNG メタデータ（KSampler ノードのプロンプト・モデル・生成パラメータ）を抽出し、FTS5 検索に登録します。",
-      "version": "1.3.3",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui/releases/download/v1.3.3/ai-meta-comfyui-1.3.3.wce",
-      "sha256": "dee441ca9b793c8dfc83e874888e37d824aa0d5cad03be18610335aa459afc58",
-      "size": 20230,
+      "version": "1.3.4",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui/releases/download/v1.3.4/ai-meta-comfyui-1.3.4.wce",
+      "sha256": "2a6fe03116c4346601935a6d413b184501b46e9c9f8eee3c39c9d1bb77434338",
+      "size": 20551,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui",
       "type": "extension",
       "category": "bundled",
       "source": "official",
-      "contentSha256": "641fc9a90949b3ff082ddfaa84ab8476563d43c626beff49cdf640ab46e2175f",
+      "contentSha256": "7f97894bd2fa5f17fa01e7e626fd4fd5af0a2e18a784e1e68bc4970e931b0a85",
       "permissions": [
         "media:read",
         "media:write",
@@ -130,6 +130,13 @@
       ],
       "versions": [
         {
+          "version": "1.3.4",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui/releases/download/v1.3.4/ai-meta-comfyui-1.3.4.wce",
+          "sha256": "2a6fe03116c4346601935a6d413b184501b46e9c9f8eee3c39c9d1bb77434338",
+          "size": 20551,
+          "minAppVersion": "0.1.0"
+        },
+        {
           "version": "1.3.3",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui/releases/download/v1.3.3/ai-meta-comfyui-1.3.3.wce",
           "sha256": "dee441ca9b793c8dfc83e874888e37d824aa0d5cad03be18610335aa459afc58",
@@ -141,13 +148,6 @@
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui/releases/download/v1.3.2/ai-meta-comfyui-1.3.2.wce",
           "sha256": "8e0b90c21ed667ff88161662aad8004a8c4eae081b5c48a6a29771e83a16e4bc",
           "size": 20027,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "1.3.1",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui/releases/download/v1.3.1/ai-meta-comfyui-1.3.1.wce",
-          "sha256": "1c890bb1c3729e0c0c3c98588e51e5c379773deb3dbef953c7854791e5b13730",
-          "size": 18958,
           "minAppVersion": "0.1.0"
         }
       ]
