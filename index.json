@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-17T07:30:43.210Z",
+  "updated_at": "2026-11-19T13:29:22.275Z",
   "extensions": [
     {
       "id": "ai-chat",
@@ -697,23 +697,30 @@
       "name": "Cinema",
       "author": "WhiteCanvas",
       "description": "動画コレクション向け Netflix スタイルスキン",
-      "version": "0.6.7",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.6.7/skin-cinema-0.6.7.wce",
-      "sha256": "5a2020bcab8bb43ea8fc97bf6d0d1aaed5ff9b75e44ef0b5b8b24f18038b2d68",
-      "size": 183300,
+      "version": "0.6.8",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.6.8/skin-cinema-0.6.8.wce",
+      "sha256": "f29376b52b1fcde5ea7f7f651b0631c6f592f2f3df2dd9df27cfd7841c71cd1d",
+      "size": 184829,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema",
       "repo": "WhiteCanvas-dev/WhiteCanvas-skin-cinema",
       "type": "skin",
       "category": "skins",
       "source": "official",
-      "contentSha256": "2611810c1fe4101dd005ec9fe272dc79ce8a4b099837905c97dbe9270fccc173",
+      "contentSha256": "b25fba590cf3ea2bb2fc6e01c1c60616391daa65aa03242a85af1d82f100362e",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"3\" fill=\"#0a0a0a\"/><polygon points=\"9,7 19,12 9,17\" fill=\"#e53935\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/main/README.md",
       "readmeLocales": [
         "ja"
       ],
       "versions": [
+        {
+          "version": "0.6.8",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.6.8/skin-cinema-0.6.8.wce",
+          "sha256": "f29376b52b1fcde5ea7f7f651b0631c6f592f2f3df2dd9df27cfd7841c71cd1d",
+          "size": 184829,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.6.7",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.6.7/skin-cinema-0.6.7.wce",
@@ -727,13 +734,6 @@
           "sha256": "49c29abdaa415c622272b7fd175cdff700685f49695f090c5b014b75fcae4275",
           "size": 183204,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.6.5",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.6.5/skin-cinema-0.6.5.wce",
-          "sha256": "9436a97d723d69ad29d0b9a910579fb47b8a69214b2b2849e5f2fed3632bd2d5",
-          "size": 183094,
-          "minAppVersion": "0.1.0"
         }
       ]
     },
@@ -742,23 +742,30 @@
       "name": "CoverFlow",
       "author": "WhiteCanvas",
       "description": "選んだアイテムを中央に大きく、左右を 3D で奥へ傾けて並べ、横に流して選ぶスキン",
-      "version": "0.1.6",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.6/skin-coverflow-0.1.6.wce",
-      "sha256": "0a0682b1a8e29d2340f6cb85b2d33dacb3e1df918b81aea414ab9c46f1481147",
-      "size": 310878,
+      "version": "0.1.7",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.7/skin-coverflow-0.1.7.wce",
+      "sha256": "3610866fb73347a8e2984ed6b900046e0ac0cc9574311d3a89542bdb79085e11",
+      "size": 312019,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow",
       "repo": "WhiteCanvas-dev/WhiteCanvas-skin-coverflow",
       "type": "skin",
       "category": "skins",
       "source": "official",
-      "contentSha256": "626db5bb18f3ed41af246b122026a327ea28f9414a2d9aa588280d306333be5a",
+      "contentSha256": "3eafedf007c0c430c11c8a6b30437cd5960d9ac4af609b96c2bcb2a682886ca6",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"3\" fill=\"#05060a\"/><path d=\"M2.5 8 7 9.5v5L2.5 16z\" fill=\"#3b4a7a\"/><path d=\"M21.5 8 17 9.5v5l4.5 1.5z\" fill=\"#3b4a7a\"/><rect x=\"8\" y=\"6\" width=\"8\" height=\"10\" rx=\"1\" fill=\"#7aa2ff\"/><rect x=\"8\" y=\"17\" width=\"8\" height=\"2\" rx=\"1\" fill=\"#7aa2ff\" opacity=\".3\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/main/README.md",
       "readmeLocales": [
         "ja"
       ],
       "versions": [
+        {
+          "version": "0.1.7",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.7/skin-coverflow-0.1.7.wce",
+          "sha256": "3610866fb73347a8e2984ed6b900046e0ac0cc9574311d3a89542bdb79085e11",
+          "size": 312019,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.1.6",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.6/skin-coverflow-0.1.6.wce",
@@ -771,13 +778,6 @@
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.5/skin-coverflow-0.1.5.wce",
           "sha256": "1413447c47543e17ff8b5c773ed7b80798ed4bba2ea07ce42a3a386cfe370477",
           "size": 310688,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.1.4",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.4/skin-coverflow-0.1.4.wce",
-          "sha256": "d6c4a1f5d08cf6a3cdb135f5e1bd7e52d25fe3302a05401322e8ca15f1d70de1",
-          "size": 310888,
           "minAppVersion": "0.1.0"
         }
       ]
