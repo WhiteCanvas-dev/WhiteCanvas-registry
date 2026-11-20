@@ -3,17 +3,17 @@
   "name": "7Z/CB7 アーカイブハンドラ",
   "author": "WhiteCanvas Dev",
   "description": "7Z・CB7 書庫をバーチャル展開して内部の画像・動画ファイルをライブラリに登録します。Native Runtime で動作します。",
-  "version": "0.1.5",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.5/archive-7z-0.1.5.wce",
-  "sha256": "8915b1af105af7b7b9a04fa855f4b352dc8745ad0826b0300c27230a6793e4d7",
-  "size": 308031,
+  "version": "0.1.7",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.7/archive-7z-0.1.7.wce",
+  "sha256": "c080d806c32926195432e695dbd4712651168fef3448be507e7e8856f1569093",
+  "size": 308041,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-archive-7z",
   "type": "extension",
   "category": "extras",
   "source": "official",
-  "contentSha256": "a304ccb0a4647b4e66e6f4344bfb1bcbb9c4b960d18e926d8d6c990ab36c0539",
+  "contentSha256": "7b808b73082754ad481df8523a5945b3119aa54b5da47fb33751e94b964bd04a",
   "runtime": "native",
   "platforms": [
     "windows"
@@ -30,24 +30,24 @@
   ],
   "versions": [
     {
+      "version": "0.1.7",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.7/archive-7z-0.1.7.wce",
+      "sha256": "c080d806c32926195432e695dbd4712651168fef3448be507e7e8856f1569093",
+      "size": 308041,
+      "minAppVersion": "0.1.0"
+    },
+    {
+      "version": "0.1.6",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.6/archive-7z-0.1.6.wce",
+      "sha256": "9565247d9e8d19c82cd14215523575c71a1c801bc4ffb98dca8f2739529c211f",
+      "size": 308053,
+      "minAppVersion": "0.1.0"
+    },
+    {
       "version": "0.1.5",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.5/archive-7z-0.1.5.wce",
       "sha256": "8915b1af105af7b7b9a04fa855f4b352dc8745ad0826b0300c27230a6793e4d7",
       "size": 308031,
-      "minAppVersion": "0.1.0"
-    },
-    {
-      "version": "0.1.4",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.4/archive-7z-0.1.4.wce",
-      "sha256": "cead572da87336f1d6e293b059c036e8dd20a18f2ce1980641aedb2e6212a347",
-      "size": 294044,
-      "minAppVersion": "0.1.0"
-    },
-    {
-      "version": "0.1.3",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.3/archive-7z-0.1.3.wce",
-      "sha256": "94e2169d8e6c844de647ea5623b9895f93071b66ccf4019d29bf065efecd343a",
-      "size": 293409,
       "minAppVersion": "0.1.0"
     }
   ]
