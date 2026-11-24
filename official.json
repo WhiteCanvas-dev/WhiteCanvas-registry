@@ -1,26 +1,38 @@
 {
   "version": 1,
-  "updated_at": "2026-11-21T10:11:19.455Z",
+  "updated_at": "2026-11-24T08:43:53.471Z",
   "extensions": [
     {
       "id": "remote-viewer",
       "name": "Remote Viewer",
       "author": "WhiteCanvas Dev",
       "description": "ライブラリを、同じ PC や LAN 内のスマホ・タブレット・別の PC のブラウザから見られるようにします。動画サイト風・本棚・ファイラーの 3 つの表示で探し、動画の再生・書庫を漫画のように読む・評価とタグの編集ができます。ログインは QR コードかパスワードです。",
-      "version": "0.1.7",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/remote-viewer/remote-viewer-0.1.7.wce",
+      "version": "0.1.8",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/remote-viewer/remote-viewer-0.1.8.wce",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/tree/main/extras/remote-viewer#readme",
       "type": "extension",
       "category": "extras",
-      "sha256": "b856d30fb86b6adb9f380c523c38c38831e6aa03c6ed4b902a83dcadb7210cb2",
-      "size": 1190999,
-      "contentSha256": "7457a7e6e56a1745a4bd647c341ad3d33907ca6bb0e7278b6709508503e0c969",
+      "sha256": "e334bd4d863f6bd9caec8a46a0fe406d0ad3eceb6cb49aab10d2d87c12d6a439",
+      "size": 1194843,
+      "contentSha256": "bb192b9bd54c8a02b52ae106ef49659d9d7f8e52fc3181dfd8f15b4ea78143fa",
       "minAppVersion": "0.1.0",
       "runtime": "hybrid",
       "platforms": [
         "windows"
       ],
+      "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"4\" width=\"14\" height=\"10\" rx=\"1.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M6 18h6M9 14v4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"17\" y=\"9\" width=\"5\" height=\"11\" rx=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M19.5 17.5h0\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+      "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-extensions/main/extras/remote-viewer/README.md",
+      "readmeLocales": [
+        "ja"
+      ],
       "versions": [
+        {
+          "version": "0.1.8",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/remote-viewer/remote-viewer-0.1.8.wce",
+          "sha256": "e334bd4d863f6bd9caec8a46a0fe406d0ad3eceb6cb49aab10d2d87c12d6a439",
+          "size": 1194843,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.1.7",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/remote-viewer/remote-viewer-0.1.7.wce",
@@ -34,19 +46,7 @@
           "sha256": "ccd8b2cc5ddde624decad3c9b1cc652e88510329fa188e5e38c9ed12d847d673",
           "size": 1190101,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.1.5",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/remote-viewer/remote-viewer-0.1.5.wce",
-          "sha256": "81f9c7081ccd9a422e46a0a849e5fd0920d333ea320bfcc893c70d0c52d8686c",
-          "size": 1189916,
-          "minAppVersion": "0.1.0"
         }
-      ],
-      "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"4\" width=\"14\" height=\"10\" rx=\"1.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M6 18h6M9 14v4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"17\" y=\"9\" width=\"5\" height=\"11\" rx=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M19.5 17.5h0\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
-      "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-extensions/main/extras/remote-viewer/README.md",
-      "readmeLocales": [
-        "ja"
       ]
     },
     {
