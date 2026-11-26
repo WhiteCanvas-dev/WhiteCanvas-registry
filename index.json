@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-26T09:58:39.365Z",
+  "updated_at": "2026-11-26T10:25:36.477Z",
   "extensions": [
     {
       "id": "remote-viewer",
@@ -55,14 +55,14 @@
       "name": "Video Converter",
       "author": "WhiteCanvas Dev",
       "description": "アプリの中で再生できない動画（AVI・FLV・WMV・中身が TS の mp4 など）を見つけて、H.264 + AAC の MP4 に変換します。まずキャッシュに作り、専用の画面で確かめてから元のファイルと置き換えます（元はゴミ箱へ。タグ・評価などはそのまま引き継ぎます）。",
-      "version": "0.1.2",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/video-convert/video-convert-0.1.2.wce",
+      "version": "0.1.3",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/video-convert/video-convert-0.1.3.wce",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/tree/main/extras/video-convert#readme",
       "type": "extension",
       "category": "extras",
-      "sha256": "9be214732a622d355bf125542c0b98f1b4fd26e7cd7507f08026c47edb73c0ab",
-      "size": 54632,
-      "contentSha256": "101aaf5c04d9c931b3c2005c2bf947cdfb41bb2b82f8fb72c0cc0c309e68e018",
+      "sha256": "52d737db09ebcac55f799a1569de175412cbca2b079bfc615f558c1247129a05",
+      "size": 55426,
+      "contentSha256": "ffeabc645298a216f9b68033e289c2f45b3ba401234eff6bf2b0558dbf7f2540",
       "minAppVersion": "0.1.0",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"5\" width=\"12\" height=\"14\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M15 10l5-3v10l-5-3\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M7 12h5M10 9.5L12.5 12 10 14.5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-extensions/main/extras/video-convert/README.md",
@@ -70,6 +70,13 @@
         "ja"
       ],
       "versions": [
+        {
+          "version": "0.1.3",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/video-convert/video-convert-0.1.3.wce",
+          "sha256": "52d737db09ebcac55f799a1569de175412cbca2b079bfc615f558c1247129a05",
+          "size": 55426,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.1.2",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/video-convert/video-convert-0.1.2.wce",
@@ -82,13 +89,6 @@
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/video-convert/video-convert-0.1.1.wce",
           "sha256": "6d023e7181a7d5e8d2cbaea819a2fc33a93f02bb6e1176fd70fc5295c4e5e019",
           "size": 48653,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.1.0",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/video-convert/video-convert-0.1.0.wce",
-          "sha256": "99bb3bca8c4d3083a99a85730091e4985150dafa1719eb78332d94fdecc9fc83",
-          "size": 48675,
           "minAppVersion": "0.1.0"
         }
       ],
