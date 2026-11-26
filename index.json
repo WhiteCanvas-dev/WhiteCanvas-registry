@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-11-26T07:34:43.462Z",
+  "updated_at": "2026-11-26T09:20:55.645Z",
   "extensions": [
     {
       "id": "remote-viewer",
       "name": "Remote Viewer",
       "author": "WhiteCanvas Dev",
       "description": "ライブラリを、同じ PC や LAN 内のスマホ・タブレット・別の PC のブラウザから見られるようにします。動画サイト風・本棚・ファイラーの 3 つの表示で探し、動画の再生・書庫を漫画のように読む・評価とタグの編集ができます。ログインは QR コードかパスワードです。",
-      "version": "0.1.10",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/remote-viewer/remote-viewer-0.1.10.wce",
+      "version": "0.1.11",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/remote-viewer/remote-viewer-0.1.11.wce",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/tree/main/extras/remote-viewer#readme",
       "type": "extension",
       "category": "extras",
-      "sha256": "3aca419e98b13cc7183d91eeecda45870c7ecbd55fea68a3a6316bf0e708999b",
-      "size": 1201940,
-      "contentSha256": "3eb3d0485e7d8b3dfb1a2608d5944092d8e894ef76bb042df1aec9ee4cc8fe5e",
+      "sha256": "56ba61d05201966ce34b7790e1191f8145d6321d3a423c9391710e1670551044",
+      "size": 1417117,
+      "contentSha256": "596f7ca38436fd796e3069b00bea9fd5f1bacc92d7d6888b3c3f65646d6da79b",
       "minAppVersion": "0.1.0",
       "runtime": "hybrid",
       "platforms": [
@@ -26,6 +26,13 @@
         "ja"
       ],
       "versions": [
+        {
+          "version": "0.1.11",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/remote-viewer/remote-viewer-0.1.11.wce",
+          "sha256": "56ba61d05201966ce34b7790e1191f8145d6321d3a423c9391710e1670551044",
+          "size": 1417117,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.1.10",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/remote-viewer/remote-viewer-0.1.10.wce",
@@ -39,13 +46,6 @@
           "sha256": "250006149a4e09226f0d68c75b58e788328a98146a836eb63feb42ffd3a7905a",
           "size": 1209931,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.1.8",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/remote-viewer/remote-viewer-0.1.8.wce",
-          "sha256": "e334bd4d863f6bd9caec8a46a0fe406d0ad3eceb6cb49aab10d2d87c12d6a439",
-          "size": 1194843,
-          "minAppVersion": "0.1.0"
         }
       ],
       "source": "official"
@@ -55,14 +55,14 @@
       "name": "Video Converter",
       "author": "WhiteCanvas Dev",
       "description": "アプリの中で再生できない動画（AVI・FLV・WMV・中身が TS の mp4 など）を見つけて、H.264 + AAC の MP4 に変換します。まずキャッシュに作り、専用の画面で確かめてから元のファイルと置き換えます（元はゴミ箱へ。タグ・評価などはそのまま引き継ぎます）。",
-      "version": "0.1.0",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/video-convert/video-convert-0.1.0.wce",
+      "version": "0.1.1",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/video-convert/video-convert-0.1.1.wce",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/tree/main/extras/video-convert#readme",
       "type": "extension",
       "category": "extras",
-      "sha256": "99bb3bca8c4d3083a99a85730091e4985150dafa1719eb78332d94fdecc9fc83",
-      "size": 48675,
-      "contentSha256": "dd5910fec3eef7180941764cc2b8fae76c592d013e224dcbd4274d83ec828931",
+      "sha256": "6d023e7181a7d5e8d2cbaea819a2fc33a93f02bb6e1176fd70fc5295c4e5e019",
+      "size": 48653,
+      "contentSha256": "a652a81bacea20c0da778fc4528766d28af3befb248502af4992e5745a6bbef1",
       "minAppVersion": "0.1.0",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"5\" width=\"12\" height=\"14\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M15 10l5-3v10l-5-3\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M7 12h5M10 9.5L12.5 12 10 14.5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-extensions/main/extras/video-convert/README.md",
@@ -70,6 +70,13 @@
         "ja"
       ],
       "versions": [
+        {
+          "version": "0.1.1",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/video-convert/video-convert-0.1.1.wce",
+          "sha256": "6d023e7181a7d5e8d2cbaea819a2fc33a93f02bb6e1176fd70fc5295c4e5e019",
+          "size": 48653,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.1.0",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/video-convert/video-convert-0.1.0.wce",
