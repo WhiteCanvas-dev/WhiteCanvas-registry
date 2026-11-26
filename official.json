@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-26T09:20:55.614Z",
+  "updated_at": "2026-11-26T09:58:39.332Z",
   "extensions": [
     {
       "id": "remote-viewer",
@@ -19,11 +19,6 @@
       "runtime": "hybrid",
       "platforms": [
         "windows"
-      ],
-      "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"4\" width=\"14\" height=\"10\" rx=\"1.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M6 18h6M9 14v4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"17\" y=\"9\" width=\"5\" height=\"11\" rx=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M19.5 17.5h0\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
-      "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-extensions/main/extras/remote-viewer/README.md",
-      "readmeLocales": [
-        "ja"
       ],
       "versions": [
         {
@@ -47,6 +42,11 @@
           "size": 1209931,
           "minAppVersion": "0.1.0"
         }
+      ],
+      "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"4\" width=\"14\" height=\"10\" rx=\"1.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M6 18h6M9 14v4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"17\" y=\"9\" width=\"5\" height=\"11\" rx=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M19.5 17.5h0\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+      "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-extensions/main/extras/remote-viewer/README.md",
+      "readmeLocales": [
+        "ja"
       ]
     },
     {
@@ -54,14 +54,14 @@
       "name": "Video Converter",
       "author": "WhiteCanvas Dev",
       "description": "アプリの中で再生できない動画（AVI・FLV・WMV・中身が TS の mp4 など）を見つけて、H.264 + AAC の MP4 に変換します。まずキャッシュに作り、専用の画面で確かめてから元のファイルと置き換えます（元はゴミ箱へ。タグ・評価などはそのまま引き継ぎます）。",
-      "version": "0.1.1",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/video-convert/video-convert-0.1.1.wce",
+      "version": "0.1.2",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/video-convert/video-convert-0.1.2.wce",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/tree/main/extras/video-convert#readme",
       "type": "extension",
       "category": "extras",
-      "sha256": "6d023e7181a7d5e8d2cbaea819a2fc33a93f02bb6e1176fd70fc5295c4e5e019",
-      "size": 48653,
-      "contentSha256": "a652a81bacea20c0da778fc4528766d28af3befb248502af4992e5745a6bbef1",
+      "sha256": "9be214732a622d355bf125542c0b98f1b4fd26e7cd7507f08026c47edb73c0ab",
+      "size": 54632,
+      "contentSha256": "101aaf5c04d9c931b3c2005c2bf947cdfb41bb2b82f8fb72c0cc0c309e68e018",
       "minAppVersion": "0.1.0",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"5\" width=\"12\" height=\"14\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M15 10l5-3v10l-5-3\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M7 12h5M10 9.5L12.5 12 10 14.5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-extensions/main/extras/video-convert/README.md",
@@ -69,6 +69,13 @@
         "ja"
       ],
       "versions": [
+        {
+          "version": "0.1.2",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/video-convert/video-convert-0.1.2.wce",
+          "sha256": "9be214732a622d355bf125542c0b98f1b4fd26e7cd7507f08026c47edb73c0ab",
+          "size": 54632,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.1.1",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/video-convert/video-convert-0.1.1.wce",
