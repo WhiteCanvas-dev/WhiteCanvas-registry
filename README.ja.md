@@ -35,6 +35,15 @@ WhiteCanvas はこのファイルを読んで、入れられる Extension と、
 - よいもの: 寄付・支援の案内、有料のサポート、外部のサービス（AI のサービスなど）を利用者自身のアカウントや API キーで使う機能。
 - 載せないもの: 売っている Extension、作者からの購入が無いと動かない Extension。自分で売って、ほかの場所で配るのは自由です（利用者は **ファイルから追加**・**GitHub から追加** で入れられます。WhiteCanvas の利用規約で認めています）。
 
+### Pack
+
+Pack は、複数の Extension をまとめて入れるためのものです（VS Code の拡張機能パックと同じ考え方）。載せ方は Extension と同じで、リポジトリ・`.wce` を添えた Release・登録の Issue 1 回です。
+
+- **メタ Pack** — `manifest.json` に `"type": "meta-pack"` と `"dependsOn": ["<id>", ...]` を書きます。`.wce` の中身は manifest だけで構いません。WhiteCanvas は並べた Extension をこの一覧から入れるので、中身もこの一覧に載っている必要があります。ほかの作者の Extension を並べても構いません。
+- **バンドル Pack** — `manifest.json` に `"type": "bundle"` と `"bundles": [{ "file": "bundles/<名前>.wce" }, ...]` を書き、その場所に `.wce` をコミットします。バンドル Pack の中にバンドル Pack は入れられません。
+
+Pack 自体はコードを持たず、権限も求めません。WhiteCanvas は入れる前に、中の Extension と、それぞれの権限を見せます。入れた Pack は利用者の Extension の一覧に残り、外すときに中の Extension もまとめて外せます。あとから Pack に Extension を足すときは、Pack の `version` を上げて新しい Release を作ります。
+
 ### 1. リポジトリを用意する
 
 1 つの Extension につき 1 つの公開リポジトリにします（非公開のリポジトリは一覧から読めません）。直下に `manifest.json` を置きます。
@@ -159,7 +168,7 @@ https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-registry/main/inde
 | `version` | 文字列 | 最新版のバージョン |
 | `url` | 文字列 | 最新版の `.wce` を直接ダウンロードできる URL |
 | `homepage` | 文字列 | ソースのある場所 |
-| `type` | 文字列 | `extension` か `skin` |
+| `type` | 文字列 | `extension` か `skin`。Pack は `meta-pack` / `bundle`（[Pack](#pack) を参照） |
 | `category` | 文字列 | 公式のものは `core`（コア）・`bundled`（同梱）・`extras`（追加）・`skins` のどれか。公式以外は空 |
 | `sha256` | 文字列 | 最新版の `.wce` の SHA-256（16 進の小文字） |
 | `size` | 数値 | 最新版の `.wce` のバイト数 |
@@ -175,7 +184,8 @@ https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-registry/main/inde
 | `maxAppVersion` | 文字列 | 最新版が動く、最も新しい WhiteCanvas のバージョン。上限を決めている Extension だけ |
 | `runtime` | 文字列 | `quickjs`（JS だけ）・`native`（実行ファイルだけ）・`hybrid`（両方）。Skin には入りません |
 | `platforms` | 配列 | 実行ファイルを含む Extension だけ。対応する OS。今は `["windows"]` |
-| `dependsOn` | 配列 | 先に入っている必要がある Extension の ID |
+| `dependsOn` | 配列 | 先に入っている必要がある Extension の ID。`meta-pack` では、その Pack が入れる Extension |
+| `contains` | 配列 | `bundle` の Pack だけ: 最新の版の中に入っている Extension（`{ "id", "version" }`） |
 | `permissions` | 配列 | 最新の版が求める権限（`manifest.json` の `permissions`）。Extension だけ。空の配列なら求めない。入れる前に見せる |
 | `repo` | 文字列 | 登録されたリポジトリ（`owner/name`）。登録されたリポジトリから取り込んだものだけ |
 | `icon` | 文字列 | アイコン。SVG の文字列（96 KB まで）。画面に出す前に無害化してください |
