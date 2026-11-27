@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-27T00:28:40.782Z",
+  "updated_at": "2026-11-27T00:31:06.266Z",
   "extensions": [
     {
       "id": "ai-chat",
@@ -600,6 +600,52 @@
       ]
     },
     {
+      "id": "remote-viewer",
+      "name": "Remote Viewer",
+      "author": "WhiteCanvas Dev",
+      "description": "ライブラリを、同じ PC や LAN 内のスマホ・タブレット・別の PC のブラウザから見られるようにします。動画サイト風・本棚・ファイラーの 3 つの表示で探し、動画の再生・書庫を漫画のように読む・評価とタグの編集ができます。ログインは QR コードかパスワードです。",
+      "version": "0.1.12",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/releases/download/v0.1.12/remote-viewer-0.1.12.wce",
+      "sha256": "de49df0e36ca18df94976ef1c49568de2d114ab53a4280d6b03903e1004fb57a",
+      "size": 1364275,
+      "minAppVersion": "0.1.0",
+      "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer",
+      "repo": "WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer",
+      "type": "extension",
+      "category": "extras",
+      "source": "official",
+      "contentSha256": "5b2678d76f4ac9c0b488fea2876c6c2c02263f273978c85697509efad68ba03a",
+      "runtime": "hybrid",
+      "platforms": [
+        "windows"
+      ],
+      "permissions": [
+        "net:listen",
+        "media:read",
+        "media:write",
+        "tags:write",
+        "archive:read",
+        "keychain:read",
+        "keychain:write",
+        "ffmpeg:exec",
+        "thumb:write"
+      ],
+      "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"4\" width=\"14\" height=\"10\" rx=\"1.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M6 18h6M9 14v4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"17\" y=\"9\" width=\"5\" height=\"11\" rx=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M19.5 17.5h0\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+      "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/main/README.md",
+      "readmeLocales": [
+        "ja"
+      ],
+      "versions": [
+        {
+          "version": "0.1.12",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/releases/download/v0.1.12/remote-viewer-0.1.12.wce",
+          "sha256": "de49df0e36ca18df94976ef1c49568de2d114ab53a4280d6b03903e1004fb57a",
+          "size": 1364275,
+          "minAppVersion": "0.1.0"
+        }
+      ]
+    },
+    {
       "id": "sd-launcher",
       "name": "SD Launcher",
       "author": "WhiteCanvas Dev",
@@ -652,23 +698,30 @@
       "name": "Archive Shelf",
       "author": "WhiteCanvas",
       "description": "アーカイブ（漫画・書庫）コレクション向け本棚風スキン",
-      "version": "0.4.1",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.4.1/skin-archive-0.4.1.wce",
-      "sha256": "fb565cd4c73333e91da491721f6bfe1763d1c0cb377f96d6174330e261bb94c4",
-      "size": 1107942,
+      "version": "0.4.2",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.4.2/skin-archive-0.4.2.wce",
+      "sha256": "1741a4129959d38b34e7a6f542424a454e5a334266291518facbe494ca161722",
+      "size": 1107823,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive",
       "repo": "WhiteCanvas-dev/WhiteCanvas-skin-archive",
       "type": "skin",
       "category": "skins",
       "source": "official",
-      "contentSha256": "726947229c8fa90ab2b5a2596415427f0da98c6bcdc8a012dee7ca96efaa3c14",
+      "contentSha256": "ec0e1f2e41f5791a3ec2e40d9ca914726310a030d48cc1da1346650381d083a4",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"3\" rx=\"0.5\" fill=\"#8d6e63\"/><rect x=\"3\" y=\"17\" width=\"18\" height=\"3\" rx=\"0.5\" fill=\"#8d6e63\"/><rect x=\"5\" y=\"8\" width=\"3\" height=\"8\" fill=\"#e53935\"/><rect x=\"9\" y=\"7.5\" width=\"3\" height=\"8.5\" fill=\"#43a047\"/><rect x=\"13\" y=\"8\" width=\"3\" height=\"8\" fill=\"#1e88e5\"/><rect x=\"17\" y=\"7.5\" width=\"2\" height=\"8.5\" fill=\"#fb8c00\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/main/README.md",
       "readmeLocales": [
         "ja"
       ],
       "versions": [
+        {
+          "version": "0.4.2",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.4.2/skin-archive-0.4.2.wce",
+          "sha256": "1741a4129959d38b34e7a6f542424a454e5a334266291518facbe494ca161722",
+          "size": 1107823,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.4.1",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.4.1/skin-archive-0.4.1.wce",
@@ -681,13 +734,6 @@
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.4.0/skin-archive-0.4.0.wce",
           "sha256": "4f8592d06ef4578c4b8fefdd366ff6fc6b77f05861198c777c62434ff15e21dc",
           "size": 720320,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.3.1",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.3.1/skin-archive-0.3.1.wce",
-          "sha256": "c3946d9fe57aa45d19edd68a15f56563087db6a1ddc34e87d74b83cd835886fc",
-          "size": 708080,
           "minAppVersion": "0.1.0"
         }
       ]
@@ -778,6 +824,43 @@
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.7/skin-coverflow-0.1.7.wce",
           "sha256": "3610866fb73347a8e2984ed6b900046e0ac0cc9574311d3a89542bdb79085e11",
           "size": 312019,
+          "minAppVersion": "0.1.0"
+        }
+      ]
+    },
+    {
+      "id": "video-convert",
+      "name": "Video Converter",
+      "author": "WhiteCanvas Dev",
+      "description": "アプリの中で再生できない動画（AVI・FLV・WMV・中身が TS の mp4 など）を見つけて、H.264 + AAC の MP4 に変換します。まずキャッシュに作り、専用の画面で確かめてから元のファイルと置き換えます（元はゴミ箱へ。タグ・評価などはそのまま引き継ぎます）。",
+      "version": "0.1.5",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert/releases/download/v0.1.5/video-convert-0.1.5.wce",
+      "sha256": "0c5645153d99223dabe1f6cd02edaaa0ec0e4785ffa62e0fe9468b228fa1b552",
+      "size": 57447,
+      "minAppVersion": "0.1.0",
+      "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert",
+      "repo": "WhiteCanvas-dev/WhiteCanvas-ext-video-convert",
+      "type": "extension",
+      "category": "extras",
+      "source": "official",
+      "contentSha256": "7d00ae6d7c8d4ac39933922a4e11883a4d3b330e96612ad71affcd418fb01f65",
+      "permissions": [
+        "media:read",
+        "ffmpeg:exec",
+        "thumb:write",
+        "media:replace"
+      ],
+      "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"5\" width=\"12\" height=\"14\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M15 10l5-3v10l-5-3\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M7 12h5M10 9.5L12.5 12 10 14.5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert/main/README.md",
+      "readmeLocales": [
+        "ja"
+      ],
+      "versions": [
+        {
+          "version": "0.1.5",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert/releases/download/v0.1.5/video-convert-0.1.5.wce",
+          "sha256": "0c5645153d99223dabe1f6cd02edaaa0ec0e4785ffa62e0fe9468b228fa1b552",
+          "size": 57447,
           "minAppVersion": "0.1.0"
         }
       ]

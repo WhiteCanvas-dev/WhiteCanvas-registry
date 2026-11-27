@@ -1,0 +1,37 @@
+{
+  "id": "video-convert",
+  "name": "Video Converter",
+  "author": "WhiteCanvas Dev",
+  "description": "アプリの中で再生できない動画（AVI・FLV・WMV・中身が TS の mp4 など）を見つけて、H.264 + AAC の MP4 に変換します。まずキャッシュに作り、専用の画面で確かめてから元のファイルと置き換えます（元はゴミ箱へ。タグ・評価などはそのまま引き継ぎます）。",
+  "version": "0.1.5",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert/releases/download/v0.1.5/video-convert-0.1.5.wce",
+  "sha256": "0c5645153d99223dabe1f6cd02edaaa0ec0e4785ffa62e0fe9468b228fa1b552",
+  "size": 57447,
+  "minAppVersion": "0.1.0",
+  "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert",
+  "repo": "WhiteCanvas-dev/WhiteCanvas-ext-video-convert",
+  "type": "extension",
+  "category": "extras",
+  "source": "official",
+  "contentSha256": "7d00ae6d7c8d4ac39933922a4e11883a4d3b330e96612ad71affcd418fb01f65",
+  "permissions": [
+    "media:read",
+    "ffmpeg:exec",
+    "thumb:write",
+    "media:replace"
+  ],
+  "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"5\" width=\"12\" height=\"14\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M15 10l5-3v10l-5-3\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M7 12h5M10 9.5L12.5 12 10 14.5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert/main/README.md",
+  "readmeLocales": [
+    "ja"
+  ],
+  "versions": [
+    {
+      "version": "0.1.5",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert/releases/download/v0.1.5/video-convert-0.1.5.wce",
+      "sha256": "0c5645153d99223dabe1f6cd02edaaa0ec0e4785ffa62e0fe9468b228fa1b552",
+      "size": 57447,
+      "minAppVersion": "0.1.0"
+    }
+  ]
+}
