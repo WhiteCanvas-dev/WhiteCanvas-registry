@@ -3,17 +3,17 @@
   "name": "Video Converter",
   "author": "WhiteCanvas Dev",
   "description": "アプリの中で再生できない動画（AVI・FLV・WMV・中身が TS の mp4 など）を見つけて、H.264 + AAC の MP4 に変換します。まずキャッシュに作り、専用の画面で確かめてから元のファイルと置き換えます（元はゴミ箱へ。タグ・評価などはそのまま引き継ぎます）。",
-  "version": "0.1.5",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert/releases/download/v0.1.5/video-convert-0.1.5.wce",
-  "sha256": "0c5645153d99223dabe1f6cd02edaaa0ec0e4785ffa62e0fe9468b228fa1b552",
-  "size": 57447,
+  "version": "0.1.6",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert/releases/download/v0.1.6/video-convert-0.1.6.wce",
+  "sha256": "ddf529b9245c0ad37aea445ece2a7252b65ef34cf678ac9b6c2282a7e9bae587",
+  "size": 59548,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-video-convert",
   "type": "extension",
   "category": "extras",
   "source": "official",
-  "contentSha256": "7d00ae6d7c8d4ac39933922a4e11883a4d3b330e96612ad71affcd418fb01f65",
+  "contentSha256": "ae6ad5bc07560557d70840b25bd46c691d2fec02d48fa2d79af564da2ba08545",
   "permissions": [
     "media:read",
     "ffmpeg:exec",
@@ -26,6 +26,13 @@
     "ja"
   ],
   "versions": [
+    {
+      "version": "0.1.6",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert/releases/download/v0.1.6/video-convert-0.1.6.wce",
+      "sha256": "ddf529b9245c0ad37aea445ece2a7252b65ef34cf678ac9b6c2282a7e9bae587",
+      "size": 59548,
+      "minAppVersion": "0.1.0"
+    },
     {
       "version": "0.1.5",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert/releases/download/v0.1.5/video-convert-0.1.5.wce",
