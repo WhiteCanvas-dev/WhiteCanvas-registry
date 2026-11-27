@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-27T14:32:00.974Z",
+  "updated_at": "2026-11-27T14:34:06.569Z",
   "extensions": [
     {
       "id": "archive-pack",
@@ -249,17 +249,17 @@
       "name": "7Z/CB7 アーカイブハンドラ",
       "author": "WhiteCanvas Dev",
       "description": "7Z・CB7 書庫をバーチャル展開して内部の画像・動画ファイルをライブラリに登録します。Native Runtime で動作します。",
-      "version": "0.1.9",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.9/archive-7z-0.1.9.wce",
-      "sha256": "dc7c30a6214bb0b413c41ca592e098ebc38b97b89c3f0f335e0d655e53529105",
-      "size": 326096,
+      "version": "0.1.10",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.10/archive-7z-0.1.10.wce",
+      "sha256": "4b9d23329017d891a0df09a615475fcfa5bf3ffee2a95783be43248b5281fc7a",
+      "size": 326184,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-archive-7z",
       "type": "extension",
       "category": "extras",
       "source": "official",
-      "contentSha256": "faf32edbae723ff0028dd534f2571c44ae061374e3bbc945809e99d182258420",
+      "contentSha256": "875659165acef008293a2914ab7a8041669f1403266398ed09d2daf7cad2eb64",
       "runtime": "native",
       "platforms": [
         "windows"
@@ -276,6 +276,13 @@
       ],
       "versions": [
         {
+          "version": "0.1.10",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.10/archive-7z-0.1.10.wce",
+          "sha256": "4b9d23329017d891a0df09a615475fcfa5bf3ffee2a95783be43248b5281fc7a",
+          "size": 326184,
+          "minAppVersion": "0.1.0"
+        },
+        {
           "version": "0.1.9",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.9/archive-7z-0.1.9.wce",
           "sha256": "dc7c30a6214bb0b413c41ca592e098ebc38b97b89c3f0f335e0d655e53529105",
@@ -288,13 +295,6 @@
           "sha256": "de35883a9bfed5752ffc94945d8c36e3e5e761da31508885099f8a54e0a9130a",
           "size": 308252,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.1.7",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/releases/download/v0.1.7/archive-7z-0.1.7.wce",
-          "sha256": "c080d806c32926195432e695dbd4712651168fef3448be507e7e8856f1569093",
-          "size": 308041,
-          "minAppVersion": "0.1.0"
         }
       ]
     },
@@ -303,17 +303,17 @@
       "name": "RAR/CBR アーカイブハンドラ",
       "author": "WhiteCanvas Dev",
       "description": "RAR・CBR 書庫をバーチャル展開して内部の画像・動画ファイルをライブラリに登録します。Native Runtime で動作し、公式 UnRAR（フリーウェア）をサイドカーとして同梱しています。",
-      "version": "0.1.11",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.11/archive-rar-0.1.11.wce",
-      "sha256": "0da453321cf67599f3cf79162dbcf91813230ac42dab6b2954e50212af43c7cd",
-      "size": 475248,
+      "version": "0.1.12",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.12/archive-rar-0.1.12.wce",
+      "sha256": "1e3c9374e2a69054e1c0ba140bd6ac62fb9a6b53c26bfbc57fe22e72bd84e5b9",
+      "size": 475342,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-archive-rar",
       "type": "extension",
       "category": "extras",
       "source": "official",
-      "contentSha256": "c837855a504298646d5bf990a2d63a1a5400c838509fa75e15a8a7770524d2c8",
+      "contentSha256": "fa6eaab45a8ce686f4a76adab743e29f768e5d69958d6e940ca09e8266cf7d92",
       "runtime": "native",
       "platforms": [
         "windows"
@@ -330,6 +330,13 @@
       ],
       "versions": [
         {
+          "version": "0.1.12",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.12/archive-rar-0.1.12.wce",
+          "sha256": "1e3c9374e2a69054e1c0ba140bd6ac62fb9a6b53c26bfbc57fe22e72bd84e5b9",
+          "size": 475342,
+          "minAppVersion": "0.1.0"
+        },
+        {
           "version": "0.1.11",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.11/archive-rar-0.1.11.wce",
           "sha256": "0da453321cf67599f3cf79162dbcf91813230ac42dab6b2954e50212af43c7cd",
@@ -341,13 +348,6 @@
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.10/archive-rar-0.1.10.wce",
           "sha256": "281e86ab3e372f90eea9f7b547f8531005214003035980f7be1d6f845c769ade",
           "size": 473951,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.1.9",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.9/archive-rar-0.1.9.wce",
-          "sha256": "e2f51a71e7e35647e09cf079764ebe885225dd50e1b92a976842f8d75e788427",
-          "size": 472409,
           "minAppVersion": "0.1.0"
         }
       ]
