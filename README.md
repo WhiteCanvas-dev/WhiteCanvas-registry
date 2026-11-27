@@ -35,6 +35,15 @@ The index lists only extensions and skins that **anyone can install and use for 
 - Fine: a link for donations or sponsorship, paid support, and features that use the user's own account or API key for an outside service (such as an AI provider).
 - Not listed: extensions that are sold, or that need a purchase from you to work. You may still sell them yourself and distribute them elsewhere (users can install them with **Add from file** or **Add from GitHub**); the WhiteCanvas terms allow it.
 
+### Packs
+
+A pack installs several extensions together (like an extension pack in VS Code). It is listed the same way as an extension: a repository, a Release with a `.wce`, and one registration issue.
+
+- **Meta pack** — `manifest.json` has `"type": "meta-pack"` and `"dependsOn": ["<id>", ...]`. The `.wce` needs nothing but the manifest. WhiteCanvas installs the listed extensions from the index, so they must be listed here too. You can list other authors' extensions.
+- **Bundle pack** — `manifest.json` has `"type": "bundle"` and `"bundles": [{ "file": "bundles/<name>.wce" }, ...]`, and the `.wce` files are committed at those paths. A bundle pack cannot contain another bundle pack.
+
+A pack has no code of its own and requests no permissions. Before installing, WhiteCanvas shows each extension inside with its permissions. The installed pack stays in the user's extension list, and removing it can remove its extensions together. To add an extension to a pack later, raise the pack's `version` and create a new Release.
+
 ### 1. Set up a repository
 
 Use one public repository per extension (the index can't read private repositories), with `manifest.json` at the top level.
@@ -159,7 +168,7 @@ https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-registry/main/inde
 | `version` | string | The latest version |
 | `url` | string | A direct download URL for the latest version's `.wce` |
 | `homepage` | string | Where the source is |
-| `type` | string | `extension` or `skin` |
+| `type` | string | `extension`, `skin`, or a pack: `meta-pack` / `bundle` (see [Packs](#packs)) |
 | `category` | string | `core`, `bundled`, `extras`, or `skins` for official entries. Empty for community entries |
 | `sha256` | string | SHA-256 of the latest version's `.wce` (lowercase hex) |
 | `size` | number | Size in bytes of the latest version's `.wce` |
@@ -175,7 +184,8 @@ https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-registry/main/inde
 | `maxAppVersion` | string | The newest WhiteCanvas version the latest version works with. Only for extensions that set an upper limit |
 | `runtime` | string | `quickjs` (JS only), `native` (executable only), or `hybrid` (both). Not set for skins |
 | `platforms` | array | Only for extensions that include an executable. The supported OSes; currently `["windows"]` |
-| `dependsOn` | array | IDs of extensions that must already be installed |
+| `dependsOn` | array | IDs of extensions that must already be installed. For a `meta-pack`, the extensions the pack installs |
+| `contains` | array | Only for a `bundle` pack: the extensions inside its latest version, as `{ "id", "version" }` |
 | `permissions` | array | The permissions the latest version requests (`permissions` in `manifest.json`). Only for extensions; an empty array means none. Show them before installing |
 | `repo` | string | The registered repository (`owner/name`). Only for entries picked up from a registered repository |
 | `icon` | string | The icon, as an SVG string (up to 96 KB). Sanitize it before showing it |

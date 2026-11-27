@@ -16,6 +16,10 @@
  * 比べるのは登録に書いた repo の文字列（GitHub の今の持ち主ではない）なので、あとでリポジトリを移しても、
  * 登録を書き換えない限り結果は変わらない。official（公式）は対象外。
  *
+ * Pack（複数の Extension をまとめて入れる入れ物）も同じ手順で載る。manifest の `type` が "meta-pack"（`dependsOn` に並べた Extension を
+ * 一覧から入れる。.wce の中身は manifest だけでよい）か "bundle"（`bundles` に書いた .wce を中に持つ）のもの。
+ * 一覧には種類をそのまま載せ、バンドル Pack は中身の id と版を `contains` に載せる（アプリが、入れる前に何が入るかを出す）。
+ *
  * 作者が読むメッセージ（例外の文言）は英語にしている（PR のチェックや Issue のコメントで外部の作者に見えるため）。
  *
  * 環境変数 GH_TOKEN（か GITHUB_TOKEN）があれば GitHub API に付ける（公開リポジトリだけなら無くても動くが、回数の上限が低い）。
@@ -134,6 +138,46 @@ function resolveIcon(files, icon) {
   return svg && svg.length <= MAX_ICON_BYTES ? svg : null
 }
 
+const PACK_TYPES = ['bundle', 'meta-pack']
+
+/** 一覧に載せる種類。Pack は種類をそのまま載せる */
+function entryType(manifest) {
+  if (manifest.type === 'skin') return 'skin'
+  return PACK_TYPES.includes(manifest.type) ? manifest.type : 'extension'
+}
+
+/**
+ * Pack の中身を確かめる。バンドル Pack は中身の id と版（一覧の `contains`）を返す。問題があれば例外。
+ * WhiteCanvas は、`bundles` に書いた .wce が無い Pack・バンドル Pack の中のバンドル Pack を入れない
+ */
+export function packContents(tag, manifest, files) {
+  if (manifest.type === 'meta-pack') {
+    const deps = Array.isArray(manifest.dependsOn) ? manifest.dependsOn.filter((d) => typeof d === 'string' && d !== '') : []
+    if (deps.length === 0) throw new Error(`${tag}: a meta pack needs at least one extension id in "dependsOn"`)
+    if (deps.includes(manifest.id)) throw new Error(`${tag}: "dependsOn" must not contain the pack's own id`)
+    return null
+  }
+  const bundles = Array.isArray(manifest.bundles) ? manifest.bundles : []
+  if (bundles.length === 0) throw new Error(`${tag}: a bundle pack needs at least one entry in "bundles"`)
+  const contains = []
+  for (const b of bundles) {
+    const rel = typeof b?.file === 'string' ? b.file.replaceAll('\\', '/').replace(/^\.\//, '') : ''
+    if (!/\.wce$/i.test(rel) || rel.startsWith('/') || rel.includes(':') || rel.split('/').some((p) => p === '' || p === '.' || p === '..')) {
+      throw new Error(`${tag}: "bundles" has a path that is not allowed (${b?.file}). Use a relative path to a .wce inside the pack`)
+    }
+    if (!files[rel]) throw new Error(`${tag}: the pack does not contain ${rel} (listed in "bundles")`)
+    const inner = readZip(files[rel])
+    if (!inner['manifest.json']) throw new Error(`${tag}: ${rel} has no manifest.json`)
+    const m = JSON.parse(inner['manifest.json'].toString('utf8'))
+    if (m.type === 'bundle') throw new Error(`${tag}: ${rel} is a bundle pack. A bundle pack cannot contain another bundle pack`)
+    // 中のメタ Pack は、アプリが中身を一覧から取る。一覧の contains には、そのまま入る Extension だけを載せる
+    if (m.type === 'meta-pack') continue
+    if (typeof m.id !== 'string' || !isSemver(m.version)) throw new Error(`${tag}: ${rel} has no valid id / version in manifest.json`)
+    contains.push({ id: m.id, version: m.version })
+  }
+  return contains
+}
+
 export function listSources() {
   const out = []
   for (const kind of KINDS) {
@@ -213,7 +257,7 @@ export async function resolveSource(src, previous, def = readJson(src.path)) {
     ...latest.info,
     homepage: repo.html_url,
     repo: def.repo,
-    type: m.type === 'skin' ? 'skin' : 'extension',
+    type: entryType(m),
     category: src.kind === 'official' && typeof def.category === 'string' ? def.category : '',
     source: src.kind,
     contentSha256: contentDigest(latest.files),
@@ -221,6 +265,11 @@ export async function resolveSource(src, previous, def = readJson(src.path)) {
   if (m.runtime) entry.runtime = m.runtime
   if (m.nativeEntry && typeof m.nativeEntry === 'object') entry.platforms = Object.keys(m.nativeEntry).sort()
   if (Array.isArray(m.dependsOn) && m.dependsOn.length > 0) entry.dependsOn = m.dependsOn
+  // バンドル Pack の中身の id と版（最新の版のもの）。メタ Pack の中身は dependsOn
+  if (PACK_TYPES.includes(entry.type)) {
+    const contains = packContents(`v${m.version}`, m, latest.files)
+    if (contains) entry.contains = contains
+  }
   // 最新の版の権限。アプリが入れる前の確認と詳細画面に出す（T46）。Skin には無い
   if (entry.type === 'extension') entry.permissions = Array.isArray(m.permissions) ? m.permissions.filter((p) => typeof p === 'string') : []
   const icon = resolveIcon(latest.files, m.icon)
