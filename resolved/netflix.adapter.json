@@ -1,0 +1,41 @@
+{
+  "id": "netflix.adapter",
+  "name": "Netflix Adapter",
+  "author": "WhiteCanvas Dev",
+  "description": "Netflix の作品ページから作品の情報を web-bookmark に提供するアダプター。",
+  "version": "0.1.2",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-netflix.adapter/releases/download/v0.1.2/netflix.adapter-0.1.2.wce",
+  "sha256": "73108471e6983224a73b500e83ac8f05b42ddead9044efadfa3b0afd39685f1c",
+  "size": 11647,
+  "minAppVersion": "0.1.0",
+  "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-netflix.adapter",
+  "repo": "WhiteCanvas-dev/WhiteCanvas-ext-netflix.adapter",
+  "type": "extension",
+  "category": "extras",
+  "source": "official",
+  "contentSha256": "024c11b35107d20acfe72e737494fd4c1c6ac4cff7079688266bbef4daaaea99",
+  "dependsOn": [
+    "web-bookmark"
+  ],
+  "permissions": [
+    "media:read",
+    "media:write",
+    "metadata:write",
+    "search:write",
+    "net:fetch:*.netflix.com"
+  ],
+  "icon": "<svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"4\" fill=\"#000\"/><path d=\"M8 4h3l2 8V4h3v16h-3l-2-8v8H8z\" fill=\"#E50914\"/></svg>",
+  "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-netflix.adapter/main/README.md",
+  "readmeLocales": [
+    "ja"
+  ],
+  "versions": [
+    {
+      "version": "0.1.2",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-netflix.adapter/releases/download/v0.1.2/netflix.adapter-0.1.2.wce",
+      "sha256": "73108471e6983224a73b500e83ac8f05b42ddead9044efadfa3b0afd39685f1c",
+      "size": 11647,
+      "minAppVersion": "0.1.0"
+    }
+  ]
+}

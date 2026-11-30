@@ -1,0 +1,43 @@
+{
+  "id": "primevideo.adapter",
+  "name": "Prime Video Adapter",
+  "author": "WhiteCanvas Dev",
+  "description": "Prime Video の作品ページから作品の情報を web-bookmark に提供するアダプター。",
+  "version": "0.1.2",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-primevideo.adapter/releases/download/v0.1.2/primevideo.adapter-0.1.2.wce",
+  "sha256": "216f0cadfce962e9b64c057a623e298f953c7c848a9669e1c0e51e959803a3fb",
+  "size": 14827,
+  "minAppVersion": "0.1.0",
+  "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-primevideo.adapter",
+  "repo": "WhiteCanvas-dev/WhiteCanvas-ext-primevideo.adapter",
+  "type": "extension",
+  "category": "extras",
+  "source": "official",
+  "contentSha256": "de81ea4e0f2d88c1688348f55bd71f420fa1b464605580ec03506ef6e5226f7e",
+  "dependsOn": [
+    "web-bookmark"
+  ],
+  "permissions": [
+    "media:read",
+    "media:write",
+    "metadata:write",
+    "search:write",
+    "net:fetch:*.primevideo.com",
+    "net:fetch:*.amazon.co.jp",
+    "net:fetch:*.amazon.com"
+  ],
+  "icon": "<svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"4\" fill=\"#00A8E1\"/><path d=\"M9.5 7.5v9l7-4.5z\" fill=\"#fff\"/></svg>",
+  "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-primevideo.adapter/main/README.md",
+  "readmeLocales": [
+    "ja"
+  ],
+  "versions": [
+    {
+      "version": "0.1.2",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-primevideo.adapter/releases/download/v0.1.2/primevideo.adapter-0.1.2.wce",
+      "sha256": "216f0cadfce962e9b64c057a623e298f953c7c848a9669e1c0e51e959803a3fb",
+      "size": 14827,
+      "minAppVersion": "0.1.0"
+    }
+  ]
+}

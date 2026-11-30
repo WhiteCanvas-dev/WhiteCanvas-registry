@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T13:12:17.758Z",
+  "updated_at": "2026-11-30T17:04:28.606Z",
   "extensions": [
     {
       "id": "archive-pack",
@@ -487,6 +487,47 @@
       ]
     },
     {
+      "id": "netflix.adapter",
+      "name": "Netflix Adapter",
+      "author": "WhiteCanvas Dev",
+      "description": "Netflix の作品ページから作品の情報を web-bookmark に提供するアダプター。",
+      "version": "0.1.2",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-netflix.adapter/releases/download/v0.1.2/netflix.adapter-0.1.2.wce",
+      "sha256": "73108471e6983224a73b500e83ac8f05b42ddead9044efadfa3b0afd39685f1c",
+      "size": 11647,
+      "minAppVersion": "0.1.0",
+      "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-netflix.adapter",
+      "repo": "WhiteCanvas-dev/WhiteCanvas-ext-netflix.adapter",
+      "type": "extension",
+      "category": "extras",
+      "source": "official",
+      "contentSha256": "024c11b35107d20acfe72e737494fd4c1c6ac4cff7079688266bbef4daaaea99",
+      "dependsOn": [
+        "web-bookmark"
+      ],
+      "permissions": [
+        "media:read",
+        "media:write",
+        "metadata:write",
+        "search:write",
+        "net:fetch:*.netflix.com"
+      ],
+      "icon": "<svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"4\" fill=\"#000\"/><path d=\"M8 4h3l2 8V4h3v16h-3l-2-8v8H8z\" fill=\"#E50914\"/></svg>",
+      "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-netflix.adapter/main/README.md",
+      "readmeLocales": [
+        "ja"
+      ],
+      "versions": [
+        {
+          "version": "0.1.2",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-netflix.adapter/releases/download/v0.1.2/netflix.adapter-0.1.2.wce",
+          "sha256": "73108471e6983224a73b500e83ac8f05b42ddead9044efadfa3b0afd39685f1c",
+          "size": 11647,
+          "minAppVersion": "0.1.0"
+        }
+      ]
+    },
+    {
       "id": "niconico.adapter",
       "name": "ニコニコ Adapter",
       "author": "WhiteCanvas Dev",
@@ -587,6 +628,49 @@
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-openai.provider/releases/download/v0.1.4/openai.provider-0.1.4.wce",
           "sha256": "dc6ef22170cc735947b5d0587751f21e59374e065ca91b711199afc2624a3c7b",
           "size": 9231,
+          "minAppVersion": "0.1.0"
+        }
+      ]
+    },
+    {
+      "id": "primevideo.adapter",
+      "name": "Prime Video Adapter",
+      "author": "WhiteCanvas Dev",
+      "description": "Prime Video の作品ページから作品の情報を web-bookmark に提供するアダプター。",
+      "version": "0.1.2",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-primevideo.adapter/releases/download/v0.1.2/primevideo.adapter-0.1.2.wce",
+      "sha256": "216f0cadfce962e9b64c057a623e298f953c7c848a9669e1c0e51e959803a3fb",
+      "size": 14827,
+      "minAppVersion": "0.1.0",
+      "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-primevideo.adapter",
+      "repo": "WhiteCanvas-dev/WhiteCanvas-ext-primevideo.adapter",
+      "type": "extension",
+      "category": "extras",
+      "source": "official",
+      "contentSha256": "de81ea4e0f2d88c1688348f55bd71f420fa1b464605580ec03506ef6e5226f7e",
+      "dependsOn": [
+        "web-bookmark"
+      ],
+      "permissions": [
+        "media:read",
+        "media:write",
+        "metadata:write",
+        "search:write",
+        "net:fetch:*.primevideo.com",
+        "net:fetch:*.amazon.co.jp",
+        "net:fetch:*.amazon.com"
+      ],
+      "icon": "<svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"4\" fill=\"#00A8E1\"/><path d=\"M9.5 7.5v9l7-4.5z\" fill=\"#fff\"/></svg>",
+      "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-primevideo.adapter/main/README.md",
+      "readmeLocales": [
+        "ja"
+      ],
+      "versions": [
+        {
+          "version": "0.1.2",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-primevideo.adapter/releases/download/v0.1.2/primevideo.adapter-0.1.2.wce",
+          "sha256": "216f0cadfce962e9b64c057a623e298f953c7c848a9669e1c0e51e959803a3fb",
+          "size": 14827,
           "minAppVersion": "0.1.0"
         }
       ]
