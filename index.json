@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T01:07:55.146Z",
+  "updated_at": "2026-12-01T01:57:14.535Z",
   "extensions": [
     {
       "id": "archive-pack",
@@ -47,14 +47,14 @@
       "name": "Web ブックマークパック",
       "author": "WhiteCanvas Dev",
       "description": "YouTube・ニコニコ動画・Vimeo・Netflix・Prime Video の作品の情報を Web ブックマークに付ける Adapter をまとめて入れます。",
-      "version": "1.0.0",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/web-bookmark-pack/web-bookmark-pack-1.0.0.wce",
+      "version": "1.0.1",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/web-bookmark-pack/web-bookmark-pack-1.0.1.wce",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/tree/main/extras/web-bookmark-pack#readme",
       "type": "bundle",
       "category": "extras",
-      "sha256": "ffeb3fc5ce8d10a05121cfda187eeb4e94414f8618f14a4877a79ddc46fa8ffa",
-      "size": 54556,
-      "contentSha256": "819a66e2e902f04da40ea109e55b1fee15c9145bfcffe8eedb725d4a3ad0a4c6",
+      "sha256": "2dcdb1e997a6f0e0aed8a0cf5cf77f0b1208e5723aadeabddeb5c8072b532548",
+      "size": 58933,
+      "contentSha256": "c8e5d5beb73991a797c84e1bb549d4760ef8ce3c5a2e3c76e15412a8a6fa9eb3",
       "minAppVersion": "0.1.0",
       "contains": [
         {
@@ -67,7 +67,7 @@
         },
         {
           "id": "vimeo.adapter",
-          "version": "1.1.6"
+          "version": "1.2.0"
         },
         {
           "id": "netflix.adapter",
@@ -84,6 +84,13 @@
         "ja"
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/web-bookmark-pack/web-bookmark-pack-1.0.1.wce",
+          "sha256": "2dcdb1e997a6f0e0aed8a0cf5cf77f0b1208e5723aadeabddeb5c8072b532548",
+          "size": 58933,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "1.0.0",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/web-bookmark-pack/web-bookmark-pack-1.0.0.wce",
