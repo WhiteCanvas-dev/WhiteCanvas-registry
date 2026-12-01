@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T08:12:16.743Z",
+  "updated_at": "2026-12-01T14:19:35.074Z",
   "extensions": [
     {
       "id": "archive-pack",
@@ -256,17 +256,17 @@
       "name": "AI Tagger",
       "author": "WhiteCanvas Dev",
       "description": "画像に Danbooru 形式のタグを AI で提案・付与する。推定エンジンは tagger:* を公開するプロバイダー Extension（wd.tagger 等）に委ね、しきい値・除外・置換・親タグへの振り分けなどの整形と候補ダイアログを担当する。",
-      "version": "0.2.3",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/releases/download/v0.2.3/ai-tagger-0.2.3.wce",
-      "sha256": "29f594375bda8a67f09124491d4c9fc74752639b48269b1ef8ddbad4e83b3748",
-      "size": 159303,
+      "version": "0.2.4",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/releases/download/v0.2.4/ai-tagger-0.2.4.wce",
+      "sha256": "8bcba51dc9209e6c27846816fc927d1392ee9e203c61a6e89a7736216c09396c",
+      "size": 159726,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger",
       "type": "extension",
       "category": "bundled",
       "source": "official",
-      "contentSha256": "424277b4063d76ace717db6cda9cb92e70455164a82721e1e031eeea0a2854b6",
+      "contentSha256": "d42b5a596711fbfb9633f8446f84d2ee8afbe82e0eafa1fa9a009a1f0b41117a",
       "permissions": [
         "ext:call",
         "media:read",
@@ -281,6 +281,13 @@
       ],
       "versions": [
         {
+          "version": "0.2.4",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/releases/download/v0.2.4/ai-tagger-0.2.4.wce",
+          "sha256": "8bcba51dc9209e6c27846816fc927d1392ee9e203c61a6e89a7736216c09396c",
+          "size": 159726,
+          "minAppVersion": "0.1.0"
+        },
+        {
           "version": "0.2.3",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/releases/download/v0.2.3/ai-tagger-0.2.3.wce",
           "sha256": "29f594375bda8a67f09124491d4c9fc74752639b48269b1ef8ddbad4e83b3748",
@@ -292,13 +299,6 @@
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/releases/download/v0.2.2/ai-tagger-0.2.2.wce",
           "sha256": "f73fe2b72e4eedf0084edb841011075ac210038b815345cbcd193e272f7ddfd3",
           "size": 159052,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.2.1",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/releases/download/v0.2.1/ai-tagger-0.2.1.wce",
-          "sha256": "978342d32c97883fed0753bafce9d0bfda79d9f28f0a99ee039a1a426b7632c6",
-          "size": 156377,
           "minAppVersion": "0.1.0"
         }
       ]
