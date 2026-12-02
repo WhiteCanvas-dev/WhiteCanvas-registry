@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T13:38:09.569Z",
+  "updated_at": "2026-12-02T14:26:23.832Z",
   "extensions": [
     {
       "id": "archive-pack",
@@ -113,21 +113,21 @@
       "name": "AI Chat",
       "author": "WhiteCanvas Dev",
       "description": "左パネルのチャットから自然言語でライブラリを検索・タグ付け・評価する。AI への接続はプロバイダー Extension（claude.provider / openai.provider 等）に委ね、ツールはコアの MCP ツール層を使う。",
-      "version": "0.1.6",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/releases/download/v0.1.6/ai-chat-0.1.6.wce",
-      "sha256": "399ff02f6208768af885c691284c199d9db89a95e79deb4efe4a427d43208622",
-      "size": 271682,
+      "version": "0.1.7",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/releases/download/v0.1.7/ai-chat-0.1.7.wce",
+      "sha256": "ec7348dd1c41311ef2c1b32533857a86eabde6055b134b8e8179c8e00e55eb06",
+      "size": 271948,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-ai-chat",
       "type": "extension",
       "category": "bundled",
       "source": "official",
-      "contentSha256": "e41884b2b7e451d498fe333f085f30b922a6670912412398adab29d15d6b2296",
+      "contentSha256": "1c3518b7354a3fd5b88a68486308f2ae846941fa0aa7abc2a64abb7c6a11794e",
       "permissions": [
         "ext:call",
         "mcp:call",
-        "search:query"
+        "tabs:open"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5v-7z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M12 7.5l1 2.3 2.3 1-2.3 1-1 2.3-1-2.3-2.3-1 2.3-1z\" fill=\"currentColor\" opacity=\"0.8\"/></svg>",
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/main/README.md",
@@ -135,6 +135,13 @@
         "ja"
       ],
       "versions": [
+        {
+          "version": "0.1.7",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/releases/download/v0.1.7/ai-chat-0.1.7.wce",
+          "sha256": "ec7348dd1c41311ef2c1b32533857a86eabde6055b134b8e8179c8e00e55eb06",
+          "size": 271948,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.1.6",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/releases/download/v0.1.6/ai-chat-0.1.6.wce",
@@ -147,13 +154,6 @@
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/releases/download/v0.1.5/ai-chat-0.1.5.wce",
           "sha256": "070e2172f22c7a9b2b18415a5d7b784813be3560482ed204ba8dc70d16e811c1",
           "size": 271474,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.1.4",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/releases/download/v0.1.4/ai-chat-0.1.4.wce",
-          "sha256": "53453d979df614dea4b88c031b8b98fa3b0c2f89d3ff6fcd83434cc44dad5c9a",
-          "size": 270859,
           "minAppVersion": "0.1.0"
         }
       ]
@@ -1280,17 +1280,17 @@
       "name": "YouTube Adapter",
       "author": "WhiteCanvas Dev",
       "description": "YouTube URL の動画情報を web-bookmark に提供するアダプター。",
-      "version": "2.4.7",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.7/youtube.adapter-2.4.7.wce",
-      "sha256": "6ea65669a82e64566ea1bbc2706b5dbc1d05681938e1e101a59c9122f979a9f7",
-      "size": 10936,
+      "version": "2.4.8",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.8/youtube.adapter-2.4.8.wce",
+      "sha256": "3c2d596931207ecd87ee20d198c3121c5e56a9f4795850a1b3edb6c578bc4e94",
+      "size": 11496,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter",
       "type": "extension",
       "category": "bundled",
       "source": "official",
-      "contentSha256": "7c39275c394b54f3d5e6e387b84aa5f7feb1b2812f1cdabc2f01ec3cc4d6d2b4",
+      "contentSha256": "7a12be3d09538c216674fa3ec92506a0f867adde39ddeae9c89d33c13a8ed1b3",
       "dependsOn": [
         "web-bookmark"
       ],
@@ -1308,6 +1308,13 @@
       ],
       "versions": [
         {
+          "version": "2.4.8",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.8/youtube.adapter-2.4.8.wce",
+          "sha256": "3c2d596931207ecd87ee20d198c3121c5e56a9f4795850a1b3edb6c578bc4e94",
+          "size": 11496,
+          "minAppVersion": "0.1.0"
+        },
+        {
           "version": "2.4.7",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.7/youtube.adapter-2.4.7.wce",
           "sha256": "6ea65669a82e64566ea1bbc2706b5dbc1d05681938e1e101a59c9122f979a9f7",
@@ -1319,13 +1326,6 @@
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.6/youtube.adapter-2.4.6.wce",
           "sha256": "986f9f1385d11dd82aa1b65aa9108d364d93220c7417d0d5ad33843ce3f2fc7f",
           "size": 10784,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "2.4.5",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.5/youtube.adapter-2.4.5.wce",
-          "sha256": "f542166ba78f87a2589d238cea76aecfa7c28abeec274007de8da058e4d63b6d",
-          "size": 8815,
           "minAppVersion": "0.1.0"
         }
       ]
