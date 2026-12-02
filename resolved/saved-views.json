@@ -3,17 +3,17 @@
   "name": "Saved Views",
   "author": "WhiteCanvas Dev",
   "description": "今のタブの状態（検索・絞り込み・並び替え・表示・スキン）を名前を付けて保存し、サイドパネルの一覧からいつでも新しいタブで開き直せます。ドラッグで並び替えとフォルダ分けができます。",
-  "version": "0.1.0",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-saved-views/releases/download/v0.1.0/saved-views-0.1.0.wce",
-  "sha256": "962ca0f1e802e3f4a632743ec0aebb858cb7ee71dd2b23a9f29b01f09c8e2937",
-  "size": 22319,
+  "version": "0.1.1",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-saved-views/releases/download/v0.1.1/saved-views-0.1.1.wce",
+  "sha256": "88f2bea87d456bad65a08ca3e1a2cddd4f3b04de27d18ae4072e2789b8c5b54d",
+  "size": 170426,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-saved-views",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-saved-views",
   "type": "extension",
   "category": "bundled",
   "source": "official",
-  "contentSha256": "486f9dc97c2e771d19cec91804cffd9d2f39b7c02d143d0e5d873db305ec2be2",
+  "contentSha256": "4cc75b124ec71891d985784d1f58d9dbb2f6950b24919ea2e96a443c1c26a7c1",
   "permissions": [
     "tabs:read",
     "tabs:open"
@@ -24,6 +24,13 @@
     "ja"
   ],
   "versions": [
+    {
+      "version": "0.1.1",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-saved-views/releases/download/v0.1.1/saved-views-0.1.1.wce",
+      "sha256": "88f2bea87d456bad65a08ca3e1a2cddd4f3b04de27d18ae4072e2789b8c5b54d",
+      "size": 170426,
+      "minAppVersion": "0.1.0"
+    },
     {
       "version": "0.1.0",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-saved-views/releases/download/v0.1.0/saved-views-0.1.0.wce",
