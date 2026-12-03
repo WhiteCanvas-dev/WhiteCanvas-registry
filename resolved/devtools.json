@@ -3,17 +3,17 @@
   "name": "WhiteCanvas DevTools",
   "author": "WhiteCanvas Dev",
   "description": "Extension・スキンを作る人向けの開発ツール。DB ブラウザ・Hook ログ・コンソール・Dev Installer などを別ウィンドウで開く。",
-  "version": "0.6.0",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/releases/download/v0.6.0/devtools-0.6.0.wce",
-  "sha256": "76d32a0b433badb0de75f838ad763c5ce34b8fa9a4b4406542b721632686dd08",
-  "size": 4797,
+  "version": "0.6.4",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/releases/download/v0.6.4/devtools-0.6.4.wce",
+  "sha256": "7bf547587217ebea1af6e6d37a4729cf1fbb4f6e426f8f284897b0b330db212a",
+  "size": 9070,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-devtools",
   "type": "extension",
   "category": "extras",
   "source": "official",
-  "contentSha256": "e599849413769b55b3989cd935efd988d38cf12d092c9f220d99cb54081a9ef5",
+  "contentSha256": "3d074d09f1093bfec9817b724997217ebcb409d0882e951e3cf2d1cb657d85da",
   "permissions": [
     "media:read"
   ],
@@ -24,10 +24,24 @@
   ],
   "versions": [
     {
-      "version": "0.6.0",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/releases/download/v0.6.0/devtools-0.6.0.wce",
-      "sha256": "76d32a0b433badb0de75f838ad763c5ce34b8fa9a4b4406542b721632686dd08",
-      "size": 4797,
+      "version": "0.6.4",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/releases/download/v0.6.4/devtools-0.6.4.wce",
+      "sha256": "7bf547587217ebea1af6e6d37a4729cf1fbb4f6e426f8f284897b0b330db212a",
+      "size": 9070,
+      "minAppVersion": "0.1.0"
+    },
+    {
+      "version": "0.6.3",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/releases/download/v0.6.3/devtools-0.6.3.wce",
+      "sha256": "b73a969237b2d30f712e1a9cb05abfd7b0725235a4d4f05a9a8d561ab37b1334",
+      "size": 8437,
+      "minAppVersion": "0.1.0"
+    },
+    {
+      "version": "0.6.2",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/releases/download/v0.6.2/devtools-0.6.2.wce",
+      "sha256": "6352a653598a12a9f6117ed76e4cd5a1085073d7464926fc9d2735bd273bacc4",
+      "size": 6842,
       "minAppVersion": "0.1.0"
     }
   ]
