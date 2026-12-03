@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T14:26:23.832Z",
+  "updated_at": "2026-12-03T05:52:49.762Z",
   "extensions": [
     {
       "id": "archive-pack",
@@ -78,11 +78,6 @@
           "version": "0.1.2"
         }
       ],
-      "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M9 8h6M9 11h4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
-      "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-extensions/main/extras/web-bookmark-pack/README.md",
-      "readmeLocales": [
-        "ja"
-      ],
       "versions": [
         {
           "version": "1.0.2",
@@ -105,6 +100,11 @@
           "size": 54556,
           "minAppVersion": "0.1.0"
         }
+      ],
+      "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M9 8h6M9 11h4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
+      "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-extensions/main/extras/web-bookmark-pack/README.md",
+      "readmeLocales": [
+        "ja"
       ],
       "source": "official"
     },
