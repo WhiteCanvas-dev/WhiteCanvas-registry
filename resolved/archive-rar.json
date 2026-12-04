@@ -3,17 +3,17 @@
   "name": "RAR/CBR アーカイブハンドラ",
   "author": "WhiteCanvas Dev",
   "description": "RAR・CBR 書庫をバーチャル展開して内部の画像・動画ファイルをライブラリに登録します。Native Runtime で動作し、公式 UnRAR（フリーウェア）をサイドカーとして同梱しています。",
-  "version": "0.1.12",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.12/archive-rar-0.1.12.wce",
-  "sha256": "1e3c9374e2a69054e1c0ba140bd6ac62fb9a6b53c26bfbc57fe22e72bd84e5b9",
-  "size": 475342,
+  "version": "0.1.13",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.13/archive-rar-0.1.13.wce",
+  "sha256": "2e71df73b7cee2268f37ca1ca2a07aa840113fcedad3503dfea6c18ba014b022",
+  "size": 475310,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-archive-rar",
   "type": "extension",
   "category": "extras",
   "source": "official",
-  "contentSha256": "fa6eaab45a8ce686f4a76adab743e29f768e5d69958d6e940ca09e8266cf7d92",
+  "contentSha256": "fa9da352f3922bd95aa668fd683a396dcc008a8dc4c824f1c644272a1d195d58",
   "runtime": "native",
   "platforms": [
     "windows"
@@ -30,6 +30,13 @@
   ],
   "versions": [
     {
+      "version": "0.1.13",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.13/archive-rar-0.1.13.wce",
+      "sha256": "2e71df73b7cee2268f37ca1ca2a07aa840113fcedad3503dfea6c18ba014b022",
+      "size": 475310,
+      "minAppVersion": "0.1.0"
+    },
+    {
       "version": "0.1.12",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.12/archive-rar-0.1.12.wce",
       "sha256": "1e3c9374e2a69054e1c0ba140bd6ac62fb9a6b53c26bfbc57fe22e72bd84e5b9",
@@ -41,13 +48,6 @@
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.11/archive-rar-0.1.11.wce",
       "sha256": "0da453321cf67599f3cf79162dbcf91813230ac42dab6b2954e50212af43c7cd",
       "size": 475248,
-      "minAppVersion": "0.1.0"
-    },
-    {
-      "version": "0.1.10",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/releases/download/v0.1.10/archive-rar-0.1.10.wce",
-      "sha256": "281e86ab3e372f90eea9f7b547f8531005214003035980f7be1d6f845c769ade",
-      "size": 473951,
       "minAppVersion": "0.1.0"
     }
   ]

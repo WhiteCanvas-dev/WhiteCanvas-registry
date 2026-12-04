@@ -3,17 +3,17 @@
   "name": "Quick Flag",
   "author": "WhiteCanvas Dev",
   "description": "rating（星評価）とは独立に、ワンボタンで positive / negative を付けられるクイック評価機能。ラベル・アイコンはカスタマイズ可能。",
-  "version": "1.6.4",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag/releases/download/v1.6.4/quick-flag-1.6.4.wce",
-  "sha256": "426a083ffadb8363d48c64b9f1da3fd076d18d4018ec487ddcdbdf9dd8c95790",
-  "size": 7353,
+  "version": "1.6.5",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag/releases/download/v1.6.5/quick-flag-1.6.5.wce",
+  "sha256": "0b98bf482e09a0ca1e4f4f37d010bc2862a2b9359d85aa17d295398c3b9bb5d5",
+  "size": 47287,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-quick-flag",
   "type": "extension",
   "category": "extras",
   "source": "official",
-  "contentSha256": "6bc1412a9f88e90d26cbc4b6e337305e529dc03b3d5c138eea55ae4bc1e0adca",
+  "contentSha256": "26fec8ecaaeda7a3b6f7d31a1e61c7896c919e56a9a3ad190d81ab602f4799b1",
   "permissions": [
     "metadata:write"
   ],
@@ -23,6 +23,13 @@
     "ja"
   ],
   "versions": [
+    {
+      "version": "1.6.5",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag/releases/download/v1.6.5/quick-flag-1.6.5.wce",
+      "sha256": "0b98bf482e09a0ca1e4f4f37d010bc2862a2b9359d85aa17d295398c3b9bb5d5",
+      "size": 47287,
+      "minAppVersion": "0.1.0"
+    },
     {
       "version": "1.6.4",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag/releases/download/v1.6.4/quick-flag-1.6.4.wce",
@@ -35,13 +42,6 @@
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag/releases/download/v1.6.3/quick-flag-1.6.3.wce",
       "sha256": "0c6bb8825ddf234866f5481b1be8f22881ab3071bd4d6f6f3525dd1b1c85881c",
       "size": 7149,
-      "minAppVersion": "0.1.0"
-    },
-    {
-      "version": "1.6.2",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag/releases/download/v1.6.2/quick-flag-1.6.2.wce",
-      "sha256": "4cb31bd0d270dfd896eab5bb33abcb13c815f1308262bca0dc8aa4a9ba24e377",
-      "size": 6206,
       "minAppVersion": "0.1.0"
     }
   ]
