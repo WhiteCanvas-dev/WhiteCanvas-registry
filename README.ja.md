@@ -190,6 +190,7 @@ https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-registry/main/inde
 | `repo` | 文字列 | 登録されたリポジトリ（`owner/name`）。登録されたリポジトリから取り込んだものだけ |
 | `icon` | 文字列 | アイコン。SVG の文字列（96 KB まで）。画面に出す前に無害化してください |
 | `readmeLocales` | 配列 | `README.<言語>.md` がある言語（例: `["ja"]`）。`readme` と同じフォルダにあります。表示言語に合うものがあればそれを、無ければ `readme` を出します |
+| `i18n` | オブジェクト | 言語ごとの名前と説明。キーは言語のコード（例: `{ "en": { "name": "…", "description": "…" } }`）。manifest の `nameKey` / `descriptionKey` と `locales` のファイルから取ります。表示言語に合うものがあればそれを、無ければ `name` / `description` を出します |
 | `readme` | 文字列 | 標準の README（`README.md`。何語で書くかは作者が決めます）の URL。中の画像は、この URL と同じフォルダからの相対パスで読みます。画面に出す前に無害化してください |
 
 ### `versions` の 1 件

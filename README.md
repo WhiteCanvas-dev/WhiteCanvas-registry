@@ -190,6 +190,7 @@ https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-registry/main/inde
 | `repo` | string | The registered repository (`owner/name`). Only for entries picked up from a registered repository |
 | `icon` | string | The icon, as an SVG string (up to 96 KB). Sanitize it before showing it |
 | `readmeLocales` | array | Languages that have a `README.<language>.md` (for example `["ja"]`), in the same folder as `readme`. Show the one that matches the display language, or `readme` if none does |
+| `i18n` | object | The name and description per language, keyed by language code (for example `{ "en": { "name": "…", "description": "…" } }`). Taken from the manifest's `nameKey` / `descriptionKey` and its `locales` files. Show the one that matches the display language, or `name` / `description` if none does |
 | `readme` | string | URL of the main README (`README.md`; the author chooses its language). Images in it are read by paths relative to this URL. Sanitize it before showing it |
 
 ### One item in `versions`
