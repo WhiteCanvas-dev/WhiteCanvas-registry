@@ -141,6 +141,29 @@ function resolveIcon(files, icon) {
 const PACK_TYPES = ['bundle', 'meta-pack']
 
 /** 一覧に載せる種類。Pack は種類をそのまま載せる */
+/**
+ * manifest の nameKey / descriptionKey の訳を言語ごとに集める（T339）。一覧の `i18n` に載せ、アプリが表示言語のものを出す。
+ * read は locales に書いたパス → ファイルの中身（無ければ null）。訳が 1 つも無ければ空のオブジェクト。
+ * 同じ決まりが本体（WhiteCanvas）の scripts/publish-extensions.mjs と回帰の registry-mock.mjs にある（直すときは 3 つとも）
+ */
+function entryI18n(m, read) {
+  const out = {}
+  if (!m.locales || typeof m.locales !== 'object') return out
+  for (const [lang, file] of Object.entries(m.locales).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))) {
+    if (!/^[A-Za-z]{2,3}(-[A-Za-z]{2,8})?$/.test(lang) || typeof file !== 'string') continue
+    let dict = null
+    try { dict = JSON.parse(read(file) ?? 'null') } catch { continue }
+    if (!dict || typeof dict !== 'object') continue
+    const text = {}
+    const name = typeof m.nameKey === 'string' ? dict[m.nameKey] : undefined
+    const description = typeof m.descriptionKey === 'string' ? dict[m.descriptionKey] : undefined
+    if (typeof name === 'string' && name.trim() !== '') text.name = name
+    if (typeof description === 'string' && description.trim() !== '') text.description = description
+    if (Object.keys(text).length > 0) out[lang] = text
+  }
+  return out
+}
+
 function entryType(manifest) {
   if (manifest.type === 'skin') return 'skin'
   return PACK_TYPES.includes(manifest.type) ? manifest.type : 'extension'
@@ -274,6 +297,8 @@ export async function resolveSource(src, previous, def = readJson(src.path)) {
   if (entry.type === 'extension') entry.permissions = Array.isArray(m.permissions) ? m.permissions.filter((p) => typeof p === 'string') : []
   const icon = resolveIcon(latest.files, m.icon)
   if (icon) entry.icon = icon
+  const i18n = entryI18n(m, (file) => latest.files[file.replaceAll('\\', '/')]?.toString('utf8') ?? null)
+  if (Object.keys(i18n).length > 0) entry.i18n = i18n
   if (rootFiles.includes('README.md')) {
     entry.readme = `${rawBase}/README.md`
     if (locales.length > 0) entry.readmeLocales = locales
