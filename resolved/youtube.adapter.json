@@ -25,6 +25,14 @@
     "search:write"
   ],
   "icon": "<svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"4\" fill=\"#FF0000\"/><path d=\"M9.5 7.5v9l7-4.5z\" fill=\"#fff\"/></svg>",
+  "i18n": {
+    "en": {
+      "description": "An adapter that provides video information for YouTube URLs to web-bookmark."
+    },
+    "ja": {
+      "description": "YouTube URL の動画情報を web-bookmark に提供するアダプター。"
+    }
+  },
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/main/README.md",
   "readmeLocales": [
     "ja"

@@ -20,6 +20,14 @@
     "metadata:write"
   ],
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 9l3-5h12l3 5-9 11L3 9z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M3 9h18M8 4l1.5 5M16 4l-1.5 5M12 4v5\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>",
+  "i18n": {
+    "en": {
+      "description": "Extracts Stable Diffusion / Automatic1111 PNG metadata (prompt, model, and generation parameters) and adds it to full-text search."
+    },
+    "ja": {
+      "description": "Stable Diffusion / Automatic1111 形式の PNG メタデータ（プロンプト・モデル・生成パラメータ）を抽出し、FTS5 検索に登録します。"
+    }
+  },
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/main/README.md",
   "readmeLocales": [
     "ja"

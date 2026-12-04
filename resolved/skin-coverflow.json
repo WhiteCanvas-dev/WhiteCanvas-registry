@@ -15,6 +15,14 @@
   "source": "official",
   "contentSha256": "c173ece45efdceb9b4e3f5208ea9aa88a91f171a47d84c75f73d70cd848d5738",
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"3\" fill=\"#05060a\"/><path d=\"M2.5 8 7 9.5v5L2.5 16z\" fill=\"#3b4a7a\"/><path d=\"M21.5 8 17 9.5v5l4.5 1.5z\" fill=\"#3b4a7a\"/><rect x=\"8\" y=\"6\" width=\"8\" height=\"10\" rx=\"1\" fill=\"#7aa2ff\"/><rect x=\"8\" y=\"17\" width=\"8\" height=\"2\" rx=\"1\" fill=\"#7aa2ff\" opacity=\".3\"/></svg>",
+  "i18n": {
+    "en": {
+      "description": "A skin that shows the selected item large in the center with the items on either side tilted back in 3D, so you can flow sideways and pick."
+    },
+    "ja": {
+      "description": "選んだアイテムを中央に大きく、左右を 3D で奥へ傾けて並べ、横に流して選ぶスキン"
+    }
+  },
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/main/README.md",
   "readmeLocales": [
     "ja"

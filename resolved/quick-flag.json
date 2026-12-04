@@ -18,6 +18,14 @@
     "metadata:write"
   ],
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M5 3v18\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M5 4h13l-3 4 3 4H5\" fill=\"currentColor\" opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>",
+  "i18n": {
+    "en": {
+      "description": "Quick ratings: mark items positive or negative with one button, separately from the star rating. Labels and icons can be customized."
+    },
+    "ja": {
+      "description": "rating（星評価）とは独立に、ワンボタンで positive / negative を付けられるクイック評価機能。ラベル・アイコンはカスタマイズ可能。"
+    }
+  },
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag/main/README.md",
   "readmeLocales": [
     "ja"

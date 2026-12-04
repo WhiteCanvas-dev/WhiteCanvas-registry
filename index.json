@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T15:26:07.717Z",
+  "updated_at": "2026-12-04T16:57:32.116Z",
   "extensions": [
     {
       "id": "archive-pack",
@@ -137,6 +137,14 @@
         "tabs:open"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5v-7z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M12 7.5l1 2.3 2.3 1-2.3 1-1 2.3-1-2.3-2.3-1 2.3-1z\" fill=\"currentColor\" opacity=\"0.8\"/></svg>",
+      "i18n": {
+        "en": {
+          "description": "Search, tag, and rate your library in natural language from a chat in the left panel. Connecting to an AI is left to provider extensions (claude.provider, openai.provider, and others), and the tools are the core's MCP tools."
+        },
+        "ja": {
+          "description": "左パネルのチャットから自然言語でライブラリを検索・タグ付け・評価する。AI への接続はプロバイダー Extension（claude.provider / openai.provider 等）に委ね、ツールはコアの MCP ツール層を使う。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/main/README.md",
       "readmeLocales": [
         "ja"
@@ -187,6 +195,14 @@
         "metadata:write"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 9l3-5h12l3 5-9 11L3 9z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M3 9h18M8 4l1.5 5M16 4l-1.5 5M12 4v5\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>",
+      "i18n": {
+        "en": {
+          "description": "Extracts Stable Diffusion / Automatic1111 PNG metadata (prompt, model, and generation parameters) and adds it to full-text search."
+        },
+        "ja": {
+          "description": "Stable Diffusion / Automatic1111 形式の PNG メタデータ（プロンプト・モデル・生成パラメータ）を抽出し、FTS5 検索に登録します。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/main/README.md",
       "readmeLocales": [
         "ja"
@@ -237,6 +253,14 @@
         "metadata:write"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"5\" cy=\"7\" r=\"2.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><circle cx=\"5\" cy=\"17\" r=\"2.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><rect x=\"11\" y=\"9.5\" width=\"8\" height=\"5\" rx=\"1.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M7.5 8L11 11M7.5 16L11 13\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>",
+      "i18n": {
+        "en": {
+          "description": "Extracts ComfyUI PNG metadata (the prompt, model, and generation parameters of KSampler nodes) and adds it to full-text search."
+        },
+        "ja": {
+          "description": "ComfyUI 形式の PNG メタデータ（KSampler ノードのプロンプト・モデル・生成パラメータ）を抽出し、FTS5 検索に登録します。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-comfyui/main/README.md",
       "readmeLocales": [
         "ja"
@@ -289,6 +313,14 @@
         "search:write"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4h5.9a1.5 1.5 0 0 1 1.06.44l7.1 7.1a1.5 1.5 0 0 1 0 2.12l-5.9 5.9a1.5 1.5 0 0 1-2.12 0l-7.1-7.1A1.5 1.5 0 0 1 4 11.4V5.5z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1.3\" fill=\"currentColor\"/><path d=\"M15.5 3.5l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6z\" fill=\"currentColor\" opacity=\"0.8\"/></svg>",
+      "i18n": {
+        "en": {
+          "description": "Suggests Danbooru-style tags for images with AI and adds them. The inference is left to provider extensions that offer tagger:* (such as wd.tagger); this extension handles thresholds, exclusions, replacements, sorting tags under parent tags, and the suggestion dialog."
+        },
+        "ja": {
+          "description": "画像に Danbooru 形式のタグを AI で提案・付与する。推定エンジンは tagger:* を公開するプロバイダー Extension（wd.tagger 等）に委ね、しきい値・除外・置換・親タグへの振り分けなどの整形と候補ダイアログを担当する。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/main/README.md",
       "readmeLocales": [
         "ja"
@@ -343,6 +375,16 @@
         "fs:cache"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 8v13H3V8\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"1\" y=\"3\" width=\"22\" height=\"5\" rx=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M10 13h4M12 11v6\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
+      "i18n": {
+        "en": {
+          "name": "7Z/CB7 Archive Handler",
+          "description": "Expands 7Z and CB7 archives virtually and adds the images and videos inside to the library. Runs on the Native Runtime."
+        },
+        "ja": {
+          "name": "7Z/CB7 アーカイブハンドラ",
+          "description": "7Z・CB7 書庫をバーチャル展開して内部の画像・動画ファイルをライブラリに登録します。Native Runtime で動作します。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-7z/main/README.md",
       "readmeLocales": [
         "ja"
@@ -397,6 +439,16 @@
         "fs:cache"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 8v13H3V8\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"1\" y=\"3\" width=\"22\" height=\"5\" rx=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M10 13h4M12 11v6\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
+      "i18n": {
+        "en": {
+          "name": "RAR/CBR Archive Handler",
+          "description": "Expands RAR and CBR archives virtually and adds the images and videos inside to the library. Runs on the Native Runtime and includes the official UnRAR (freeware) as a sidecar."
+        },
+        "ja": {
+          "name": "RAR/CBR アーカイブハンドラ",
+          "description": "RAR・CBR 書庫をバーチャル展開して内部の画像・動画ファイルをライブラリに登録します。Native Runtime で動作し、公式 UnRAR（フリーウェア）をサイドカーとして同梱しています。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-archive-rar/main/README.md",
       "readmeLocales": [
         "ja"
@@ -448,6 +500,14 @@
         "net:fetch"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 3l2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>",
+      "i18n": {
+        "en": {
+          "description": "Provides the Anthropic Messages API (Claude) to ai-chat. Supports streaming, tool calls, and image input."
+        },
+        "ja": {
+          "description": "Anthropic Messages API（Claude）を ai-chat のプロバイダーとして提供する。ストリーミング・ツール呼び出し・画像入力に対応。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/main/README.md",
       "readmeLocales": [
         "ja"
@@ -496,6 +556,14 @@
         "media:read"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\" fill=\"#0D1117\" stroke=\"#22C55E\" stroke-width=\"1.5\"/><path d=\"M9 9L6 12l3 3M15 9l3 3-3 3\" stroke=\"#22C55E\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M13 8l-2 8\" stroke=\"#22C55E\" stroke-width=\"1.4\" stroke-linecap=\"round\"/></svg>",
+      "i18n": {
+        "en": {
+          "description": "Developer tools for extension and skin authors. Opens a DB browser, hook log, console, Dev Installer, and more in a separate window."
+        },
+        "ja": {
+          "description": "Extension・スキンを作る人向けの開発ツール。DB ブラウザ・Hook ログ・コンソール・Dev Installer などを別ウィンドウで開く。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/main/README.md",
       "readmeLocales": [
         "ja"
@@ -545,6 +613,14 @@
         "media:delete"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"6\" width=\"11\" height=\"14\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M8 6V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M6.5 13l2 2 3.5-4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "i18n": {
+        "en": {
+          "description": "Finds files with identical contents (by hash; file names are ignored) among the files you manage, and lists each set on one row in its own tab. Choose which to keep, then move the rest to the trash or delete them permanently."
+        },
+        "ja": {
+          "description": "管理しているファイルから内容が同じもの（ハッシュ一致。ファイル名は見ない）を探し、専用タブに 1 組 = 横 1 行で並べます。残すものを選んで、他をゴミ箱へ移すか完全に削除できます。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/main/README.md",
       "readmeLocales": [
         "ja"
@@ -600,6 +676,14 @@
         "net:fetch:*.netflix.com"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"4\" fill=\"#000\"/><path d=\"M8 4h3l2 8V4h3v16h-3l-2-8v8H8z\" fill=\"#E50914\"/></svg>",
+      "i18n": {
+        "en": {
+          "description": "An adapter that provides title information from Netflix pages to web-bookmark."
+        },
+        "ja": {
+          "description": "Netflix の作品ページから作品の情報を web-bookmark に提供するアダプター。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-netflix.adapter/main/README.md",
       "readmeLocales": [
         "ja"
@@ -647,6 +731,16 @@
         "http:get"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"12\" cy=\"12\" r=\"9\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M8.5 14c.8 1.5 2 2.5 3.5 2.5s2.7-1 3.5-2.5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"9.5\" cy=\"10.5\" r=\"1.2\" fill=\"currentColor\"/><circle cx=\"14.5\" cy=\"10.5\" r=\"1.2\" fill=\"currentColor\"/></svg>",
+      "i18n": {
+        "en": {
+          "name": "Niconico Adapter",
+          "description": "An adapter that provides video information for Niconico URLs to web-bookmark."
+        },
+        "ja": {
+          "name": "ニコニコ Adapter",
+          "description": "ニコニコ動画 URL の動画情報を web-bookmark に提供するアダプター。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-niconico.adapter/main/README.md",
       "readmeLocales": [
         "ja"
@@ -698,6 +792,14 @@
         "net:fetch"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"12\" cy=\"12\" r=\"8.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M12 7.5v9M7.5 12h9\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
+      "i18n": {
+        "en": {
+          "description": "Provides the OpenAI Chat Completions API and compatible endpoints (Gemini-compatible, DeepSeek, Groq, OpenRouter, LM Studio, ollama, and others) to ai-chat."
+        },
+        "ja": {
+          "description": "OpenAI Chat Completions API とその互換エンドポイント（Gemini 互換 / DeepSeek / Groq / OpenRouter / LM Studio / ollama 等）を ai-chat のプロバイダーとして提供する。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-openai.provider/main/README.md",
       "readmeLocales": [
         "ja"
@@ -755,6 +857,14 @@
         "net:fetch:*.amazon.com"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"4\" fill=\"#00A8E1\"/><path d=\"M9.5 7.5v9l7-4.5z\" fill=\"#fff\"/></svg>",
+      "i18n": {
+        "en": {
+          "description": "An adapter that provides title information from Prime Video pages to web-bookmark."
+        },
+        "ja": {
+          "description": "Prime Video の作品ページから作品の情報を web-bookmark に提供するアダプター。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-primevideo.adapter/main/README.md",
       "readmeLocales": [
         "ja"
@@ -796,6 +906,14 @@
         "metadata:write"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M5 3v18\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M5 4h13l-3 4 3 4H5\" fill=\"currentColor\" opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>",
+      "i18n": {
+        "en": {
+          "description": "Quick ratings: mark items positive or negative with one button, separately from the star rating. Labels and icons can be customized."
+        },
+        "ja": {
+          "description": "rating（星評価）とは独立に、ワンボタンで positive / negative を付けられるクイック評価機能。ラベル・アイコンはカスタマイズ可能。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-quick-flag/main/README.md",
       "readmeLocales": [
         "ja"
@@ -856,6 +974,16 @@
         "thumb:write"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"4\" width=\"14\" height=\"10\" rx=\"1.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M6 18h6M9 14v4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"17\" y=\"9\" width=\"5\" height=\"11\" rx=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M19.5 17.5h0\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+      "i18n": {
+        "en": {
+          "name": "Remote Viewer",
+          "description": "View your library from a browser on this PC, or on phones, tablets and other PCs on your LAN. Browse with three views (video site, bookshelf and file list), play videos, read archives like comics, and edit ratings and tags. Sign in with a QR code or a password."
+        },
+        "ja": {
+          "name": "Remote Viewer",
+          "description": "ライブラリを、同じ PC や LAN 内のスマホ・タブレット・別の PC のブラウザから見られるようにします。動画サイト風・本棚・ファイラーの 3 つの表示で探し、動画の再生・書庫を漫画のように読む・評価とタグの編集ができます。ログインは QR コードかパスワードです。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/main/README.md",
       "readmeLocales": [
         "ja"
@@ -905,6 +1033,16 @@
         "tabs:open"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M9.5 9h5M9.5 12h3\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
+      "i18n": {
+        "en": {
+          "name": "Saved Views",
+          "description": "Save the current tab's state (search, filters, sort, view, skin) under a name and reopen it in a new tab from the side panel at any time. Drag to reorder and organize into folders."
+        },
+        "ja": {
+          "name": "保存したビュー",
+          "description": "今のタブの状態（検索・絞り込み・並び替え・表示・スキン）を名前を付けて保存し、サイドパネルの一覧からいつでも新しいタブで開き直せます。ドラッグで並び替えとフォルダ分けができます。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-saved-views/main/README.md",
       "readmeLocales": [
         "ja"
@@ -953,6 +1091,14 @@
         "tabs:open-url"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"13\" rx=\"1.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M8 21h8M12 17v4\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M7 12l3-4 3 3 4-5\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "i18n": {
+        "en": {
+          "description": "Opens tools running on localhost (such as Stable Diffusion WebUI) in a tab."
+        },
+        "ja": {
+          "description": "localhost で起動しているツール（Stable Diffusion WebUI 等）をタブ内に開く"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/main/README.md",
       "readmeLocales": [
         "ja"
@@ -998,6 +1144,14 @@
       "source": "official",
       "contentSha256": "b8cbc581ff10342f86b4d01604778288bca99ac037af8374501b9f99d3e48b1a",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"3\" rx=\"0.5\" fill=\"#8d6e63\"/><rect x=\"3\" y=\"17\" width=\"18\" height=\"3\" rx=\"0.5\" fill=\"#8d6e63\"/><rect x=\"5\" y=\"8\" width=\"3\" height=\"8\" fill=\"#e53935\"/><rect x=\"9\" y=\"7.5\" width=\"3\" height=\"8.5\" fill=\"#43a047\"/><rect x=\"13\" y=\"8\" width=\"3\" height=\"8\" fill=\"#1e88e5\"/><rect x=\"17\" y=\"7.5\" width=\"2\" height=\"8.5\" fill=\"#fb8c00\"/></svg>",
+      "i18n": {
+        "en": {
+          "description": "A bookshelf-style skin for archive (manga, book) collections."
+        },
+        "ja": {
+          "description": "アーカイブ（漫画・書庫）コレクション向け本棚風スキン"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/main/README.md",
       "readmeLocales": [
         "ja"
@@ -1043,6 +1197,14 @@
       "source": "official",
       "contentSha256": "1c7bbcda6687862a5bec46d3988b627314cfe3fae9cb37ed1ae5a448024e4088",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"3\" fill=\"#0a0a0a\"/><polygon points=\"9,7 19,12 9,17\" fill=\"#e53935\"/></svg>",
+      "i18n": {
+        "en": {
+          "description": "A Netflix-style skin for video collections."
+        },
+        "ja": {
+          "description": "動画コレクション向け Netflix スタイルスキン"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/main/README.md",
       "readmeLocales": [
         "ja"
@@ -1088,6 +1250,14 @@
       "source": "official",
       "contentSha256": "c173ece45efdceb9b4e3f5208ea9aa88a91f171a47d84c75f73d70cd848d5738",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"3\" fill=\"#05060a\"/><path d=\"M2.5 8 7 9.5v5L2.5 16z\" fill=\"#3b4a7a\"/><path d=\"M21.5 8 17 9.5v5l4.5 1.5z\" fill=\"#3b4a7a\"/><rect x=\"8\" y=\"6\" width=\"8\" height=\"10\" rx=\"1\" fill=\"#7aa2ff\"/><rect x=\"8\" y=\"17\" width=\"8\" height=\"2\" rx=\"1\" fill=\"#7aa2ff\" opacity=\".3\"/></svg>",
+      "i18n": {
+        "en": {
+          "description": "A skin that shows the selected item large in the center with the items on either side tilted back in 3D, so you can flow sideways and pick."
+        },
+        "ja": {
+          "description": "選んだアイテムを中央に大きく、左右を 3D で奥へ傾けて並べ、横に流して選ぶスキン"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/main/README.md",
       "readmeLocales": [
         "ja"
@@ -1139,6 +1309,16 @@
         "media:replace"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"5\" width=\"12\" height=\"14\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M15 10l5-3v10l-5-3\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M7 12h5M10 9.5L12.5 12 10 14.5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "i18n": {
+        "en": {
+          "name": "Video Converter",
+          "description": "Finds videos that cannot be played in the app (AVI, FLV, WMV, MP4 files that are MPEG-TS inside, and so on) and converts them to H.264 + AAC MP4. The MP4 is made in the cache first; you check it on its own page and then replace the original file (the original goes to the trash; tags, ratings and the rest stay with the MP4)."
+        },
+        "ja": {
+          "name": "MP4 変換",
+          "description": "アプリの中で再生できない動画（AVI・FLV・WMV・中身が TS の mp4 など）を見つけて、H.264 + AAC の MP4 に変換します。まずキャッシュに作り、専用の画面で確かめてから元のファイルと置き換えます（元はゴミ箱へ。タグ・評価などはそのまま引き継ぎます）。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert/main/README.md",
       "readmeLocales": [
         "ja"
@@ -1194,6 +1374,14 @@
         "net:fetch:*.vimeo.com"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M8 9c2 0 3 2.5 4 5 1-2 2-5 4-5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "i18n": {
+        "en": {
+          "description": "An adapter that provides Vimeo video details (title, uploader, length, upload date, description) to web-bookmark."
+        },
+        "ja": {
+          "description": "Vimeo の動画の情報（作品名・投稿者・長さ・投稿日・説明）を web-bookmark に提供するアダプター。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/main/README.md",
       "readmeLocales": [
         "ja"
@@ -1247,6 +1435,14 @@
       ],
       "permissions": [],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4h5.9a1.5 1.5 0 0 1 1.06.44l7.1 7.1a1.5 1.5 0 0 1 0 2.12l-5.9 5.9a1.5 1.5 0 0 1-2.12 0l-7.1-7.1A1.5 1.5 0 0 1 4 11.4V5.5z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M7.5 8.5h2M7.5 11h4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
+      "i18n": {
+        "en": {
+          "description": "Runs SmilingWolf's WD v3 taggers (Danbooru-style tag classifiers, ONNX) locally and offers them to ai-tagger as tagger:wd.*. The model and ONNX Runtime are downloaded the first time you use it (no GPU needed)."
+        },
+        "ja": {
+          "description": "SmilingWolf の WD v3 系タガー（Danbooru 形式タグの分類器・ONNX）をローカルで推論し、ai-tagger に tagger:wd.* として提供する。モデルと ONNX Runtime は初回利用時にダウンロードする（GPU 不要）。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/main/README.md",
       "readmeLocales": [
         "ja"
@@ -1297,6 +1493,14 @@
         "http:get"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"8.5\" cy=\"9.5\" r=\"1.6\" fill=\"currentColor\"/><path d=\"M4 17l5-5 3.5 3.5 2.5-2.5 5 5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "i18n": {
+        "en": {
+          "description": "Sets _web_content_type on bookmarks of direct image URLs."
+        },
+        "ja": {
+          "description": "直リンク画像 URL のブックマークに _web_content_type を設定する。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-web-image.adapter/main/README.md",
       "readmeLocales": [
         "ja"
@@ -1352,6 +1556,14 @@
         "search:write"
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"4\" fill=\"#FF0000\"/><path d=\"M9.5 7.5v9l7-4.5z\" fill=\"#fff\"/></svg>",
+      "i18n": {
+        "en": {
+          "description": "An adapter that provides video information for YouTube URLs to web-bookmark."
+        },
+        "ja": {
+          "description": "YouTube URL の動画情報を web-bookmark に提供するアダプター。"
+        }
+      },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/main/README.md",
       "readmeLocales": [
         "ja"

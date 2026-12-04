@@ -21,6 +21,14 @@
     "net:fetch"
   ],
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 3l2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>",
+  "i18n": {
+    "en": {
+      "description": "Provides the Anthropic Messages API (Claude) to ai-chat. Supports streaming, tool calls, and image input."
+    },
+    "ja": {
+      "description": "Anthropic Messages API（Claude）を ai-chat のプロバイダーとして提供する。ストリーミング・ツール呼び出し・画像入力に対応。"
+    }
+  },
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/main/README.md",
   "readmeLocales": [
     "ja"

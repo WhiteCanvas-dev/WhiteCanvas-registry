@@ -27,6 +27,14 @@
     "net:fetch:*.amazon.com"
   ],
   "icon": "<svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"4\" fill=\"#00A8E1\"/><path d=\"M9.5 7.5v9l7-4.5z\" fill=\"#fff\"/></svg>",
+  "i18n": {
+    "en": {
+      "description": "An adapter that provides title information from Prime Video pages to web-bookmark."
+    },
+    "ja": {
+      "description": "Prime Video の作品ページから作品の情報を web-bookmark に提供するアダプター。"
+    }
+  },
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-primevideo.adapter/main/README.md",
   "readmeLocales": [
     "ja"

@@ -21,6 +21,16 @@
     "media:replace"
   ],
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"5\" width=\"12\" height=\"14\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M15 10l5-3v10l-5-3\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M7 12h5M10 9.5L12.5 12 10 14.5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "i18n": {
+    "en": {
+      "name": "Video Converter",
+      "description": "Finds videos that cannot be played in the app (AVI, FLV, WMV, MP4 files that are MPEG-TS inside, and so on) and converts them to H.264 + AAC MP4. The MP4 is made in the cache first; you check it on its own page and then replace the original file (the original goes to the trash; tags, ratings and the rest stay with the MP4)."
+    },
+    "ja": {
+      "name": "MP4 変換",
+      "description": "アプリの中で再生できない動画（AVI・FLV・WMV・中身が TS の mp4 など）を見つけて、H.264 + AAC の MP4 に変換します。まずキャッシュに作り、専用の画面で確かめてから元のファイルと置き換えます（元はゴミ箱へ。タグ・評価などはそのまま引き継ぎます）。"
+    }
+  },
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert/main/README.md",
   "readmeLocales": [
     "ja"

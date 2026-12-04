@@ -15,6 +15,14 @@
   "source": "official",
   "contentSha256": "1c7bbcda6687862a5bec46d3988b627314cfe3fae9cb37ed1ae5a448024e4088",
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"3\" fill=\"#0a0a0a\"/><polygon points=\"9,7 19,12 9,17\" fill=\"#e53935\"/></svg>",
+  "i18n": {
+    "en": {
+      "description": "A Netflix-style skin for video collections."
+    },
+    "ja": {
+      "description": "動画コレクション向け Netflix スタイルスキン"
+    }
+  },
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/main/README.md",
   "readmeLocales": [
     "ja"

@@ -18,6 +18,14 @@
     "media:read"
   ],
   "icon": "<svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\" fill=\"#0D1117\" stroke=\"#22C55E\" stroke-width=\"1.5\"/><path d=\"M9 9L6 12l3 3M15 9l3 3-3 3\" stroke=\"#22C55E\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M13 8l-2 8\" stroke=\"#22C55E\" stroke-width=\"1.4\" stroke-linecap=\"round\"/></svg>",
+  "i18n": {
+    "en": {
+      "description": "Developer tools for extension and skin authors. Opens a DB browser, hook log, console, Dev Installer, and more in a separate window."
+    },
+    "ja": {
+      "description": "Extension・スキンを作る人向けの開発ツール。DB ブラウザ・Hook ログ・コンソール・Dev Installer などを別ウィンドウで開く。"
+    }
+  },
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/main/README.md",
   "readmeLocales": [
     "ja"

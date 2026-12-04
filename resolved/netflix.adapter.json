@@ -25,6 +25,14 @@
     "net:fetch:*.netflix.com"
   ],
   "icon": "<svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"4\" fill=\"#000\"/><path d=\"M8 4h3l2 8V4h3v16h-3l-2-8v8H8z\" fill=\"#E50914\"/></svg>",
+  "i18n": {
+    "en": {
+      "description": "An adapter that provides title information from Netflix pages to web-bookmark."
+    },
+    "ja": {
+      "description": "Netflix の作品ページから作品の情報を web-bookmark に提供するアダプター。"
+    }
+  },
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-netflix.adapter/main/README.md",
   "readmeLocales": [
     "ja"
