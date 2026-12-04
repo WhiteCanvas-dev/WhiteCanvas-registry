@@ -2,25 +2,25 @@
   "id": "skin-coverflow",
   "name": "CoverFlow",
   "author": "WhiteCanvas",
-  "description": "選んだアイテムを中央に大きく、左右を 3D で奥へ傾けて並べ、横に流して選ぶスキン",
-  "version": "0.3.1",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.3.1/skin-coverflow-0.3.1.wce",
-  "sha256": "4578523c0eeaae23f0d0277b3374475bdf1234aff83edda83c59a8ef84741f63",
-  "size": 340312,
+  "description": "選んだアイテムを中央に大きく出し、左右を 3D で並べて横に流して選ぶスキン。",
+  "version": "0.3.2",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.3.2/skin-coverflow-0.3.2.wce",
+  "sha256": "bf3ef904ecd140c56ac8f70dd33089e88ffe0bfa0b2b1adf74c0d2e277d06dda",
+  "size": 340290,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow",
   "repo": "WhiteCanvas-dev/WhiteCanvas-skin-coverflow",
   "type": "skin",
   "category": "skins",
   "source": "official",
-  "contentSha256": "c173ece45efdceb9b4e3f5208ea9aa88a91f171a47d84c75f73d70cd848d5738",
+  "contentSha256": "7905b835cd58e3a2c85e83d941a58ef759a8eda6847196f8b5c573fbc70f5671",
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"3\" fill=\"#05060a\"/><path d=\"M2.5 8 7 9.5v5L2.5 16z\" fill=\"#3b4a7a\"/><path d=\"M21.5 8 17 9.5v5l4.5 1.5z\" fill=\"#3b4a7a\"/><rect x=\"8\" y=\"6\" width=\"8\" height=\"10\" rx=\"1\" fill=\"#7aa2ff\"/><rect x=\"8\" y=\"17\" width=\"8\" height=\"2\" rx=\"1\" fill=\"#7aa2ff\" opacity=\".3\"/></svg>",
   "i18n": {
     "en": {
-      "description": "A skin that shows the selected item large in the center with the items on either side tilted back in 3D, so you can flow sideways and pick."
+      "description": "A skin that shows the selected item large in the center, with the others lined up in 3D on either side to flick through."
     },
     "ja": {
-      "description": "選んだアイテムを中央に大きく、左右を 3D で奥へ傾けて並べ、横に流して選ぶスキン"
+      "description": "選んだアイテムを中央に大きく出し、左右を 3D で並べて横に流して選ぶスキン。"
     }
   },
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/main/README.md",
@@ -28,6 +28,13 @@
     "ja"
   ],
   "versions": [
+    {
+      "version": "0.3.2",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.3.2/skin-coverflow-0.3.2.wce",
+      "sha256": "bf3ef904ecd140c56ac8f70dd33089e88ffe0bfa0b2b1adf74c0d2e277d06dda",
+      "size": 340290,
+      "minAppVersion": "0.1.0"
+    },
     {
       "version": "0.3.1",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.3.1/skin-coverflow-0.3.1.wce",
@@ -40,13 +47,6 @@
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.3.0/skin-coverflow-0.3.0.wce",
       "sha256": "944a70fcfbd6db1d27ba0199390e1e40e3ccd176242761feb9307c5c9e9d3793",
       "size": 337433,
-      "minAppVersion": "0.1.0"
-    },
-    {
-      "version": "0.2.1",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.2.1/skin-coverflow-0.2.1.wce",
-      "sha256": "7c4ac026b30173bd186e3f9faef3a6073bb14abb717b77239664f8028201c12d",
-      "size": 322353,
       "minAppVersion": "0.1.0"
     }
   ]

@@ -2,18 +2,18 @@
   "id": "vimeo.adapter",
   "name": "Vimeo Adapter",
   "author": "WhiteCanvas Dev",
-  "description": "Vimeo の動画の情報（作品名・投稿者・長さ・投稿日・説明）を web-bookmark に提供するアダプター。",
-  "version": "1.2.1",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.2.1/vimeo.adapter-1.2.1.wce",
-  "sha256": "5203b62c6cd5850712b6de86efa5013f8aa8be6b0e5d8db7b60e404395e4753a",
-  "size": 11030,
+  "description": "Vimeo の Web ブックマークに、作品名・投稿者・長さ・投稿日などの情報を付けます。",
+  "version": "1.2.2",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.2.2/vimeo.adapter-1.2.2.wce",
+  "sha256": "cfbdd392c1ab2c4ac970e1832c8b9fcf81324e273639683d1bceb73ca93e69b1",
+  "size": 10992,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter",
   "type": "extension",
   "category": "extras",
   "source": "official",
-  "contentSha256": "e42b6b7609d996dd22b8222da73202a45968f43f7516e7104a197aba5fa3892a",
+  "contentSha256": "978f25c6bb674a27db322a5ce515d1c04df700900aeec2ba21d6003f09fe2cb0",
   "dependsOn": [
     "web-bookmark"
   ],
@@ -27,10 +27,10 @@
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M8 9c2 0 3 2.5 4 5 1-2 2-5 4-5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
   "i18n": {
     "en": {
-      "description": "An adapter that provides Vimeo video details (title, uploader, length, upload date, description) to web-bookmark."
+      "description": "Vimeo details for your web bookmarks: title, uploader, length, upload date, and more."
     },
     "ja": {
-      "description": "Vimeo の動画の情報（作品名・投稿者・長さ・投稿日・説明）を web-bookmark に提供するアダプター。"
+      "description": "Vimeo の Web ブックマークに、作品名・投稿者・長さ・投稿日などの情報を付けます。"
     }
   },
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/main/README.md",
@@ -38,6 +38,13 @@
     "ja"
   ],
   "versions": [
+    {
+      "version": "1.2.2",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.2.2/vimeo.adapter-1.2.2.wce",
+      "sha256": "cfbdd392c1ab2c4ac970e1832c8b9fcf81324e273639683d1bceb73ca93e69b1",
+      "size": 10992,
+      "minAppVersion": "0.1.0"
+    },
     {
       "version": "1.2.1",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.2.1/vimeo.adapter-1.2.1.wce",
@@ -50,13 +57,6 @@
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.2.0/vimeo.adapter-1.2.0.wce",
       "sha256": "91046bf22ed9af73991ba3f3f2cb483e34a0a2a1b50cb5552e6440a62da4201c",
       "size": 11075,
-      "minAppVersion": "0.1.0"
-    },
-    {
-      "version": "1.1.6",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-vimeo.adapter/releases/download/v1.1.6/vimeo.adapter-1.1.6.wce",
-      "sha256": "907599fb5d3bf7918b58e2dc999cd641b5be39f9ca9222c37f9284b0f079a609",
-      "size": 6702,
       "minAppVersion": "0.1.0"
     }
   ]

@@ -2,18 +2,18 @@
   "id": "claude.provider",
   "name": "Claude Provider",
   "author": "WhiteCanvas Dev",
-  "description": "Anthropic Messages API（Claude）を ai-chat のプロバイダーとして提供する。ストリーミング・ツール呼び出し・画像入力に対応。",
-  "version": "0.1.6",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/releases/download/v0.1.6/claude.provider-0.1.6.wce",
-  "sha256": "0f718a24a4c907d6c051badd3506fdce06fbee3f45e519433ce5f692e339d8e4",
-  "size": 9290,
+  "description": "AI Chat を Claude（Anthropic）につなぎます。API キーが要ります。",
+  "version": "0.1.7",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/releases/download/v0.1.7/claude.provider-0.1.7.wce",
+  "sha256": "c479e3383ab033cdfe7fa94af4795e28228f320cd57e8b065b6c76bdc2d9fc18",
+  "size": 9150,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-claude.provider",
   "type": "extension",
   "category": "bundled",
   "source": "official",
-  "contentSha256": "9085db5bc65ab512f192b6b735e64def91c6968b27d4335ea29c3ecfeadf294f",
+  "contentSha256": "cdaef4fd2f89011aa94c95c9988cd8e00fde2c61aa8abc4b20842110598f6185",
   "dependsOn": [
     "ai-chat"
   ],
@@ -23,10 +23,10 @@
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 3l2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>",
   "i18n": {
     "en": {
-      "description": "Provides the Anthropic Messages API (Claude) to ai-chat. Supports streaming, tool calls, and image input."
+      "description": "Connects AI Chat to Claude (Anthropic). Needs an API key."
     },
     "ja": {
-      "description": "Anthropic Messages API（Claude）を ai-chat のプロバイダーとして提供する。ストリーミング・ツール呼び出し・画像入力に対応。"
+      "description": "AI Chat を Claude（Anthropic）につなぎます。API キーが要ります。"
     }
   },
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/main/README.md",
@@ -34,6 +34,13 @@
     "ja"
   ],
   "versions": [
+    {
+      "version": "0.1.7",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/releases/download/v0.1.7/claude.provider-0.1.7.wce",
+      "sha256": "c479e3383ab033cdfe7fa94af4795e28228f320cd57e8b065b6c76bdc2d9fc18",
+      "size": 9150,
+      "minAppVersion": "0.1.0"
+    },
     {
       "version": "0.1.6",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/releases/download/v0.1.6/claude.provider-0.1.6.wce",
@@ -46,13 +53,6 @@
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/releases/download/v0.1.5/claude.provider-0.1.5.wce",
       "sha256": "e06671a2289dafbda7aa18954ed07c2d7bb970cf11cc85288caa4600d2dd3d69",
       "size": 9132,
-      "minAppVersion": "0.1.0"
-    },
-    {
-      "version": "0.1.4",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/releases/download/v0.1.4/claude.provider-0.1.4.wce",
-      "sha256": "40895754f5b17d2f23d1362b4a158a939efdc58b4c85cbe6b5cb3b87001de1a8",
-      "size": 8636,
       "minAppVersion": "0.1.0"
     }
   ]

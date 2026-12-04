@@ -2,18 +2,18 @@
   "id": "remote-viewer",
   "name": "Remote Viewer",
   "author": "WhiteCanvas Dev",
-  "description": "ライブラリを、同じ PC や LAN 内のスマホ・タブレット・別の PC のブラウザから見られるようにします。動画サイト風・本棚・ファイラーの 3 つの表示で探し、動画の再生・書庫を漫画のように読む・評価とタグの編集ができます。ログインは QR コードかパスワードです。",
-  "version": "0.1.14",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/releases/download/v0.1.14/remote-viewer-0.1.14.wce",
-  "sha256": "576ad93d51045c33d8f578b8737039b341f75f05fa1d1bb624b3eddc9b5c46e6",
-  "size": 1578510,
+  "description": "ライブラリを、スマホ・タブレット・ほかの PC のブラウザから見られるようにします。動画の再生も、書庫を漫画のように読むこともできます。",
+  "version": "0.1.15",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/releases/download/v0.1.15/remote-viewer-0.1.15.wce",
+  "sha256": "50115e379bdc0036f90f06674522ae2b07c287a9555d1a3522213df1c985dec9",
+  "size": 1578242,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer",
   "type": "extension",
   "category": "extras",
   "source": "official",
-  "contentSha256": "979ec8f174f9c32bdcab496af2c6a314c335616becba02c9499418c7dd714d63",
+  "contentSha256": "e1cdfa15b8428b0e8c95e390a52c979d5432eada055e95afc0d8a9076c3afd83",
   "runtime": "hybrid",
   "platforms": [
     "windows"
@@ -33,11 +33,11 @@
   "i18n": {
     "en": {
       "name": "Remote Viewer",
-      "description": "View your library from a browser on this PC, or on phones, tablets and other PCs on your LAN. Browse with three views (video site, bookshelf and file list), play videos, read archives like comics, and edit ratings and tags. Sign in with a QR code or a password."
+      "description": "View your library from a browser on your phone, tablet, or another PC. Play videos and read archives like comics."
     },
     "ja": {
       "name": "Remote Viewer",
-      "description": "ライブラリを、同じ PC や LAN 内のスマホ・タブレット・別の PC のブラウザから見られるようにします。動画サイト風・本棚・ファイラーの 3 つの表示で探し、動画の再生・書庫を漫画のように読む・評価とタグの編集ができます。ログインは QR コードかパスワードです。"
+      "description": "ライブラリを、スマホ・タブレット・ほかの PC のブラウザから見られるようにします。動画の再生も、書庫を漫画のように読むこともできます。"
     }
   },
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/main/README.md",
@@ -45,6 +45,13 @@
     "ja"
   ],
   "versions": [
+    {
+      "version": "0.1.15",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/releases/download/v0.1.15/remote-viewer-0.1.15.wce",
+      "sha256": "50115e379bdc0036f90f06674522ae2b07c287a9555d1a3522213df1c985dec9",
+      "size": 1578242,
+      "minAppVersion": "0.1.0"
+    },
     {
       "version": "0.1.14",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/releases/download/v0.1.14/remote-viewer-0.1.14.wce",
@@ -57,13 +64,6 @@
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/releases/download/v0.1.13/remote-viewer-0.1.13.wce",
       "sha256": "e59316299ac94809648b6d6953fba7f2cc282efc671bcec5672be9c02f601f0f",
       "size": 1365652,
-      "minAppVersion": "0.1.0"
-    },
-    {
-      "version": "0.1.12",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/releases/download/v0.1.12/remote-viewer-0.1.12.wce",
-      "sha256": "de49df0e36ca18df94976ef1c49568de2d114ab53a4280d6b03903e1004fb57a",
-      "size": 1364275,
       "minAppVersion": "0.1.0"
     }
   ]

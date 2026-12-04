@@ -2,18 +2,18 @@
   "id": "wd.tagger",
   "name": "WD Tagger v3",
   "author": "WhiteCanvas Dev",
-  "description": "SmilingWolf の WD v3 系タガー（Danbooru 形式タグの分類器・ONNX）をローカルで推論し、ai-tagger に tagger:wd.* として提供する。モデルと ONNX Runtime は初回利用時にダウンロードする（GPU 不要）。",
-  "version": "0.1.6",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.6/wd.tagger-0.1.6.wce",
-  "sha256": "e8cc320bda13bdc42ce29b8ab3b5edb9e9dca55e80544288e516fc5ef9fdaca2",
-  "size": 1843338,
+  "description": "AI Tagger のために、画像のタグをこの PC の中で推定します（WD v3）。モデルは初めて使うときにダウンロードします。GPU は要りません。",
+  "version": "0.1.7",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.7/wd.tagger-0.1.7.wce",
+  "sha256": "630abf27935d5bd1e0fe6e8c2a0328ac89c9d017835755155c41df2f45d9fd3f",
+  "size": 1843286,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger",
   "type": "extension",
   "category": "bundled",
   "source": "official",
-  "contentSha256": "d8caec4d1e8d4130681b66f1ffd81e08cd8a5ca1fdd1eddd8bc6ffc5566872e7",
+  "contentSha256": "3fd004d0203c156bff240c52519aa2d3a3c3a0515db31c246fac19e82c6aa708",
   "runtime": "hybrid",
   "platforms": [
     "windows"
@@ -25,10 +25,10 @@
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4h5.9a1.5 1.5 0 0 1 1.06.44l7.1 7.1a1.5 1.5 0 0 1 0 2.12l-5.9 5.9a1.5 1.5 0 0 1-2.12 0l-7.1-7.1A1.5 1.5 0 0 1 4 11.4V5.5z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M7.5 8.5h2M7.5 11h4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
   "i18n": {
     "en": {
-      "description": "Runs SmilingWolf's WD v3 taggers (Danbooru-style tag classifiers, ONNX) locally and offers them to ai-tagger as tagger:wd.*. The model and ONNX Runtime are downloaded the first time you use it (no GPU needed)."
+      "description": "Works out tags for your images on this PC for AI Tagger (WD v3). The model is downloaded the first time you use it. No GPU needed."
     },
     "ja": {
-      "description": "SmilingWolf の WD v3 系タガー（Danbooru 形式タグの分類器・ONNX）をローカルで推論し、ai-tagger に tagger:wd.* として提供する。モデルと ONNX Runtime は初回利用時にダウンロードする（GPU 不要）。"
+      "description": "AI Tagger のために、画像のタグをこの PC の中で推定します（WD v3）。モデルは初めて使うときにダウンロードします。GPU は要りません。"
     }
   },
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/main/README.md",
@@ -36,6 +36,13 @@
     "ja"
   ],
   "versions": [
+    {
+      "version": "0.1.7",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.7/wd.tagger-0.1.7.wce",
+      "sha256": "630abf27935d5bd1e0fe6e8c2a0328ac89c9d017835755155c41df2f45d9fd3f",
+      "size": 1843286,
+      "minAppVersion": "0.1.0"
+    },
     {
       "version": "0.1.6",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.6/wd.tagger-0.1.6.wce",
@@ -48,13 +55,6 @@
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.5/wd.tagger-0.1.5.wce",
       "sha256": "3e7bc4b1c871a2878a2d6fbc1d51c50630ebb72bf6d639ec85760e555bfcfd09",
       "size": 1821536,
-      "minAppVersion": "0.1.0"
-    },
-    {
-      "version": "0.1.4",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.4/wd.tagger-0.1.4.wce",
-      "sha256": "d9207ad3b5473ff9ebcd9f22eff7025c360f91c6ac31878f4cfcc4045ab59b39",
-      "size": 1821332,
       "minAppVersion": "0.1.0"
     }
   ]

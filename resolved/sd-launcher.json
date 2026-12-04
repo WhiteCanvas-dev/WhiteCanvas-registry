@@ -2,28 +2,28 @@
   "id": "sd-launcher",
   "name": "SD Launcher",
   "author": "WhiteCanvas Dev",
-  "description": "localhost で起動しているツール（Stable Diffusion WebUI 等）をタブ内に開く",
-  "version": "0.1.4",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.4/sd-launcher-0.1.4.wce",
-  "sha256": "5786f6031f0a19a501019f422bc90e7346c4e7db0f1306e8b9002b2f0f8031dc",
-  "size": 4614,
+  "description": "この PC で動いているツール（Stable Diffusion WebUI など）を、WhiteCanvas のタブの中で開きます。",
+  "version": "0.1.5",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.5/sd-launcher-0.1.5.wce",
+  "sha256": "5ee5ff2d4fefc8405cb6bb9dcbe081c6f87d863d3295d5fd3a71b6b976ab9203",
+  "size": 4670,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher",
   "type": "extension",
   "category": "bundled",
   "source": "official",
-  "contentSha256": "dc9cf382af077fcec5de7d2054b7d815156e1fcb1bcd9584c896eb36e9fbcbdf",
+  "contentSha256": "5a99108cffd7cf9ea5e41402d5dd8381fe5b4604b6083e35c78179abffa1a02c",
   "permissions": [
     "tabs:open-url"
   ],
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"13\" rx=\"1.5\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M8 21h8M12 17v4\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M7 12l3-4 3 3 4-5\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
   "i18n": {
     "en": {
-      "description": "Opens tools running on localhost (such as Stable Diffusion WebUI) in a tab."
+      "description": "Opens tools running on this PC, such as Stable Diffusion WebUI, in a WhiteCanvas tab."
     },
     "ja": {
-      "description": "localhost で起動しているツール（Stable Diffusion WebUI 等）をタブ内に開く"
+      "description": "この PC で動いているツール（Stable Diffusion WebUI など）を、WhiteCanvas のタブの中で開きます。"
     }
   },
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/main/README.md",
@@ -31,6 +31,13 @@
     "ja"
   ],
   "versions": [
+    {
+      "version": "0.1.5",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.5/sd-launcher-0.1.5.wce",
+      "sha256": "5ee5ff2d4fefc8405cb6bb9dcbe081c6f87d863d3295d5fd3a71b6b976ab9203",
+      "size": 4670,
+      "minAppVersion": "0.1.0"
+    },
     {
       "version": "0.1.4",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.4/sd-launcher-0.1.4.wce",
@@ -43,13 +50,6 @@
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.3/sd-launcher-0.1.3.wce",
       "sha256": "486050e8ccbc2b01159198dca5ebdbc4f51e0ea0ff8e44708b5c10f6050d7975",
       "size": 4439,
-      "minAppVersion": "0.1.0"
-    },
-    {
-      "version": "0.1.2",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.2/sd-launcher-0.1.2.wce",
-      "sha256": "969d0aeba4019785360c2f229dcd75cb05ac58d09310c59bc9b1f0ca75320773",
-      "size": 3985,
       "minAppVersion": "0.1.0"
     }
   ]

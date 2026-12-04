@@ -2,28 +2,28 @@
   "id": "devtools",
   "name": "WhiteCanvas DevTools",
   "author": "WhiteCanvas Dev",
-  "description": "Extension・スキンを作る人向けの開発ツール。DB ブラウザ・Hook ログ・コンソール・Dev Installer などを別ウィンドウで開く。",
-  "version": "0.6.5",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/releases/download/v0.6.5/devtools-0.6.5.wce",
-  "sha256": "4adfccbf9fc4dabcb8bf3b0a8d80245abcf3d868cab98f41d46b474a8cc37b25",
-  "size": 78731,
+  "description": "Extension・スキンを作る人向けの開発ツール。ログ・DB・Hook を別のウィンドウで見て、作ったものをその場で入れ直せます。",
+  "version": "0.6.6",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/releases/download/v0.6.6/devtools-0.6.6.wce",
+  "sha256": "9ccbfc30cc372c1c7386507030b7f8f70cf81db8d006c964e3c897f60201ba3b",
+  "size": 78759,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-devtools",
   "type": "extension",
   "category": "extras",
   "source": "official",
-  "contentSha256": "dd7db5b5f1cdb1741d7c9b12db56c66259f744d0f9180b7e2bee48410dd3a222",
+  "contentSha256": "11bfc3b161082138ce1c4fe40cc4ac3ff5af10a50181d38aae0313c5b82548a2",
   "permissions": [
     "media:read"
   ],
   "icon": "<svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\" fill=\"#0D1117\" stroke=\"#22C55E\" stroke-width=\"1.5\"/><path d=\"M9 9L6 12l3 3M15 9l3 3-3 3\" stroke=\"#22C55E\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M13 8l-2 8\" stroke=\"#22C55E\" stroke-width=\"1.4\" stroke-linecap=\"round\"/></svg>",
   "i18n": {
     "en": {
-      "description": "Developer tools for extension and skin authors. Opens a DB browser, hook log, console, Dev Installer, and more in a separate window."
+      "description": "Developer tools for people who make extensions and skins. See logs, the database, and hooks in a separate window, and reinstall your work in one click."
     },
     "ja": {
-      "description": "Extension・スキンを作る人向けの開発ツール。DB ブラウザ・Hook ログ・コンソール・Dev Installer などを別ウィンドウで開く。"
+      "description": "Extension・スキンを作る人向けの開発ツール。ログ・DB・Hook を別のウィンドウで見て、作ったものをその場で入れ直せます。"
     }
   },
   "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/main/README.md",
@@ -31,6 +31,13 @@
     "ja"
   ],
   "versions": [
+    {
+      "version": "0.6.6",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/releases/download/v0.6.6/devtools-0.6.6.wce",
+      "sha256": "9ccbfc30cc372c1c7386507030b7f8f70cf81db8d006c964e3c897f60201ba3b",
+      "size": 78759,
+      "minAppVersion": "0.1.0"
+    },
     {
       "version": "0.6.5",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/releases/download/v0.6.5/devtools-0.6.5.wce",
@@ -43,13 +50,6 @@
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/releases/download/v0.6.4/devtools-0.6.4.wce",
       "sha256": "7bf547587217ebea1af6e6d37a4729cf1fbb4f6e426f8f284897b0b330db212a",
       "size": 9070,
-      "minAppVersion": "0.1.0"
-    },
-    {
-      "version": "0.6.3",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/releases/download/v0.6.3/devtools-0.6.3.wce",
-      "sha256": "b73a969237b2d30f712e1a9cb05abfd7b0725235a4d4f05a9a8d561ab37b1334",
-      "size": 8437,
       "minAppVersion": "0.1.0"
     }
   ]
