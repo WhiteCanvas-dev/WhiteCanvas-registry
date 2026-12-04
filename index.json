@@ -1,29 +1,29 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T16:57:32.116Z",
+  "updated_at": "2026-12-04T17:01:25.350Z",
   "extensions": [
     {
       "id": "archive-pack",
       "name": "書庫パック",
       "author": "WhiteCanvas Dev",
       "description": "RAR/CBR と 7Z/CB7 の書庫を読む Extension をまとめて入れます。ZIP/CBZ は WhiteCanvas 本体に入っています。",
-      "version": "1.0.1",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/archive-pack/archive-pack-1.0.1.wce",
+      "version": "1.0.2",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/archive-pack/archive-pack-1.0.2.wce",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/tree/main/bundled/archive-pack#readme",
       "type": "bundle",
       "category": "bundled",
-      "sha256": "7c8307071259f8356dd46581b9294582371dd7825f50c2e752579bda2769f194",
-      "size": 804858,
-      "contentSha256": "139cb489ac21d0cb7e3daeda98bef80c4ced1af029035ab90adf999633484941",
+      "sha256": "dc3f987db84e359a29efbd30ac437525033ec8e6edb536cfaa5497b70ba06c4e",
+      "size": 804500,
+      "contentSha256": "6bbd9cde0fdf8b10ab5dbb06890439e981f54d5e5cdba2cea5b3b93653d58f2e",
       "minAppVersion": "0.1.0",
       "contains": [
         {
           "id": "archive-rar",
-          "version": "0.1.13"
+          "version": "0.1.14"
         },
         {
           "id": "archive-7z",
-          "version": "0.1.11"
+          "version": "0.1.12"
         }
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M21 8v13H3V8\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"1\" y=\"3\" width=\"22\" height=\"5\" rx=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M9 12h6M9 15h6M9 18h6\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
@@ -31,7 +31,24 @@
       "readmeLocales": [
         "ja"
       ],
+      "i18n": {
+        "en": {
+          "name": "Archive Pack",
+          "description": "Installs the extensions that read RAR/CBR and 7Z/CB7 archives together. ZIP/CBZ is built into WhiteCanvas."
+        },
+        "ja": {
+          "name": "書庫パック",
+          "description": "RAR/CBR と 7Z/CB7 の書庫を読む Extension をまとめて入れます。ZIP/CBZ は WhiteCanvas 本体に入っています。"
+        }
+      },
       "versions": [
+        {
+          "version": "1.0.2",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/archive-pack/archive-pack-1.0.2.wce",
+          "sha256": "dc3f987db84e359a29efbd30ac437525033ec8e6edb536cfaa5497b70ba06c4e",
+          "size": 804500,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "1.0.1",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/archive-pack/archive-pack-1.0.1.wce",
@@ -54,35 +71,35 @@
       "name": "Web ブックマークパック",
       "author": "WhiteCanvas Dev",
       "description": "YouTube・ニコニコ動画・Vimeo・Netflix・Prime Video の作品の情報を Web ブックマークに付ける Adapter をまとめて入れます。",
-      "version": "1.0.3",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/web-bookmark-pack/web-bookmark-pack-1.0.3.wce",
+      "version": "1.0.4",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/web-bookmark-pack/web-bookmark-pack-1.0.4.wce",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/tree/main/extras/web-bookmark-pack#readme",
       "type": "bundle",
       "category": "extras",
-      "sha256": "0c4a06fddfd32cf7008799a24fa5c36aacae6539f183d864355796bcd120e996",
-      "size": 59516,
-      "contentSha256": "34fb29fb4f604891cf7e8b497166ae637b28ebc6401904abb105ed6af2755f50",
+      "sha256": "660364b9e0d7db42bde841ef6c413f71e687f73fcf108818fdbab9daca649c00",
+      "size": 59514,
+      "contentSha256": "9e7f51f88e6940a4bca073c346dfc85e579dc8f1cf7cf889fbec9d6256789dbe",
       "minAppVersion": "0.1.0",
       "contains": [
         {
           "id": "youtube.adapter",
-          "version": "2.4.9"
+          "version": "2.4.10"
         },
         {
           "id": "niconico.adapter",
-          "version": "1.1.8"
+          "version": "1.1.9"
         },
         {
           "id": "vimeo.adapter",
-          "version": "1.2.1"
+          "version": "1.2.2"
         },
         {
           "id": "netflix.adapter",
-          "version": "0.1.3"
+          "version": "0.1.4"
         },
         {
           "id": "primevideo.adapter",
-          "version": "0.1.3"
+          "version": "0.1.4"
         }
       ],
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M9 8h6M9 11h4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
@@ -90,7 +107,24 @@
       "readmeLocales": [
         "ja"
       ],
+      "i18n": {
+        "en": {
+          "name": "Web Bookmark Pack",
+          "description": "Installs the adapters that add details from YouTube, Niconico, Vimeo, Netflix, and Prime Video to web bookmarks, all at once."
+        },
+        "ja": {
+          "name": "Web ブックマークパック",
+          "description": "YouTube・ニコニコ動画・Vimeo・Netflix・Prime Video の作品の情報を Web ブックマークに付ける Adapter をまとめて入れます。"
+        }
+      },
       "versions": [
+        {
+          "version": "1.0.4",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/web-bookmark-pack/web-bookmark-pack-1.0.4.wce",
+          "sha256": "660364b9e0d7db42bde841ef6c413f71e687f73fcf108818fdbab9daca649c00",
+          "size": 59514,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "1.0.3",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/web-bookmark-pack/web-bookmark-pack-1.0.3.wce",
@@ -103,13 +137,6 @@
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/web-bookmark-pack/web-bookmark-pack-1.0.2.wce",
           "sha256": "370f2a3be4dd73b3bc94de41753bf48dac96469c88a99a62ef76d5db78edcf95",
           "size": 59497,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "1.0.1",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/web-bookmark-pack/web-bookmark-pack-1.0.1.wce",
-          "sha256": "2dcdb1e997a6f0e0aed8a0cf5cf77f0b1208e5723aadeabddeb5c8072b532548",
-          "size": 58933,
           "minAppVersion": "0.1.0"
         }
       ],
