@@ -3,17 +3,17 @@
   "name": "Remote Viewer",
   "author": "WhiteCanvas Dev",
   "description": "ライブラリを、スマホ・タブレット・ほかの PC のブラウザから見られるようにします。動画の再生も、書庫を漫画のように読むこともできます。",
-  "version": "0.1.15",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/releases/download/v0.1.15/remote-viewer-0.1.15.wce",
-  "sha256": "50115e379bdc0036f90f06674522ae2b07c287a9555d1a3522213df1c985dec9",
-  "size": 1578242,
+  "version": "0.1.16",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/releases/download/v0.1.16/remote-viewer-0.1.16.wce",
+  "sha256": "755eaa970c2deeec61f1df89736bd8e44442132b8014c9d7677f8cfcbbb4b11a",
+  "size": 1603000,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer",
   "type": "extension",
   "category": "extras",
   "source": "official",
-  "contentSha256": "e1cdfa15b8428b0e8c95e390a52c979d5432eada055e95afc0d8a9076c3afd83",
+  "contentSha256": "bb4020ed9fb21ad36c05e15cf984a50f3fae05853066d87a4907a81963b77e65",
   "runtime": "hybrid",
   "platforms": [
     "windows"
@@ -46,6 +46,13 @@
   ],
   "versions": [
     {
+      "version": "0.1.16",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/releases/download/v0.1.16/remote-viewer-0.1.16.wce",
+      "sha256": "755eaa970c2deeec61f1df89736bd8e44442132b8014c9d7677f8cfcbbb4b11a",
+      "size": 1603000,
+      "minAppVersion": "0.1.0"
+    },
+    {
       "version": "0.1.15",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/releases/download/v0.1.15/remote-viewer-0.1.15.wce",
       "sha256": "50115e379bdc0036f90f06674522ae2b07c287a9555d1a3522213df1c985dec9",
@@ -57,13 +64,6 @@
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/releases/download/v0.1.14/remote-viewer-0.1.14.wce",
       "sha256": "576ad93d51045c33d8f578b8737039b341f75f05fa1d1bb624b3eddc9b5c46e6",
       "size": 1578510,
-      "minAppVersion": "0.1.0"
-    },
-    {
-      "version": "0.1.13",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/releases/download/v0.1.13/remote-viewer-0.1.13.wce",
-      "sha256": "e59316299ac94809648b6d6953fba7f2cc282efc671bcec5672be9c02f601f0f",
-      "size": 1365652,
       "minAppVersion": "0.1.0"
     }
   ]
