@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T07:26:58.220Z",
+  "updated_at": "2026-12-07T13:36:34.039Z",
   "extensions": [
     {
       "id": "archive-pack",
@@ -627,18 +627,18 @@
       "id": "dup-finder",
       "name": "Duplicate Finder",
       "author": "WhiteCanvas Dev",
-      "description": "中身が同じファイルを探して 1 組ずつ並べます。残すものを選んで、ほかをゴミ箱へ移せます。",
-      "version": "0.3.4",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.4/dup-finder-0.3.4.wce",
-      "sha256": "41d5e89901a3132670e9d320715ad0c71b0056fc3688f5950b8af2215948eb41",
-      "size": 65343,
+      "description": "中身が同じファイルや、名前がほとんど同じファイルを探して 1 組ずつ並べます。残すものを選んで、ほかをゴミ箱へ移せます。",
+      "version": "0.4.0",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.4.0/dup-finder-0.4.0.wce",
+      "sha256": "f7cebc1500c140822208e5518714fb9746a838b3d163c52c4cb6372e2a557f5a",
+      "size": 72474,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder",
       "repo": "WhiteCanvas-dev/WhiteCanvas-ext-dup-finder",
       "type": "extension",
       "category": "extras",
       "source": "official",
-      "contentSha256": "aad06187236ff80d925dfb027e2f7c968a5c591c34e349251815bcf1eb2f5bd7",
+      "contentSha256": "4e7f0b02065ad18352edaa855a7c5971d09b70b121d013b3a0bad92ddb4db8ba",
       "permissions": [
         "media:read",
         "media:delete"
@@ -646,10 +646,10 @@
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"6\" width=\"11\" height=\"14\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M8 6V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M6.5 13l2 2 3.5-4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
       "i18n": {
         "en": {
-          "description": "Finds files with identical contents and lines them up set by set. Pick what to keep and move the rest to the trash."
+          "description": "Finds files with the same content, or with almost the same name, and lists them in groups. Pick the one to keep and move the rest to the trash."
         },
         "ja": {
-          "description": "中身が同じファイルを探して 1 組ずつ並べます。残すものを選んで、ほかをゴミ箱へ移せます。"
+          "description": "中身が同じファイルや、名前がほとんど同じファイルを探して 1 組ずつ並べます。残すものを選んで、ほかをゴミ箱へ移せます。"
         }
       },
       "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/main/README.md",
@@ -657,6 +657,13 @@
         "ja"
       ],
       "versions": [
+        {
+          "version": "0.4.0",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.4.0/dup-finder-0.4.0.wce",
+          "sha256": "f7cebc1500c140822208e5518714fb9746a838b3d163c52c4cb6372e2a557f5a",
+          "size": 72474,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "0.3.4",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.4/dup-finder-0.3.4.wce",
@@ -669,13 +676,6 @@
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.3/dup-finder-0.3.3.wce",
           "sha256": "bd9124e804766e78083d8fe9a7e94b421ea4ba9958c79652ebbe5396b12e54f1",
           "size": 65577,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.3.2",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.2/dup-finder-0.3.2.wce",
-          "sha256": "b8853c6f2ea7754a47587ad48a1ecaf4ccd8abff08abbd0f9b6e59f8307bf58c",
-          "size": 65313,
           "minAppVersion": "0.1.0"
         }
       ]
