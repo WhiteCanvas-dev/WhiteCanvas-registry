@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T15:36:21.836Z",
+  "updated_at": "2026-12-09T11:33:19.576Z",
   "extensions": [
     {
       "id": "archive-pack",
@@ -70,19 +70,19 @@
       "name": "Web ブックマークパック",
       "author": "WhiteCanvas Dev",
       "description": "YouTube・ニコニコ動画・Nアニメ・Vimeo・Netflix・Prime Video の作品の情報を Web ブックマークに付ける Adapter をまとめて入れます。",
-      "version": "1.0.5",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/web-bookmark-pack/web-bookmark-pack-1.0.5.wce",
+      "version": "1.0.6",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/web-bookmark-pack/web-bookmark-pack-1.0.6.wce",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/tree/main/extras/web-bookmark-pack#readme",
       "type": "bundle",
       "category": "extras",
-      "sha256": "9e9e3add5b137af4cd14f81f0be67083f1edabdd4086bae6b1632564452d2101",
-      "size": 70283,
-      "contentSha256": "cdd40ef0159a1d4f3341e0daf8738c09b312cfa352829443e48a24bde018d44e",
+      "sha256": "a9bf2d456f340a8154369b05573e75961e02e9f8fd47f11cba8235c87f1ab0e8",
+      "size": 70035,
+      "contentSha256": "9f49175d6f7a31e0897cd86741b8d8b3953532c48f4de3d0524c6d798dff378e",
       "minAppVersion": "0.1.0",
       "contains": [
         {
           "id": "youtube.adapter",
-          "version": "2.4.10"
+          "version": "2.4.11"
         },
         {
           "id": "niconico.adapter",
@@ -105,6 +105,11 @@
           "version": "0.1.4"
         }
       ],
+      "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M9 8h6M9 11h4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
+      "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-extensions/main/extras/web-bookmark-pack/README.md",
+      "readmeLocales": [
+        "ja"
+      ],
       "i18n": {
         "en": {
           "name": "Web Bookmark Pack",
@@ -116,6 +121,13 @@
         }
       },
       "versions": [
+        {
+          "version": "1.0.6",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/web-bookmark-pack/web-bookmark-pack-1.0.6.wce",
+          "sha256": "a9bf2d456f340a8154369b05573e75961e02e9f8fd47f11cba8235c87f1ab0e8",
+          "size": 70035,
+          "minAppVersion": "0.1.0"
+        },
         {
           "version": "1.0.5",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/web-bookmark-pack/web-bookmark-pack-1.0.5.wce",
@@ -129,19 +141,7 @@
           "sha256": "660364b9e0d7db42bde841ef6c413f71e687f73fcf108818fdbab9daca649c00",
           "size": 59514,
           "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "1.0.3",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-extensions/releases/download/web-bookmark-pack/web-bookmark-pack-1.0.3.wce",
-          "sha256": "0c4a06fddfd32cf7008799a24fa5c36aacae6539f183d864355796bcd120e996",
-          "size": 59516,
-          "minAppVersion": "0.1.0"
         }
-      ],
-      "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M9 8h6M9 11h4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
-      "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-extensions/main/extras/web-bookmark-pack/README.md",
-      "readmeLocales": [
-        "ja"
       ]
     }
   ]
