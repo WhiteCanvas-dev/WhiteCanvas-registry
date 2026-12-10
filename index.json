@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T08:40:03.139Z",
+  "updated_at": "2026-12-10T08:51:05.042Z",
   "extensions": [
     {
       "id": "archive-pack",
@@ -907,6 +907,54 @@
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-openai.provider/releases/download/v0.1.5/openai.provider-0.1.5.wce",
           "sha256": "7074cf7e9cbed072cf9578b9a8c60714163bbe8b5abdf9bf20497d1f4c3aa2b4",
           "size": 10318,
+          "minAppVersion": "0.1.0"
+        }
+      ]
+    },
+    {
+      "id": "player-mpv",
+      "name": "動画プレーヤー拡張（mpv）",
+      "author": "WhiteCanvas Dev",
+      "description": "アプリの中で再生できない形式の動画（wmv・flv・avi など）を mpv で再生し、古い動画を GPU の超解像（NVIDIA RTX Video Super Resolution / Intel VSR）やアップスケーラー（Anime4K・ArtCNN・自分で入れたシェーダー）で高画質にして再生します。変換はしません。",
+      "version": "0.3.2",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-player-mpv/releases/download/v0.3.2/player-mpv-0.3.2.wce",
+      "sha256": "2dddcd004d3ee72c0658491cc9cbf7829e17e3f28a308bc7c53da6db848716b6",
+      "size": 22076217,
+      "minAppVersion": "0.1.0",
+      "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-player-mpv",
+      "repo": "WhiteCanvas-dev/WhiteCanvas-ext-player-mpv",
+      "type": "extension",
+      "category": "extras",
+      "source": "official",
+      "contentSha256": "ebf4098e0a6cec42fc4d16ff76cb9ee5a49dfd4a1cf42edf32e8b350039c9beb",
+      "runtime": "native",
+      "platforms": [
+        "windows"
+      ],
+      "permissions": [
+        "window:embed"
+      ],
+      "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M10 9l5 3-5 3V9z\" fill=\"currentColor\"/></svg>",
+      "i18n": {
+        "en": {
+          "name": "Video Player Extension (mpv)",
+          "description": "Plays videos the app cannot play (wmv, flv, avi and more) with mpv, and enhances old videos with GPU super resolution (NVIDIA RTX Video Super Resolution / Intel VSR) or upscalers (Anime4K, ArtCNN or your own). Nothing is converted."
+        },
+        "ja": {
+          "name": "動画プレーヤー拡張（mpv）",
+          "description": "アプリの中で再生できない形式の動画（wmv・flv・avi など）を mpv で再生し、古い動画を GPU の超解像（NVIDIA RTX Video Super Resolution / Intel VSR）やアップスケーラー（Anime4K・ArtCNN・自分で入れたシェーダー）で高画質にして再生します。変換はしません。"
+        }
+      },
+      "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-player-mpv/main/README.md",
+      "readmeLocales": [
+        "ja"
+      ],
+      "versions": [
+        {
+          "version": "0.3.2",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-player-mpv/releases/download/v0.3.2/player-mpv-0.3.2.wce",
+          "sha256": "2dddcd004d3ee72c0658491cc9cbf7829e17e3f28a308bc7c53da6db848716b6",
+          "size": 22076217,
           "minAppVersion": "0.1.0"
         }
       ]
