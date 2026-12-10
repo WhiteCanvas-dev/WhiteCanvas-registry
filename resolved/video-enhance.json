@@ -1,0 +1,51 @@
+{
+  "id": "video-enhance",
+  "name": "AI 高画質化",
+  "author": "WhiteCanvas Dev",
+  "description": "動画を AI で高画質にしたコピーを作ります。アニメ・実写向けの拡大とノイズ除去、フレーム補間に対応します。元のファイルは変えません。",
+  "version": "0.1.0",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-enhance/releases/download/v0.1.0/video-enhance-0.1.0.wce",
+  "sha256": "a1590bc94d86ce638d9bab0fed8611490a738b8e215b1f712662dce4dd34e8bd",
+  "size": 2136218,
+  "minAppVersion": "0.1.0",
+  "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-enhance",
+  "repo": "WhiteCanvas-dev/WhiteCanvas-ext-video-enhance",
+  "type": "extension",
+  "category": "extras",
+  "source": "official",
+  "contentSha256": "ab544026e9d7deda0f08cc18bebf55bbfddc19713ff2be3ca37d877b5f2f5649",
+  "runtime": "hybrid",
+  "platforms": [
+    "windows"
+  ],
+  "permissions": [
+    "media:read",
+    "media:replace",
+    "ffmpeg:exec",
+    "thumb:write"
+  ],
+  "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"5\" width=\"14\" height=\"14\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M17 10l4-2.5v9L17 14\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M10 8.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z\" fill=\"currentColor\"/></svg>",
+  "i18n": {
+    "en": {
+      "name": "AI Video Enhance",
+      "description": "Makes a sharper copy of a video with AI. Supports upscaling and denoising for anime and live action, and frame interpolation. The original file is not changed."
+    },
+    "ja": {
+      "name": "AI 高画質化",
+      "description": "動画を AI で高画質にしたコピーを作ります。アニメ・実写向けの拡大とノイズ除去、フレーム補間に対応します。元のファイルは変えません。"
+    }
+  },
+  "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-video-enhance/main/README.md",
+  "readmeLocales": [
+    "ja"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-enhance/releases/download/v0.1.0/video-enhance-0.1.0.wce",
+      "sha256": "a1590bc94d86ce638d9bab0fed8611490a738b8e215b1f712662dce4dd34e8bd",
+      "size": 2136218,
+      "minAppVersion": "0.1.0"
+    }
+  ]
+}

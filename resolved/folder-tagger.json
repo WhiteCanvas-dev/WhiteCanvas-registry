@@ -1,0 +1,45 @@
+{
+  "id": "folder-tagger",
+  "name": "Folder Tagger",
+  "author": "WhiteCanvas Dev",
+  "description": "フォルダを選んで、中のファイルにまとめてタグを付けます。条件を保存して、あとから何度でも付け直せます。",
+  "version": "0.1.0",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-folder-tagger/releases/download/v0.1.0/folder-tagger-0.1.0.wce",
+  "sha256": "bfb3cd0404474955522d0e210bd3d22589a2f9bfd36ccaf628d2f020e129d36c",
+  "size": 33423,
+  "minAppVersion": "0.1.0",
+  "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-folder-tagger",
+  "repo": "WhiteCanvas-dev/WhiteCanvas-ext-folder-tagger",
+  "type": "extension",
+  "category": "extras",
+  "source": "official",
+  "contentSha256": "f660dd955ec548c6f39d6ac24f7d1c6955f66f5abe24f3e3bff27b6a3d5e80eb",
+  "permissions": [
+    "media:read",
+    "tags:write"
+  ],
+  "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M13 12h4.5l-1.5-1.5M9 15l2-2\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
+  "i18n": {
+    "en": {
+      "name": "Folder Tagger",
+      "description": "Pick folders and tag everything inside them at once. Save the conditions and apply them again whenever you like."
+    },
+    "ja": {
+      "name": "フォルダでタグ付け",
+      "description": "フォルダを選んで、中のファイルにまとめてタグを付けます。条件を保存して、あとから何度でも付け直せます。"
+    }
+  },
+  "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-folder-tagger/main/README.md",
+  "readmeLocales": [
+    "ja"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-folder-tagger/releases/download/v0.1.0/folder-tagger-0.1.0.wce",
+      "sha256": "bfb3cd0404474955522d0e210bd3d22589a2f9bfd36ccaf628d2f020e129d36c",
+      "size": 33423,
+      "minAppVersion": "0.1.0"
+    }
+  ]
+}
