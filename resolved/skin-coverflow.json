@@ -3,17 +3,17 @@
   "name": "CoverFlow",
   "author": "WhiteCanvas",
   "description": "選んだアイテムを中央に大きく出し、左右を 3D で並べて横に流して選ぶスキン。",
-  "version": "0.3.2",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.3.2/skin-coverflow-0.3.2.wce",
-  "sha256": "bf3ef904ecd140c56ac8f70dd33089e88ffe0bfa0b2b1adf74c0d2e277d06dda",
-  "size": 340290,
+  "version": "0.3.3",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.3.3/skin-coverflow-0.3.3.wce",
+  "sha256": "13fc0dd0223dfb10e51073bfe1425c1658ffae28e4f65bf68a3245379da56a65",
+  "size": 338917,
   "minAppVersion": "0.1.0",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow",
   "repo": "WhiteCanvas-dev/WhiteCanvas-skin-coverflow",
   "type": "skin",
   "category": "skins",
   "source": "official",
-  "contentSha256": "7905b835cd58e3a2c85e83d941a58ef759a8eda6847196f8b5c573fbc70f5671",
+  "contentSha256": "58544b057504886de0dc0855b378ca87a21027ca2425e6ef33573a2d0e6bfdec",
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"3\" fill=\"#05060a\"/><path d=\"M2.5 8 7 9.5v5L2.5 16z\" fill=\"#3b4a7a\"/><path d=\"M21.5 8 17 9.5v5l4.5 1.5z\" fill=\"#3b4a7a\"/><rect x=\"8\" y=\"6\" width=\"8\" height=\"10\" rx=\"1\" fill=\"#7aa2ff\"/><rect x=\"8\" y=\"17\" width=\"8\" height=\"2\" rx=\"1\" fill=\"#7aa2ff\" opacity=\".3\"/></svg>",
   "i18n": {
     "en": {
@@ -29,6 +29,13 @@
   ],
   "versions": [
     {
+      "version": "0.3.3",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.3.3/skin-coverflow-0.3.3.wce",
+      "sha256": "13fc0dd0223dfb10e51073bfe1425c1658ffae28e4f65bf68a3245379da56a65",
+      "size": 338917,
+      "minAppVersion": "0.1.0"
+    },
+    {
       "version": "0.3.2",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.3.2/skin-coverflow-0.3.2.wce",
       "sha256": "bf3ef904ecd140c56ac8f70dd33089e88ffe0bfa0b2b1adf74c0d2e277d06dda",
@@ -40,13 +47,6 @@
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.3.1/skin-coverflow-0.3.1.wce",
       "sha256": "4578523c0eeaae23f0d0277b3374475bdf1234aff83edda83c59a8ef84741f63",
       "size": 340312,
-      "minAppVersion": "0.1.0"
-    },
-    {
-      "version": "0.3.0",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.3.0/skin-coverflow-0.3.0.wce",
-      "sha256": "944a70fcfbd6db1d27ba0199390e1e40e3ccd176242761feb9307c5c9e9d3793",
-      "size": 337433,
       "minAppVersion": "0.1.0"
     }
   ]
