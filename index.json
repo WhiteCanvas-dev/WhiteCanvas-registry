@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T08:51:05.042Z",
+  "updated_at": "2026-12-10T10:25:25.848Z",
   "extensions": [
     {
       "id": "archive-pack",
@@ -1323,17 +1323,17 @@
       "name": "Cinema",
       "author": "WhiteCanvas",
       "description": "動画のコレクション向けの、動画配信サービスのようなスキン。",
-      "version": "0.9.7",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.9.7/skin-cinema-0.9.7.wce",
-      "sha256": "9363c6e0af8bc6a58ecfac8b53cacfcf6a25677f5342f5cf5ddfd2f40be02cf3",
-      "size": 205790,
+      "version": "0.9.8",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.9.8/skin-cinema-0.9.8.wce",
+      "sha256": "04ba931c7b30992c8e18db42c68abc6356c77a1aa944b569f4c8229af595bda5",
+      "size": 205781,
       "minAppVersion": "0.1.0",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema",
       "repo": "WhiteCanvas-dev/WhiteCanvas-skin-cinema",
       "type": "skin",
       "category": "skins",
       "source": "official",
-      "contentSha256": "3bcac025ff49310dd76950ac0b5b8671c362804a97310d21e25f668a8d45c932",
+      "contentSha256": "9d39af25347f86fc54466e7262049bfcd0a26988eceb410c0f223c10449d5b21",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"3\" fill=\"#0a0a0a\"/><polygon points=\"9,7 19,12 9,17\" fill=\"#e53935\"/></svg>",
       "i18n": {
         "en": {
@@ -1349,24 +1349,10 @@
       ],
       "versions": [
         {
-          "version": "0.9.7",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.9.7/skin-cinema-0.9.7.wce",
-          "sha256": "9363c6e0af8bc6a58ecfac8b53cacfcf6a25677f5342f5cf5ddfd2f40be02cf3",
-          "size": 205790,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.9.6",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.9.6/skin-cinema-0.9.6.wce",
-          "sha256": "e070473031c284c0ec866e11832b8e7fe38c1c2f7b6f8577ebc199697d80e144",
-          "size": 203727,
-          "minAppVersion": "0.1.0"
-        },
-        {
-          "version": "0.9.3",
-          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.9.3/skin-cinema-0.9.3.wce",
-          "sha256": "968cd839ddf8b2b4cf951577ae41dfc176f8b5f2ea60b0d2f1dd4175849db270",
-          "size": 200787,
+          "version": "0.9.8",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-cinema/releases/download/v0.9.8/skin-cinema-0.9.8.wce",
+          "sha256": "04ba931c7b30992c8e18db42c68abc6356c77a1aa944b569f4c8229af595bda5",
+          "size": 205781,
           "minAppVersion": "0.1.0"
         }
       ]
