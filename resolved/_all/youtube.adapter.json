@@ -1,0 +1,72 @@
+[
+  {
+    "version": "2.4.11",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.11/youtube.adapter-2.4.11.wce",
+    "sha256": "dffe49403c078ac96497db679224a1f0db4adf3e1a987e076d0952b05100c97c",
+    "size": 11478,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "2.4.10",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.10/youtube.adapter-2.4.10.wce",
+    "sha256": "87d8eead3565040b4d2c76a9e1343ae136a3669e3fe9c6691fb2a8b66acf85a1",
+    "size": 11724,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "2.4.9",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.9/youtube.adapter-2.4.9.wce",
+    "sha256": "c30a9514726428ecde9893ea7c74342511a4983a0fe39f354aac1aa251f5f44c",
+    "size": 11690,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "2.4.8",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.8/youtube.adapter-2.4.8.wce",
+    "sha256": "3c2d596931207ecd87ee20d198c3121c5e56a9f4795850a1b3edb6c578bc4e94",
+    "size": 11496,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "2.4.7",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.7/youtube.adapter-2.4.7.wce",
+    "sha256": "6ea65669a82e64566ea1bbc2706b5dbc1d05681938e1e101a59c9122f979a9f7",
+    "size": 10936,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "2.4.6",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.6/youtube.adapter-2.4.6.wce",
+    "sha256": "986f9f1385d11dd82aa1b65aa9108d364d93220c7417d0d5ad33843ce3f2fc7f",
+    "size": 10784,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "2.4.5",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.5/youtube.adapter-2.4.5.wce",
+    "sha256": "f542166ba78f87a2589d238cea76aecfa7c28abeec274007de8da058e4d63b6d",
+    "size": 8815,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "2.4.4",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.4/youtube.adapter-2.4.4.wce",
+    "sha256": "22c844858a45874ee587309c6687aa5ad0b21af5a93fa81c0b1545ccf6d7781f",
+    "size": 7807,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "2.4.3",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.3/youtube.adapter-2.4.3.wce",
+    "sha256": "074b7f972e0f29dba758fd659290d7eb224e9c91e91517e9673a8a6ef1bad6db",
+    "size": 5940,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "2.4.2",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-youtube.adapter/releases/download/v2.4.2/youtube.adapter-2.4.2.wce",
+    "sha256": "32eb76c58ba2f0e9e7c1cb388336348238752f76b607af2151fc8ab8d581e2fd",
+    "size": 3263,
+    "minAppVersion": "0.1.0"
+  }
+]

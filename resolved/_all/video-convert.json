@@ -1,0 +1,51 @@
+[
+  {
+    "version": "0.1.11",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert/releases/download/v0.1.11/video-convert-0.1.11.wce",
+    "sha256": "337442e6b52c1326e8b6e1c46f274035c29cc82f1171addfbcf222bd69e45c83",
+    "size": 107800,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.10",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert/releases/download/v0.1.10/video-convert-0.1.10.wce",
+    "sha256": "4cc5c3501476e942bad1dcbf0b380b69c7c3dddbbfabc4743d41004246d6aa9c",
+    "size": 107984,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.9",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert/releases/download/v0.1.9/video-convert-0.1.9.wce",
+    "sha256": "6af02bc440a9600998eb107cf0cdb9bfadbc75a5e3180553f7cfac35b9df464b",
+    "size": 60846,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.8",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert/releases/download/v0.1.8/video-convert-0.1.8.wce",
+    "sha256": "4f8d549fd948e2dbc3d5abad00a93ad9327a7cd296b336078ca7bcbcfb91dac9",
+    "size": 60000,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.7",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert/releases/download/v0.1.7/video-convert-0.1.7.wce",
+    "sha256": "144bfd5f60d28439f1402b9de9588444abfa95827331d6b3d39c878706f5f557",
+    "size": 59647,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.6",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert/releases/download/v0.1.6/video-convert-0.1.6.wce",
+    "sha256": "ddf529b9245c0ad37aea445ece2a7252b65ef34cf678ac9b6c2282a7e9bae587",
+    "size": 59548,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.5",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-video-convert/releases/download/v0.1.5/video-convert-0.1.5.wce",
+    "sha256": "0c5645153d99223dabe1f6cd02edaaa0ec0e4785ffa62e0fe9468b228fa1b552",
+    "size": 57447,
+    "minAppVersion": "0.1.0"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "version": "0.1.7",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/releases/download/v0.1.7/claude.provider-0.1.7.wce",
+    "sha256": "c479e3383ab033cdfe7fa94af4795e28228f320cd57e8b065b6c76bdc2d9fc18",
+    "size": 9150,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.6",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/releases/download/v0.1.6/claude.provider-0.1.6.wce",
+    "sha256": "0f718a24a4c907d6c051badd3506fdce06fbee3f45e519433ce5f692e339d8e4",
+    "size": 9290,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.5",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/releases/download/v0.1.5/claude.provider-0.1.5.wce",
+    "sha256": "e06671a2289dafbda7aa18954ed07c2d7bb970cf11cc85288caa4600d2dd3d69",
+    "size": 9132,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.4",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/releases/download/v0.1.4/claude.provider-0.1.4.wce",
+    "sha256": "40895754f5b17d2f23d1362b4a158a939efdc58b4c85cbe6b5cb3b87001de1a8",
+    "size": 8636,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.3",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-claude.provider/releases/download/v0.1.3/claude.provider-0.1.3.wce",
+    "sha256": "08fa361a683903f1dab40ad6760056bb37bd875d4d940c3615006bea8795cd3c",
+    "size": 5413,
+    "minAppVersion": "0.1.0"
+  }
+]

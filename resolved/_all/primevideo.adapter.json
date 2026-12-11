@@ -1,0 +1,23 @@
+[
+  {
+    "version": "0.1.4",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-primevideo.adapter/releases/download/v0.1.4/primevideo.adapter-0.1.4.wce",
+    "sha256": "aaad1718ba9230b3bc34535a30ad4817afac58de11bea651d8e997ee8fda5a5e",
+    "size": 14789,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.3",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-primevideo.adapter/releases/download/v0.1.3/primevideo.adapter-0.1.3.wce",
+    "sha256": "c08e991d2e8949f126e411a07e300b1e0f040ffe9616a12d743a2cecb3f377cb",
+    "size": 14786,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.2",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-primevideo.adapter/releases/download/v0.1.2/primevideo.adapter-0.1.2.wce",
+    "sha256": "216f0cadfce962e9b64c057a623e298f953c7c848a9669e1c0e51e959803a3fb",
+    "size": 14827,
+    "minAppVersion": "0.1.0"
+  }
+]

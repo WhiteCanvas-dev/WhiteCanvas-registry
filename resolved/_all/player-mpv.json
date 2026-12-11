@@ -1,0 +1,9 @@
+[
+  {
+    "version": "0.3.2",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-player-mpv/releases/download/v0.3.2/player-mpv-0.3.2.wce",
+    "sha256": "2dddcd004d3ee72c0658491cc9cbf7829e17e3f28a308bc7c53da6db848716b6",
+    "size": 22076217,
+    "minAppVersion": "0.1.0"
+  }
+]

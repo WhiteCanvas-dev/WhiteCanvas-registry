@@ -1,0 +1,51 @@
+[
+  {
+    "version": "1.5.1",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.5.1/ai-meta-a1111-1.5.1.wce",
+    "sha256": "e407123dfe527a3a5d95333856f78352894ab2d4dad3833f11e22c41ee97cbde",
+    "size": 261373,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "1.5.0",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.5.0/ai-meta-a1111-1.5.0.wce",
+    "sha256": "fcadc9607dcc9c84421ec0a16d8e30ae84555cb37f5b81ce055d8a939bdb9ae4",
+    "size": 261352,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "1.4.4",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.4.4/ai-meta-a1111-1.4.4.wce",
+    "sha256": "8a79f36be7467782ce17450342aa8e52bc7e18e5dde0c646b7bb3a797e3385ef",
+    "size": 260997,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "1.4.3",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.4.3/ai-meta-a1111-1.4.3.wce",
+    "sha256": "5caff6313a49a81827ae427d100572731c7ee0bb96f4e8f4a73d6a297cb4d65f",
+    "size": 260679,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "1.4.2",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.4.2/ai-meta-a1111-1.4.2.wce",
+    "sha256": "e5cbd7a8340c3d38488f0ffb59e8fa99416bcd99c0cfd19b3b5f1c02eb01c3a3",
+    "size": 260466,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "1.4.1",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.4.1/ai-meta-a1111-1.4.1.wce",
+    "sha256": "af8097c91165a8878b4c1904861560c8bd7c39841d37b934951a6cffdb2bba19",
+    "size": 259397,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "1.4.0",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-meta-a1111/releases/download/v1.4.0/ai-meta-a1111-1.4.0.wce",
+    "sha256": "8bd198afdaf33f8d54203682c55c6f7bd953ddcb042e2845341354fbbe8b26f1",
+    "size": 14700,
+    "minAppVersion": "0.1.0"
+  }
+]

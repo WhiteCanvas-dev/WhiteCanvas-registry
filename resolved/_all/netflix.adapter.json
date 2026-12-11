@@ -1,0 +1,23 @@
+[
+  {
+    "version": "0.1.4",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-netflix.adapter/releases/download/v0.1.4/netflix.adapter-0.1.4.wce",
+    "sha256": "3645779831a2f7c301deab6ab10f9e405e3ef6daa7adee5bad5684d6c33bffb1",
+    "size": 11604,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.3",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-netflix.adapter/releases/download/v0.1.3/netflix.adapter-0.1.3.wce",
+    "sha256": "a82f3a5b7506431d2fbd02b199ccbfb9819c83752b9bd5bbe8e48e6150ad705d",
+    "size": 11604,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.2",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-netflix.adapter/releases/download/v0.1.2/netflix.adapter-0.1.2.wce",
+    "sha256": "73108471e6983224a73b500e83ac8f05b42ddead9044efadfa3b0afd39685f1c",
+    "size": 11647,
+    "minAppVersion": "0.1.0"
+  }
+]

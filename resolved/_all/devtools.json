@@ -1,0 +1,51 @@
+[
+  {
+    "version": "0.6.6",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/releases/download/v0.6.6/devtools-0.6.6.wce",
+    "sha256": "9ccbfc30cc372c1c7386507030b7f8f70cf81db8d006c964e3c897f60201ba3b",
+    "size": 78759,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.6.5",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/releases/download/v0.6.5/devtools-0.6.5.wce",
+    "sha256": "4adfccbf9fc4dabcb8bf3b0a8d80245abcf3d868cab98f41d46b474a8cc37b25",
+    "size": 78731,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.6.4",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/releases/download/v0.6.4/devtools-0.6.4.wce",
+    "sha256": "7bf547587217ebea1af6e6d37a4729cf1fbb4f6e426f8f284897b0b330db212a",
+    "size": 9070,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.6.3",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/releases/download/v0.6.3/devtools-0.6.3.wce",
+    "sha256": "b73a969237b2d30f712e1a9cb05abfd7b0725235a4d4f05a9a8d561ab37b1334",
+    "size": 8437,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.6.2",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/releases/download/v0.6.2/devtools-0.6.2.wce",
+    "sha256": "6352a653598a12a9f6117ed76e4cd5a1085073d7464926fc9d2735bd273bacc4",
+    "size": 6842,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.6.1",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/releases/download/v0.6.1/devtools-0.6.1.wce",
+    "sha256": "8aacf9d61c523d1340e0dc5bfd2681d3ad527206e37501064ebeada2dc369554",
+    "size": 5884,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.6.0",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-devtools/releases/download/v0.6.0/devtools-0.6.0.wce",
+    "sha256": "76d32a0b433badb0de75f838ad763c5ce34b8fa9a4b4406542b721632686dd08",
+    "size": 4797,
+    "minAppVersion": "0.1.0"
+  }
+]

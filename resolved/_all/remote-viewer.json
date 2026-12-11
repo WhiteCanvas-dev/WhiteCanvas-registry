@@ -1,0 +1,37 @@
+[
+  {
+    "version": "0.1.16",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/releases/download/v0.1.16/remote-viewer-0.1.16.wce",
+    "sha256": "755eaa970c2deeec61f1df89736bd8e44442132b8014c9d7677f8cfcbbb4b11a",
+    "size": 1603000,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.15",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/releases/download/v0.1.15/remote-viewer-0.1.15.wce",
+    "sha256": "50115e379bdc0036f90f06674522ae2b07c287a9555d1a3522213df1c985dec9",
+    "size": 1578242,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.14",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/releases/download/v0.1.14/remote-viewer-0.1.14.wce",
+    "sha256": "576ad93d51045c33d8f578b8737039b341f75f05fa1d1bb624b3eddc9b5c46e6",
+    "size": 1578510,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.13",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/releases/download/v0.1.13/remote-viewer-0.1.13.wce",
+    "sha256": "e59316299ac94809648b6d6953fba7f2cc282efc671bcec5672be9c02f601f0f",
+    "size": 1365652,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.12",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-remote-viewer/releases/download/v0.1.12/remote-viewer-0.1.12.wce",
+    "sha256": "de49df0e36ca18df94976ef1c49568de2d114ab53a4280d6b03903e1004fb57a",
+    "size": 1364275,
+    "minAppVersion": "0.1.0"
+  }
+]

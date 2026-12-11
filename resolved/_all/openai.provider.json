@@ -1,0 +1,37 @@
+[
+  {
+    "version": "0.1.7",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-openai.provider/releases/download/v0.1.7/openai.provider-0.1.7.wce",
+    "sha256": "049e96a478cedbc5cf3285b5f579f4dcc39d405fd6ce5a6a33cbb0e32393a171",
+    "size": 10454,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.6",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-openai.provider/releases/download/v0.1.6/openai.provider-0.1.6.wce",
+    "sha256": "5ef6585887642b72f41a5f95b76a791bc85ffef70c60787c0c23507981f118c7",
+    "size": 10507,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.5",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-openai.provider/releases/download/v0.1.5/openai.provider-0.1.5.wce",
+    "sha256": "7074cf7e9cbed072cf9578b9a8c60714163bbe8b5abdf9bf20497d1f4c3aa2b4",
+    "size": 10318,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.4",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-openai.provider/releases/download/v0.1.4/openai.provider-0.1.4.wce",
+    "sha256": "dc6ef22170cc735947b5d0587751f21e59374e065ca91b711199afc2624a3c7b",
+    "size": 9231,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.3",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-openai.provider/releases/download/v0.1.3/openai.provider-0.1.3.wce",
+    "sha256": "4e4bbc2934a9dc1bf9f095b6b6e3bbc320a130c864e7528c1b2e3d441cbbe6cd",
+    "size": 5520,
+    "minAppVersion": "0.1.0"
+  }
+]

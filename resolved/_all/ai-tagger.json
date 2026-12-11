@@ -1,0 +1,44 @@
+[
+  {
+    "version": "0.2.5",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/releases/download/v0.2.5/ai-tagger-0.2.5.wce",
+    "sha256": "c27eb200759eae22fc6c75fa5181367bb2518411f3ae40b83a0dfa18b8e190cb",
+    "size": 159567,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.2.4",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/releases/download/v0.2.4/ai-tagger-0.2.4.wce",
+    "sha256": "8bcba51dc9209e6c27846816fc927d1392ee9e203c61a6e89a7736216c09396c",
+    "size": 159726,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.2.3",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/releases/download/v0.2.3/ai-tagger-0.2.3.wce",
+    "sha256": "29f594375bda8a67f09124491d4c9fc74752639b48269b1ef8ddbad4e83b3748",
+    "size": 159303,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.2.2",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/releases/download/v0.2.2/ai-tagger-0.2.2.wce",
+    "sha256": "f73fe2b72e4eedf0084edb841011075ac210038b815345cbcd193e272f7ddfd3",
+    "size": 159052,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.2.1",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/releases/download/v0.2.1/ai-tagger-0.2.1.wce",
+    "sha256": "978342d32c97883fed0753bafce9d0bfda79d9f28f0a99ee039a1a426b7632c6",
+    "size": 156377,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.2.0",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-tagger/releases/download/v0.2.0/ai-tagger-0.2.0.wce",
+    "sha256": "b98aa62ee50b25df5e64dff9e0896bd43432675a3c39c810a53aa300415137fe",
+    "size": 14311,
+    "minAppVersion": "0.1.0"
+  }
+]

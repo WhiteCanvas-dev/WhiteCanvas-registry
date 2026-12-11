@@ -1,0 +1,30 @@
+[
+  {
+    "version": "0.1.3",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-saved-views/releases/download/v0.1.3/saved-views-0.1.3.wce",
+    "sha256": "12613d2f5402a679a234eb636e757b56eb47c4deefd2934723b29a81122e26c1",
+    "size": 170962,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.2",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-saved-views/releases/download/v0.1.2/saved-views-0.1.2.wce",
+    "sha256": "b0c8b0a716d6416539a138e77a1ecf869734da8ca90008a47047d45fe6300212",
+    "size": 171136,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.1",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-saved-views/releases/download/v0.1.1/saved-views-0.1.1.wce",
+    "sha256": "88f2bea87d456bad65a08ca3e1a2cddd4f3b04de27d18ae4072e2789b8c5b54d",
+    "size": 170426,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.0",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-saved-views/releases/download/v0.1.0/saved-views-0.1.0.wce",
+    "sha256": "962ca0f1e802e3f4a632743ec0aebb858cb7ee71dd2b23a9f29b01f09c8e2937",
+    "size": 22319,
+    "minAppVersion": "0.1.0"
+  }
+]

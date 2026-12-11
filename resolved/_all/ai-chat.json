@@ -1,0 +1,44 @@
+[
+  {
+    "version": "0.1.8",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/releases/download/v0.1.8/ai-chat-0.1.8.wce",
+    "sha256": "a003b11438505818c2710920e6b03f2ed89ce1e8abeb021fa940c1e369acd77e",
+    "size": 271851,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.7",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/releases/download/v0.1.7/ai-chat-0.1.7.wce",
+    "sha256": "ec7348dd1c41311ef2c1b32533857a86eabde6055b134b8e8179c8e00e55eb06",
+    "size": 271948,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.6",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/releases/download/v0.1.6/ai-chat-0.1.6.wce",
+    "sha256": "399ff02f6208768af885c691284c199d9db89a95e79deb4efe4a427d43208622",
+    "size": 271682,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.5",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/releases/download/v0.1.5/ai-chat-0.1.5.wce",
+    "sha256": "070e2172f22c7a9b2b18415a5d7b784813be3560482ed204ba8dc70d16e811c1",
+    "size": 271474,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.4",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/releases/download/v0.1.4/ai-chat-0.1.4.wce",
+    "sha256": "53453d979df614dea4b88c031b8b98fa3b0c2f89d3ff6fcd83434cc44dad5c9a",
+    "size": 270859,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.3",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-ai-chat/releases/download/v0.1.3/ai-chat-0.1.3.wce",
+    "sha256": "6908f5b1df7e16cffd28c965bf45037683faa99b96a070dd407db8f7d4545b84",
+    "size": 12496,
+    "minAppVersion": "0.1.0"
+  }
+]
