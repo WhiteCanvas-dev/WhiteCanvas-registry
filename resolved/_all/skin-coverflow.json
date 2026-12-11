@@ -1,0 +1,100 @@
+[
+  {
+    "version": "0.3.3",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.3.3/skin-coverflow-0.3.3.wce",
+    "sha256": "13fc0dd0223dfb10e51073bfe1425c1658ffae28e4f65bf68a3245379da56a65",
+    "size": 338917,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.3.2",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.3.2/skin-coverflow-0.3.2.wce",
+    "sha256": "bf3ef904ecd140c56ac8f70dd33089e88ffe0bfa0b2b1adf74c0d2e277d06dda",
+    "size": 340290,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.3.1",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.3.1/skin-coverflow-0.3.1.wce",
+    "sha256": "4578523c0eeaae23f0d0277b3374475bdf1234aff83edda83c59a8ef84741f63",
+    "size": 340312,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.3.0",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.3.0/skin-coverflow-0.3.0.wce",
+    "sha256": "944a70fcfbd6db1d27ba0199390e1e40e3ccd176242761feb9307c5c9e9d3793",
+    "size": 337433,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.2.1",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.2.1/skin-coverflow-0.2.1.wce",
+    "sha256": "7c4ac026b30173bd186e3f9faef3a6073bb14abb717b77239664f8028201c12d",
+    "size": 322353,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.2.0",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.2.0/skin-coverflow-0.2.0.wce",
+    "sha256": "11178f782f394a748a4c6a59bc4d45c1f948ae8f2ad492a9a5823a18167a3a4b",
+    "size": 321968,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.9",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.9/skin-coverflow-0.1.9.wce",
+    "sha256": "780db74c6cb89d1240b2b1e975fbc2ff2ef52770038408d74ad3287c70bb57ba",
+    "size": 320507,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.8",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.8/skin-coverflow-0.1.8.wce",
+    "sha256": "80f50e87259032ef056b430f7d10ed9620cf05bce3054e99bb11420e7846be84",
+    "size": 320697,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.7",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.7/skin-coverflow-0.1.7.wce",
+    "sha256": "3610866fb73347a8e2984ed6b900046e0ac0cc9574311d3a89542bdb79085e11",
+    "size": 312019,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.6",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.6/skin-coverflow-0.1.6.wce",
+    "sha256": "0a0682b1a8e29d2340f6cb85b2d33dacb3e1df918b81aea414ab9c46f1481147",
+    "size": 310878,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.5",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.5/skin-coverflow-0.1.5.wce",
+    "sha256": "1413447c47543e17ff8b5c773ed7b80798ed4bba2ea07ce42a3a386cfe370477",
+    "size": 310688,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.4",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.4/skin-coverflow-0.1.4.wce",
+    "sha256": "d6c4a1f5d08cf6a3cdb135f5e1bd7e52d25fe3302a05401322e8ca15f1d70de1",
+    "size": 310888,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.3",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.3/skin-coverflow-0.1.3.wce",
+    "sha256": "d6eef09d0fb56d38e2e3363f09b78bf325a6a65b4942a1892a66258d295a8c5a",
+    "size": 310565,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.2",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-coverflow/releases/download/v0.1.2/skin-coverflow-0.1.2.wce",
+    "sha256": "7f64918e67bb832d176eb29dd76d053708371cf6d807d9b128a091106492b53c",
+    "size": 309744,
+    "minAppVersion": "0.1.0"
+  }
+]

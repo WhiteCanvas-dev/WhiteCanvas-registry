@@ -1,0 +1,51 @@
+[
+  {
+    "version": "0.1.7",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.7/wd.tagger-0.1.7.wce",
+    "sha256": "630abf27935d5bd1e0fe6e8c2a0328ac89c9d017835755155c41df2f45d9fd3f",
+    "size": 1843286,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.6",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.6/wd.tagger-0.1.6.wce",
+    "sha256": "e8cc320bda13bdc42ce29b8ab3b5edb9e9dca55e80544288e516fc5ef9fdaca2",
+    "size": 1843338,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.5",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.5/wd.tagger-0.1.5.wce",
+    "sha256": "3e7bc4b1c871a2878a2d6fbc1d51c50630ebb72bf6d639ec85760e555bfcfd09",
+    "size": 1821536,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.4",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.4/wd.tagger-0.1.4.wce",
+    "sha256": "d9207ad3b5473ff9ebcd9f22eff7025c360f91c6ac31878f4cfcc4045ab59b39",
+    "size": 1821332,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.3",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.3/wd.tagger-0.1.3.wce",
+    "sha256": "5513aa2b3cc71723cc200706d83e6a77e4a6231d601528815bdc30e832489d70",
+    "size": 1821069,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.2",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.2/wd.tagger-0.1.2.wce",
+    "sha256": "ba10e5b0354d93bb488547b84c5a36a87a583966c034d253645d91a903f8c1f9",
+    "size": 1817198,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.1",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wd.tagger/releases/download/v0.1.1/wd.tagger-0.1.1.wce",
+    "sha256": "68a3e8dbce01f1598d9588d07c2cd2dfb6e2327a75621e52fcef923ebe5878d8",
+    "size": 1833934,
+    "minAppVersion": "0.1.0"
+  }
+]

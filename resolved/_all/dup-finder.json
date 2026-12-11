@@ -1,0 +1,44 @@
+[
+  {
+    "version": "0.4.0",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.4.0/dup-finder-0.4.0.wce",
+    "sha256": "f7cebc1500c140822208e5518714fb9746a838b3d163c52c4cb6372e2a557f5a",
+    "size": 72474,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.3.4",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.4/dup-finder-0.3.4.wce",
+    "sha256": "41d5e89901a3132670e9d320715ad0c71b0056fc3688f5950b8af2215948eb41",
+    "size": 65343,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.3.3",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.3/dup-finder-0.3.3.wce",
+    "sha256": "bd9124e804766e78083d8fe9a7e94b421ea4ba9958c79652ebbe5396b12e54f1",
+    "size": 65577,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.3.2",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.2/dup-finder-0.3.2.wce",
+    "sha256": "b8853c6f2ea7754a47587ad48a1ecaf4ccd8abff08abbd0f9b6e59f8307bf58c",
+    "size": 65313,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.3.1",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.1/dup-finder-0.3.1.wce",
+    "sha256": "dd28636e92cb63fae00eeb6e319546b88de6baae9f17349b63e2728d71fab7d3",
+    "size": 65106,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.3.0",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-dup-finder/releases/download/v0.3.0/dup-finder-0.3.0.wce",
+    "sha256": "c6cfce880a467880dfe1792e06f0758213ae333736fe5969a06df930aa052a3f",
+    "size": 14723,
+    "minAppVersion": "0.1.0"
+  }
+]

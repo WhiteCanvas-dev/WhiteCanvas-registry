@@ -1,0 +1,93 @@
+[
+  {
+    "version": "0.4.6",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.4.6/skin-archive-0.4.6.wce",
+    "sha256": "1c2c13d7bb0e8111a06196e9df89b4031d5a18340985e1d8a7295677bb7d287b",
+    "size": 1115706,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.4.4",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.4.4/skin-archive-0.4.4.wce",
+    "sha256": "a769e9b1ce53ea718f02466f0f4eb2f13ab23a00947a8678936c746add5bee6c",
+    "size": 1109482,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.4.3",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.4.3/skin-archive-0.4.3.wce",
+    "sha256": "49f84ce962fdcbce0129ffc717ff0035b109cd967c5095166ac1c8b541bfe137",
+    "size": 1109495,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.4.2",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.4.2/skin-archive-0.4.2.wce",
+    "sha256": "1741a4129959d38b34e7a6f542424a454e5a334266291518facbe494ca161722",
+    "size": 1107823,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.4.1",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.4.1/skin-archive-0.4.1.wce",
+    "sha256": "fb565cd4c73333e91da491721f6bfe1763d1c0cb377f96d6174330e261bb94c4",
+    "size": 1107942,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.4.0",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.4.0/skin-archive-0.4.0.wce",
+    "sha256": "4f8592d06ef4578c4b8fefdd366ff6fc6b77f05861198c777c62434ff15e21dc",
+    "size": 720320,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.3.1",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.3.1/skin-archive-0.3.1.wce",
+    "sha256": "c3946d9fe57aa45d19edd68a15f56563087db6a1ddc34e87d74b83cd835886fc",
+    "size": 708080,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.3.0",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.3.0/skin-archive-0.3.0.wce",
+    "sha256": "a0b22c26fe35e81a160baf598ae9e75225c5b22f5958b0446d3704b7ecb3acf7",
+    "size": 707528,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.2.10",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.2.10/skin-archive-0.2.10.wce",
+    "sha256": "e3a2c8aeec3ec9b6c7b719d2e045398923c3d970c93c001ac5e280a1fb14af7c",
+    "size": 693655,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.2.9",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.2.9/skin-archive-0.2.9.wce",
+    "sha256": "5c6de00d5d73e92f2f44866af8f75ced5678a1e40e9002bca30685db5445f7f5",
+    "size": 693544,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.2.8",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.2.8/skin-archive-0.2.8.wce",
+    "sha256": "44a5c2ee01f68e40e6985730c33e5ff60a95623354a4cce312602b239505d36e",
+    "size": 693344,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.2.7",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.2.7/skin-archive-0.2.7.wce",
+    "sha256": "fcaad35527248ba5a465ed66b9d2285fb6dfeee25f3dfcfe3bcb779ce1827d7b",
+    "size": 691785,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.2.6",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.2.6/skin-archive-0.2.6.wce",
+    "sha256": "a29d3ce422f3a7afa07e7bcbd58d6af13d9ce7609fd15ec8dcc762eb3f38ccf8",
+    "size": 509443,
+    "minAppVersion": "0.1.0"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "version": "0.1.5",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.5/sd-launcher-0.1.5.wce",
+    "sha256": "5ee5ff2d4fefc8405cb6bb9dcbe081c6f87d863d3295d5fd3a71b6b976ab9203",
+    "size": 4670,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.4",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.4/sd-launcher-0.1.4.wce",
+    "sha256": "5786f6031f0a19a501019f422bc90e7346c4e7db0f1306e8b9002b2f0f8031dc",
+    "size": 4614,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.3",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.3/sd-launcher-0.1.3.wce",
+    "sha256": "486050e8ccbc2b01159198dca5ebdbc4f51e0ea0ff8e44708b5c10f6050d7975",
+    "size": 4439,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.2",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.2/sd-launcher-0.1.2.wce",
+    "sha256": "969d0aeba4019785360c2f229dcd75cb05ac58d09310c59bc9b1f0ca75320773",
+    "size": 3985,
+    "minAppVersion": "0.1.0"
+  },
+  {
+    "version": "0.1.1",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.1/sd-launcher-0.1.1.wce",
+    "sha256": "a6dc78cb1e29ccf0d8b1e56f66ed76dddbd43c9644582b96f26f302fa5834d13",
+    "size": 1422,
+    "minAppVersion": "0.1.0"
+  }
+]
