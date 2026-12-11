@@ -8,13 +8,21 @@
 # イベントの author_association は、組織のメンバーシップを非公開にしているメンバーを MEMBER と表さないため使わない
 # （持ち主の PR が閉じられたことがある）。
 #
-# pull_request_target は、フォークからの PR でも書き込みのできるトークンで動く。PR のコードは一切取り出さず、
-# 権限を調べて、閉じてコメントするだけにする（PR の中身を実行すると、外部の人のコードがこのトークンで動いてしまうため）。
+# 30 分ごとに開いている PR を見て閉じる。以前は PR が開いたとき（pull_request_target）に動かしていたが、GitHub は
+# 公開リポジトリで pull_request_target を既定で止めるので、公開（2026-12-10）のあとは起動しなかった。
+# 設定で許すより、外部の PR で動く仕組みを使わない形にした（閉じるまで最大 30 分ほどかかる。外部の PR は滅多に来ない）。
+# PR のコードは一切取り出さず、権限を調べて、閉じてコメントするだけにする。
 name: close-external-prs
 
 on:
-  pull_request_target:
-    types: [opened, reopened]
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+# 2 つが同時に同じ PR を閉じてコメントを 2 回付けないよう、順番に流す
+concurrency:
+  group: close-external-prs
+  cancel-in-progress: false
 
 permissions:
   contents: read
@@ -22,24 +30,26 @@ permissions:
 
 jobs:
   close:
-    # ボット（登録の PR を作る github-actions など）は調べるまでもなく閉じない
-    if: github.event.pull_request.user.type != 'Bot'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Close unless the author can write to this repository
+      - name: Close pull requests from authors who cannot write to this repository
         env:
           GH_TOKEN: ${{ github.token }}
-          PR: ${{ github.event.pull_request.number }}
-          AUTHOR: ${{ github.event.pull_request.user.login }}
           REPO: ${{ github.repository }}
         run: |
-          PERM=$(gh api "repos/$REPO/collaborators/$AUTHOR/permission" --jq .permission 2>/dev/null || echo none)
-          echo "$AUTHOR: $PERM"
-          case "$PERM" in
-            admin|maintain|write) echo "Keeping the pull request open."; exit 0 ;;
-          esac
           FORM="https://github.com/$REPO/issues/new?template=register.yml"
-          gh pr close "$PR" --repo "$REPO" --comment "Thanks for your interest! Registrations are accepted only through the [registration issue form]($FORM): a bot checks your repository and opens the registration pull request for you. Other changes to this repository are made by the maintainers, so this pull request has been closed.
+          BODY="Thanks for your interest! Registrations are accepted only through the [registration issue form]($FORM): a bot checks your repository and opens the registration pull request for you. Other changes to this repository are made by the maintainers, so this pull request has been closed.
 
           ご関心をありがとうございます。登録は [登録の Issue のフォーム]($FORM) からだけ受け付けています（ボットがリポジトリを確かめ、登録の PR を作ります）。それ以外の変更は管理者が行うため、この PR は閉じました。"
+          # ボット（登録の PR を作る github-actions など）は調べるまでもなく閉じない
+          gh pr list --repo "$REPO" --state open --limit 200 --json number,author \
+            --jq '.[] | select(.author.is_bot | not) | "\(.number) \(.author.login)"' |
+          while read -r PR AUTHOR; do
+            PERM=$(gh api "repos/$REPO/collaborators/$AUTHOR/permission" --jq .permission 2>/dev/null || echo none)
+            echo "#$PR $AUTHOR: $PERM"
+            case "$PERM" in
+              admin|maintain|write) continue ;;
+            esac
+            gh pr close "$PR" --repo "$REPO" --comment "$BODY"
+          done
