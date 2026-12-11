@@ -231,7 +231,7 @@ Because of the second rule, even after the latest version starts requiring a new
 
 **Core extensions** (`official.json`): Updated automatically from the WhiteCanvas repository. When an extension's version goes up, the new `.wce` is added to the Releases first, then `official.json` and `index.json` are updated, and finally the old versions that are no longer kept are removed.
 
-**Registered repositories** (`sources/` → `resolved/`): Every 6 hours, and whenever `sources/` changes, the index visits their Releases and picks up what's new. If something can't be picked up (for example, a repository is temporarily unreachable), what was picked up before is kept.
+**Registered repositories** (`sources/` → `resolved/`): Every 6 hours, and whenever `sources/` changes, the index visits their Releases and picks up what's new. If something can't be picked up (for example, a repository is temporarily unreachable), what was picked up before is kept.A `.wce` that was picked up before is not downloaded again (older versions left out of the index are recorded in `resolved/_all/`), so apart from one download when a new version is released, a Release's `.wce` download count roughly shows how many times people installed or updated it.
 
 Either way, every URL in `index.json` can be downloaded at any time.
 
