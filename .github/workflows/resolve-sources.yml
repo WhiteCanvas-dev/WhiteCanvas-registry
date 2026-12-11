@@ -1,6 +1,6 @@
 # 登録されたリポジトリ（sources/）の Release を見に行き、resolved/ と index.json をそろえる。
 #
-#   - 6 時間ごと、手動、sources/ が変わったとき: 取り込んでコミットする
+#   - 6 時間ごと、手動、sources/ が変わったとき、本体の反映が頼んだとき（repository_dispatch）: 取り込んでコミットする
 #   - PR: 登録の内容が正しいか（リポジトリがある・.wce を添付した Release がある・id が合っている）だけ確かめる
 #
 # Action はタグではなくコミットで固定する（タグは後から付け替えられるため）。上げるときは、公式のリリースのコミットと、
@@ -26,6 +26,10 @@ on:
       - 'package.json'
       - 'package-lock.json'
   workflow_dispatch:
+  # 本体の反映（WhiteCanvas の publish-extensions）が、公式の Extension の Release ができたところで頼む。
+  # 6 時間ごとを待たずに、出した版をすぐ一覧に載せるため
+  repository_dispatch:
+    types: [extensions-released]
 
 # index.json を書く build-index と同時に push しないよう、同じ組で順番に流す
 concurrency:
