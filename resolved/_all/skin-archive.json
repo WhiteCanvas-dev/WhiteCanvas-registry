@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.4.7",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.4.7/skin-archive-0.4.7.wce",
+    "sha256": "060f2f612a37342861b46c311d47a284f7e0fba9339fac29ac3d847276901666",
+    "size": 1117271,
+    "minAppVersion": "0.1.0"
+  },
+  {
     "version": "0.4.6",
     "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-archive/releases/download/v0.4.6/skin-archive-0.4.6.wce",
     "sha256": "1c2c13d7bb0e8111a06196e9df89b4031d5a18340985e1d8a7295677bb7d287b",
