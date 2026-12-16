@@ -1,0 +1,47 @@
+{
+  "id": "debug-info",
+  "name": "Debug Info",
+  "author": "WhiteCanvas Dev",
+  "description": "不具合の報告用に、メディアの記録・実際のファイル・サムネイル・表示の設定をまとめてコピーできます。ファイル名やパスは入りません。",
+  "version": "0.2.0",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-debug-info/releases/download/v0.2.0/debug-info-0.2.0.wce",
+  "sha256": "d3212dda20708ac08ca62a9933a59aa2d332403642092d966029b339cc88bb12",
+  "size": 16949,
+  "minAppVersion": "0.1.5",
+  "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-debug-info",
+  "repo": "WhiteCanvas-dev/WhiteCanvas-ext-debug-info",
+  "type": "extension",
+  "category": "bundled",
+  "source": "official",
+  "contentSha256": "4338b19238b2fb2f0f6a33aa13e6f7ccea056c6ca9def6feeb694c18655ca3d3",
+  "permissions": [
+    "media:read",
+    "ffmpeg:exec",
+    "tabs:read",
+    "env:read"
+  ],
+  "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"4\" width=\"14\" height=\"17\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M9 4.5V3h6v1.5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M8.5 10h7M8.5 13.5h7M8.5 17h4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
+  "i18n": {
+    "en": {
+      "name": "Debug Info",
+      "description": "Copy a summary of a media item's record, actual file, thumbnail, and display settings for bug reports. File names and paths are not included."
+    },
+    "ja": {
+      "name": "デバッグ情報",
+      "description": "不具合の報告用に、メディアの記録・実際のファイル・サムネイル・表示の設定をまとめてコピーできます。ファイル名やパスは入りません。"
+    }
+  },
+  "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-debug-info/main/README.md",
+  "readmeLocales": [
+    "ja"
+  ],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-debug-info/releases/download/v0.2.0/debug-info-0.2.0.wce",
+      "sha256": "d3212dda20708ac08ca62a9933a59aa2d332403642092d966029b339cc88bb12",
+      "size": 16949,
+      "minAppVersion": "0.1.5"
+    }
+  ]
+}

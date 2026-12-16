@@ -1,0 +1,9 @@
+[
+  {
+    "version": "0.2.0",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-debug-info/releases/download/v0.2.0/debug-info-0.2.0.wce",
+    "sha256": "d3212dda20708ac08ca62a9933a59aa2d332403642092d966029b339cc88bb12",
+    "size": 16949,
+    "minAppVersion": "0.1.5"
+  }
+]
