@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T03:14:59.030Z",
+  "updated_at": "2026-12-18T03:36:34.378Z",
   "extensions": [
     {
       "id": "archive-pack",
@@ -1462,17 +1462,17 @@
       "name": "Filmstrip",
       "author": "WhiteCanvas",
       "description": "動画を 1 行ずつ、コマの帯と情報で並べる一覧のスキン。開かずに中身を流し見して選べます。",
-      "version": "0.2.0",
-      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-filmstrip/releases/download/v0.2.0/skin-filmstrip-0.2.0.wce",
-      "sha256": "bc246dc7011b3492ceb3dc1df0fb4d9c84a5da8ea29e9da63449c70ef47533d3",
-      "size": 42037,
+      "version": "0.2.1",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-filmstrip/releases/download/v0.2.1/skin-filmstrip-0.2.1.wce",
+      "sha256": "df3588e1243136053dda9db247aae5f2bc41653c71147a15dcc898c8e9aa8872",
+      "size": 42944,
       "minAppVersion": "0.1.4",
       "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-filmstrip",
       "repo": "WhiteCanvas-dev/WhiteCanvas-skin-filmstrip",
       "type": "skin",
       "category": "skins",
       "source": "official",
-      "contentSha256": "0fbdccaf3758575e27bb778101f28aa4b9cbff00144c7edb89aa896b75eb9bcd",
+      "contentSha256": "c1e6e82b1610d4b9b54d9925f312d393c37ec04bc297cd6481eeea9b18654494",
       "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"3\" fill=\"#0c0c0d\"/><rect x=\"3\" y=\"5\" width=\"3.6\" height=\"5\" rx=\".6\" fill=\"#f2b84b\"/><rect x=\"7.2\" y=\"5\" width=\"3.6\" height=\"5\" rx=\".6\" fill=\"#f2b84b\" opacity=\".75\"/><rect x=\"11.4\" y=\"5\" width=\"3.6\" height=\"5\" rx=\".6\" fill=\"#f2b84b\" opacity=\".5\"/><rect x=\"16.4\" y=\"6\" width=\"4.6\" height=\"1.2\" rx=\".6\" fill=\"#8d8d96\"/><rect x=\"16.4\" y=\"8.2\" width=\"3\" height=\"1.2\" rx=\".6\" fill=\"#4a4a52\"/><rect x=\"3\" y=\"14\" width=\"3.6\" height=\"5\" rx=\".6\" fill=\"#f2b84b\" opacity=\".5\"/><rect x=\"7.2\" y=\"14\" width=\"3.6\" height=\"5\" rx=\".6\" fill=\"#f2b84b\" opacity=\".35\"/><rect x=\"11.4\" y=\"14\" width=\"3.6\" height=\"5\" rx=\".6\" fill=\"#f2b84b\" opacity=\".25\"/><rect x=\"16.4\" y=\"15\" width=\"4.6\" height=\"1.2\" rx=\".6\" fill=\"#8d8d96\"/><rect x=\"16.4\" y=\"17.2\" width=\"3\" height=\"1.2\" rx=\".6\" fill=\"#4a4a52\"/></svg>",
       "i18n": {
         "en": {
@@ -1487,6 +1487,13 @@
         "ja"
       ],
       "versions": [
+        {
+          "version": "0.2.1",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-filmstrip/releases/download/v0.2.1/skin-filmstrip-0.2.1.wce",
+          "sha256": "df3588e1243136053dda9db247aae5f2bc41653c71147a15dcc898c8e9aa8872",
+          "size": 42944,
+          "minAppVersion": "0.1.4"
+        },
         {
           "version": "0.2.0",
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-filmstrip/releases/download/v0.2.0/skin-filmstrip-0.2.0.wce",
