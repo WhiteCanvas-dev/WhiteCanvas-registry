@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.2.2",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-filmstrip/releases/download/v0.2.2/skin-filmstrip-0.2.2.wce",
+    "sha256": "cde6d62002cf5ebbe8c15fb12c0b8b6746a9ab3caa9d11d21decf12681293637",
+    "size": 506064,
+    "minAppVersion": "0.1.4"
+  },
+  {
     "version": "0.2.1",
     "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-skin-filmstrip/releases/download/v0.2.1/skin-filmstrip-0.2.1.wce",
     "sha256": "df3588e1243136053dda9db247aae5f2bc41653c71147a15dcc898c8e9aa8872",
