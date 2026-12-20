@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T03:54:54.656Z",
+  "updated_at": "2026-12-20T16:52:33.606Z",
   "extensions": [
     {
       "id": "archive-pack",
@@ -773,6 +773,51 @@
       ]
     },
     {
+      "id": "labels",
+      "name": "Labels",
+      "author": "WhiteCanvas Dev",
+      "description": "「視聴状態」のようなラベルと、その選択肢を自由に作って、1 本ごとに 1 つずつ付けられます。右クリックや右パネルで付け、label: で絞り込めます。",
+      "version": "0.1.0",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-labels/releases/download/v0.1.0/labels-0.1.0.wce",
+      "sha256": "cb4a63909d4059c8bc2583a236ae8a77d6b46648269a25524db5ac7bbbe7619d",
+      "size": 21346,
+      "minAppVersion": "0.1.0",
+      "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-labels",
+      "repo": "WhiteCanvas-dev/WhiteCanvas-ext-labels",
+      "type": "extension",
+      "category": "extras",
+      "source": "official",
+      "contentSha256": "69bd5ef1826a998f146ad6dfa30aa2a49005055f9486bf92e17a4742383f30b4",
+      "permissions": [
+        "metadata:write",
+        "media:read"
+      ],
+      "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3.5 12.2V5a1.5 1.5 0 0 1 1.5-1.5h7.2a1.5 1.5 0 0 1 1.06.44l7.3 7.3a1.5 1.5 0 0 1 0 2.12l-7.2 7.2a1.5 1.5 0 0 1-2.12 0l-7.3-7.3a1.5 1.5 0 0 1-.44-1.06z\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><circle cx=\"8\" cy=\"8\" r=\"1.6\" fill=\"currentColor\"/></svg>",
+      "i18n": {
+        "en": {
+          "name": "Labels",
+          "description": "Make your own labels such as \"Watch status\" with their own choices, and give each item one choice per label. Set them from the right-click menu or the right panel, and filter with label:."
+        },
+        "ja": {
+          "name": "ラベル",
+          "description": "「視聴状態」のようなラベルと、その選択肢を自由に作って、1 本ごとに 1 つずつ付けられます。右クリックや右パネルで付け、label: で絞り込めます。"
+        }
+      },
+      "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-labels/main/README.md",
+      "readmeLocales": [
+        "ja"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-labels/releases/download/v0.1.0/labels-0.1.0.wce",
+          "sha256": "cb4a63909d4059c8bc2583a236ae8a77d6b46648269a25524db5ac7bbbe7619d",
+          "size": 21346,
+          "minAppVersion": "0.1.0"
+        }
+      ]
+    },
+    {
       "id": "netflix.adapter",
       "name": "Netflix Adapter",
       "author": "WhiteCanvas Dev",
@@ -1128,6 +1173,55 @@
       ]
     },
     {
+      "id": "reading-search",
+      "name": "ふりがな・ローマ字で検索",
+      "author": "WhiteCanvas Dev",
+      "description": "名前・フォルダ名・タグを、ひらがな・カタカナ・ローマ字（ヘボン式・訓令式）でも検索できるようにします。「ねこ」「neko」で「猫の一日」が見つかります。読みの辞書（約 10MB）は設定から取ってきます。",
+      "version": "0.1.0",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-reading-search/releases/download/v0.1.0/reading-search-0.1.0.wce",
+      "sha256": "03a635777519e5769e1687eb7eae560b3d044ce51676ab2b2c4f1423a37aeb03",
+      "size": 2048676,
+      "minAppVersion": "0.1.6",
+      "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-reading-search",
+      "repo": "WhiteCanvas-dev/WhiteCanvas-ext-reading-search",
+      "type": "extension",
+      "category": "extras",
+      "source": "official",
+      "contentSha256": "47503be7a2391a2d11d3cc4c1ac9f1fb9e52bf1e079de68fbb9524805d3787d2",
+      "runtime": "hybrid",
+      "platforms": [
+        "windows"
+      ],
+      "permissions": [
+        "media:read",
+        "search:write"
+      ],
+      "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M15 15l5 5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M8 8.5h5M10.5 7v1.5M9 13c1.5-1 2.5-2.6 3-4.5\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\"/></svg>",
+      "i18n": {
+        "en": {
+          "name": "Search by Reading (Kana / Romaji)",
+          "description": "Lets you search names, folder names and tags written in Japanese by their reading: hiragana, katakana or romaji (Hepburn and Kunrei). \"neko\" finds \"猫の一日\". The reading dictionary (about 10 MB) is downloaded from the settings."
+        },
+        "ja": {
+          "name": "ふりがな・ローマ字で検索",
+          "description": "名前・フォルダ名・タグを、ひらがな・カタカナ・ローマ字（ヘボン式・訓令式）でも検索できるようにします。「ねこ」「neko」で「猫の一日」が見つかります。読みの辞書（約 10MB）は設定から取ってきます。"
+        }
+      },
+      "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-reading-search/main/README.md",
+      "readmeLocales": [
+        "ja"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-reading-search/releases/download/v0.1.0/reading-search-0.1.0.wce",
+          "sha256": "03a635777519e5769e1687eb7eae560b3d044ce51676ab2b2c4f1423a37aeb03",
+          "size": 2048676,
+          "minAppVersion": "0.1.6"
+        }
+      ]
+    },
+    {
       "id": "remote-viewer",
       "name": "Remote Viewer",
       "author": "WhiteCanvas Dev",
@@ -1253,6 +1347,53 @@
           "sha256": "88f2bea87d456bad65a08ca3e1a2cddd4f3b04de27d18ae4072e2789b8c5b54d",
           "size": 170426,
           "minAppVersion": "0.1.0"
+        }
+      ]
+    },
+    {
+      "id": "scene-bookmark",
+      "name": "Scene Bookmark",
+      "author": "WhiteCanvas Dev",
+      "description": "動画の好きな場面に名前を付けてブックマークし、あとでその時刻から開けます。ブックマークした場面はページにサムネイルかリストで並び、ビューアーのシークバーにも印が出ます。",
+      "version": "0.1.0",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-scene-bookmark/releases/download/v0.1.0/scene-bookmark-0.1.0.wce",
+      "sha256": "d73d647c5867ae9a84fd541550d789fb6706b1c893e6217dee9b89731b53fa5b",
+      "size": 20267,
+      "minAppVersion": "0.1.6",
+      "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-scene-bookmark",
+      "repo": "WhiteCanvas-dev/WhiteCanvas-ext-scene-bookmark",
+      "type": "extension",
+      "category": "extras",
+      "source": "official",
+      "contentSha256": "a26e55fc8562852492a67dc8c626cc4aab50bf7f9cd3feacded01d3123ff2ac6",
+      "permissions": [
+        "media:read",
+        "metadata:write",
+        "ffmpeg:exec",
+        "thumb:write"
+      ],
+      "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2.5\" y=\"5\" width=\"19\" height=\"14\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M14 5v8l2.5-1.8L19 13V5\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M6 15.5h5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
+      "i18n": {
+        "en": {
+          "name": "Scene Bookmark",
+          "description": "Bookmark your favorite scenes in a video with a name, and open them from that point later. Bookmarked scenes are listed on a page as thumbnails or a list, and marked on the viewer's seek bar."
+        },
+        "ja": {
+          "name": "シーンのブックマーク",
+          "description": "動画の好きな場面に名前を付けてブックマークし、あとでその時刻から開けます。ブックマークした場面はページにサムネイルかリストで並び、ビューアーのシークバーにも印が出ます。"
+        }
+      },
+      "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-scene-bookmark/main/README.md",
+      "readmeLocales": [
+        "ja"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-scene-bookmark/releases/download/v0.1.0/scene-bookmark-0.1.0.wce",
+          "sha256": "d73d647c5867ae9a84fd541550d789fb6706b1c893e6217dee9b89731b53fa5b",
+          "size": 20267,
+          "minAppVersion": "0.1.6"
         }
       ]
     },
@@ -1696,6 +1837,56 @@
           "sha256": "91046bf22ed9af73991ba3f3f2cb483e34a0a2a1b50cb5552e6440a62da4201c",
           "size": 11075,
           "minAppVersion": "0.1.0"
+        }
+      ]
+    },
+    {
+      "id": "wb-import",
+      "name": "WhiteBrowser Import",
+      "author": "WhiteCanvas Dev",
+      "description": "WhiteBrowser の管理ファイル（.wb）から、タグと★を引き継ぎます。★は評価の 1〜5 になります。",
+      "version": "0.1.0",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wb-import/releases/download/v0.1.0/wb-import-0.1.0.wce",
+      "sha256": "2b287b2a0a3e280289c7c5232cac798787c10e9d0d1b5e7d20c2d55ad0094135",
+      "size": 773906,
+      "minAppVersion": "0.1.6",
+      "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wb-import",
+      "repo": "WhiteCanvas-dev/WhiteCanvas-ext-wb-import",
+      "type": "extension",
+      "category": "extras",
+      "source": "official",
+      "contentSha256": "b9e23fd025de18d7601e32d5f573dad1c1ed5a2fa70e995da06354caf4a0c0a0",
+      "runtime": "hybrid",
+      "platforms": [
+        "windows"
+      ],
+      "permissions": [
+        "media:read",
+        "media:write",
+        "tags:write"
+      ],
+      "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 5h11l5 5v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M8 13h8M13 10l3 3-3 3\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "i18n": {
+        "en": {
+          "name": "WhiteBrowser Import",
+          "description": "Brings tags and stars over from a WhiteBrowser database (.wb). Stars become ratings 1 to 5."
+        },
+        "ja": {
+          "name": "WhiteBrowser から引き継ぎ",
+          "description": "WhiteBrowser の管理ファイル（.wb）から、タグと★を引き継ぎます。★は評価の 1〜5 になります。"
+        }
+      },
+      "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-wb-import/main/README.md",
+      "readmeLocales": [
+        "ja"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wb-import/releases/download/v0.1.0/wb-import-0.1.0.wce",
+          "sha256": "2b287b2a0a3e280289c7c5232cac798787c10e9d0d1b5e7d20c2d55ad0094135",
+          "size": 773906,
+          "minAppVersion": "0.1.6"
         }
       ]
     },

@@ -1,0 +1,50 @@
+{
+  "id": "wb-import",
+  "name": "WhiteBrowser Import",
+  "author": "WhiteCanvas Dev",
+  "description": "WhiteBrowser の管理ファイル（.wb）から、タグと★を引き継ぎます。★は評価の 1〜5 になります。",
+  "version": "0.1.0",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wb-import/releases/download/v0.1.0/wb-import-0.1.0.wce",
+  "sha256": "2b287b2a0a3e280289c7c5232cac798787c10e9d0d1b5e7d20c2d55ad0094135",
+  "size": 773906,
+  "minAppVersion": "0.1.6",
+  "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wb-import",
+  "repo": "WhiteCanvas-dev/WhiteCanvas-ext-wb-import",
+  "type": "extension",
+  "category": "extras",
+  "source": "official",
+  "contentSha256": "b9e23fd025de18d7601e32d5f573dad1c1ed5a2fa70e995da06354caf4a0c0a0",
+  "runtime": "hybrid",
+  "platforms": [
+    "windows"
+  ],
+  "permissions": [
+    "media:read",
+    "media:write",
+    "tags:write"
+  ],
+  "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 5h11l5 5v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M8 13h8M13 10l3 3-3 3\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "i18n": {
+    "en": {
+      "name": "WhiteBrowser Import",
+      "description": "Brings tags and stars over from a WhiteBrowser database (.wb). Stars become ratings 1 to 5."
+    },
+    "ja": {
+      "name": "WhiteBrowser から引き継ぎ",
+      "description": "WhiteBrowser の管理ファイル（.wb）から、タグと★を引き継ぎます。★は評価の 1〜5 になります。"
+    }
+  },
+  "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-wb-import/main/README.md",
+  "readmeLocales": [
+    "ja"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-wb-import/releases/download/v0.1.0/wb-import-0.1.0.wce",
+      "sha256": "2b287b2a0a3e280289c7c5232cac798787c10e9d0d1b5e7d20c2d55ad0094135",
+      "size": 773906,
+      "minAppVersion": "0.1.6"
+    }
+  ]
+}

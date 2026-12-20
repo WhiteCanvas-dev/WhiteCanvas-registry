@@ -1,0 +1,45 @@
+{
+  "id": "labels",
+  "name": "Labels",
+  "author": "WhiteCanvas Dev",
+  "description": "「視聴状態」のようなラベルと、その選択肢を自由に作って、1 本ごとに 1 つずつ付けられます。右クリックや右パネルで付け、label: で絞り込めます。",
+  "version": "0.1.0",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-labels/releases/download/v0.1.0/labels-0.1.0.wce",
+  "sha256": "cb4a63909d4059c8bc2583a236ae8a77d6b46648269a25524db5ac7bbbe7619d",
+  "size": 21346,
+  "minAppVersion": "0.1.0",
+  "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-labels",
+  "repo": "WhiteCanvas-dev/WhiteCanvas-ext-labels",
+  "type": "extension",
+  "category": "extras",
+  "source": "official",
+  "contentSha256": "69bd5ef1826a998f146ad6dfa30aa2a49005055f9486bf92e17a4742383f30b4",
+  "permissions": [
+    "metadata:write",
+    "media:read"
+  ],
+  "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3.5 12.2V5a1.5 1.5 0 0 1 1.5-1.5h7.2a1.5 1.5 0 0 1 1.06.44l7.3 7.3a1.5 1.5 0 0 1 0 2.12l-7.2 7.2a1.5 1.5 0 0 1-2.12 0l-7.3-7.3a1.5 1.5 0 0 1-.44-1.06z\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><circle cx=\"8\" cy=\"8\" r=\"1.6\" fill=\"currentColor\"/></svg>",
+  "i18n": {
+    "en": {
+      "name": "Labels",
+      "description": "Make your own labels such as \"Watch status\" with their own choices, and give each item one choice per label. Set them from the right-click menu or the right panel, and filter with label:."
+    },
+    "ja": {
+      "name": "ラベル",
+      "description": "「視聴状態」のようなラベルと、その選択肢を自由に作って、1 本ごとに 1 つずつ付けられます。右クリックや右パネルで付け、label: で絞り込めます。"
+    }
+  },
+  "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-labels/main/README.md",
+  "readmeLocales": [
+    "ja"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-labels/releases/download/v0.1.0/labels-0.1.0.wce",
+      "sha256": "cb4a63909d4059c8bc2583a236ae8a77d6b46648269a25524db5ac7bbbe7619d",
+      "size": 21346,
+      "minAppVersion": "0.1.0"
+    }
+  ]
+}

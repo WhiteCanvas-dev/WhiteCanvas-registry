@@ -1,0 +1,47 @@
+{
+  "id": "scene-bookmark",
+  "name": "Scene Bookmark",
+  "author": "WhiteCanvas Dev",
+  "description": "動画の好きな場面に名前を付けてブックマークし、あとでその時刻から開けます。ブックマークした場面はページにサムネイルかリストで並び、ビューアーのシークバーにも印が出ます。",
+  "version": "0.1.0",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-scene-bookmark/releases/download/v0.1.0/scene-bookmark-0.1.0.wce",
+  "sha256": "d73d647c5867ae9a84fd541550d789fb6706b1c893e6217dee9b89731b53fa5b",
+  "size": 20267,
+  "minAppVersion": "0.1.6",
+  "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-scene-bookmark",
+  "repo": "WhiteCanvas-dev/WhiteCanvas-ext-scene-bookmark",
+  "type": "extension",
+  "category": "extras",
+  "source": "official",
+  "contentSha256": "a26e55fc8562852492a67dc8c626cc4aab50bf7f9cd3feacded01d3123ff2ac6",
+  "permissions": [
+    "media:read",
+    "metadata:write",
+    "ffmpeg:exec",
+    "thumb:write"
+  ],
+  "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2.5\" y=\"5\" width=\"19\" height=\"14\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M14 5v8l2.5-1.8L19 13V5\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M6 15.5h5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
+  "i18n": {
+    "en": {
+      "name": "Scene Bookmark",
+      "description": "Bookmark your favorite scenes in a video with a name, and open them from that point later. Bookmarked scenes are listed on a page as thumbnails or a list, and marked on the viewer's seek bar."
+    },
+    "ja": {
+      "name": "シーンのブックマーク",
+      "description": "動画の好きな場面に名前を付けてブックマークし、あとでその時刻から開けます。ブックマークした場面はページにサムネイルかリストで並び、ビューアーのシークバーにも印が出ます。"
+    }
+  },
+  "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-scene-bookmark/main/README.md",
+  "readmeLocales": [
+    "ja"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-scene-bookmark/releases/download/v0.1.0/scene-bookmark-0.1.0.wce",
+      "sha256": "d73d647c5867ae9a84fd541550d789fb6706b1c893e6217dee9b89731b53fa5b",
+      "size": 20267,
+      "minAppVersion": "0.1.6"
+    }
+  ]
+}
