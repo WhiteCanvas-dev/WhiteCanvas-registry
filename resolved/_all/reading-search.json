@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.1.1",
+    "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-reading-search/releases/download/v0.1.1/reading-search-0.1.1.wce",
+    "sha256": "58a76da17512aaad343e433e53ebf4532e64288fa1a57a81eb8903f5215173b5",
+    "size": 2067220,
+    "minAppVersion": "0.1.6"
+  },
+  {
     "version": "0.1.0",
     "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-reading-search/releases/download/v0.1.0/reading-search-0.1.0.wce",
     "sha256": "03a635777519e5769e1687eb7eae560b3d044ce51676ab2b2c4f1423a37aeb03",
