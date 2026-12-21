@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T01:41:23.706Z",
+  "updated_at": "2026-12-21T03:11:54.462Z",
   "extensions": [
     {
       "id": "archive-pack",
@@ -1463,6 +1463,51 @@
           "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sd-launcher/releases/download/v0.1.3/sd-launcher-0.1.3.wce",
           "sha256": "486050e8ccbc2b01159198dca5ebdbc4f51e0ea0ff8e44708b5c10f6050d7975",
           "size": 4439,
+          "minAppVersion": "0.1.0"
+        }
+      ]
+    },
+    {
+      "id": "sidecar-thumb",
+      "name": "Sidecar Thumbnail",
+      "author": "WhiteCanvas Dev",
+      "description": "動画と同じ名前の画像（movie.mp4 に対する movie.jpg など）を、その動画のサムネイルに使います。",
+      "version": "0.1.0",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sidecar-thumb/releases/download/v0.1.0/sidecar-thumb-0.1.0.wce",
+      "sha256": "064eb33bf1ef96a927ba58389259cd55805024d1a62d7ba5fc8bf8877fbbde54",
+      "size": 6592,
+      "minAppVersion": "0.1.0",
+      "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sidecar-thumb",
+      "repo": "WhiteCanvas-dev/WhiteCanvas-ext-sidecar-thumb",
+      "type": "extension",
+      "category": "extras",
+      "source": "official",
+      "contentSha256": "44dde78267d33323ad6891bfe47a7f9d154e8bcf5f8b9628d6f340854b191444",
+      "permissions": [
+        "media:read",
+        "thumb:write"
+      ],
+      "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"5\" width=\"13\" height=\"11\" rx=\"1.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M8 9v3l3-1.5z\" fill=\"currentColor\"/><path d=\"M8 19h11.5a1.5 1.5 0 0 0 1.5-1.5V9\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>",
+      "i18n": {
+        "en": {
+          "name": "Sidecar Thumbnail",
+          "description": "Uses an image with the same name as a video (movie.jpg for movie.mp4) as that video's thumbnail."
+        },
+        "ja": {
+          "name": "Sidecar Thumbnail",
+          "description": "動画と同じ名前の画像（movie.mp4 に対する movie.jpg など）を、その動画のサムネイルに使います。"
+        }
+      },
+      "readme": "https://raw.githubusercontent.com/WhiteCanvas-dev/WhiteCanvas-ext-sidecar-thumb/main/README.md",
+      "readmeLocales": [
+        "ja"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-sidecar-thumb/releases/download/v0.1.0/sidecar-thumb-0.1.0.wce",
+          "sha256": "064eb33bf1ef96a927ba58389259cd55805024d1a62d7ba5fc8bf8877fbbde54",
+          "size": 6592,
           "minAppVersion": "0.1.0"
         }
       ]
