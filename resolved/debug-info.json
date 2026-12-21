@@ -3,17 +3,17 @@
   "name": "Debug Info",
   "author": "WhiteCanvas Dev",
   "description": "不具合の報告用に、メディアの記録・実際のファイル・サムネイル・表示の設定をまとめてコピーできます。ファイル名やパスは入りません。",
-  "version": "0.2.0",
-  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-debug-info/releases/download/v0.2.0/debug-info-0.2.0.wce",
-  "sha256": "d3212dda20708ac08ca62a9933a59aa2d332403642092d966029b339cc88bb12",
-  "size": 16949,
+  "version": "0.2.1",
+  "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-debug-info/releases/download/v0.2.1/debug-info-0.2.1.wce",
+  "sha256": "7cf436e1a102bb4a8d30bcce429cd1db9fbacb08bfa300954a922854d55dc217",
+  "size": 134004,
   "minAppVersion": "0.1.5",
   "homepage": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-debug-info",
   "repo": "WhiteCanvas-dev/WhiteCanvas-ext-debug-info",
   "type": "extension",
   "category": "bundled",
   "source": "official",
-  "contentSha256": "4338b19238b2fb2f0f6a33aa13e6f7ccea056c6ca9def6feeb694c18655ca3d3",
+  "contentSha256": "8ccd4ce86cb5114f42bddf70620f7673aed5afdc4d9d9cb3b8537cac0a3919f6",
   "permissions": [
     "media:read",
     "ffmpeg:exec",
@@ -36,6 +36,13 @@
     "ja"
   ],
   "versions": [
+    {
+      "version": "0.2.1",
+      "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-debug-info/releases/download/v0.2.1/debug-info-0.2.1.wce",
+      "sha256": "7cf436e1a102bb4a8d30bcce429cd1db9fbacb08bfa300954a922854d55dc217",
+      "size": 134004,
+      "minAppVersion": "0.1.5"
+    },
     {
       "version": "0.2.0",
       "url": "https://github.com/WhiteCanvas-dev/WhiteCanvas-ext-debug-info/releases/download/v0.2.0/debug-info-0.2.0.wce",
